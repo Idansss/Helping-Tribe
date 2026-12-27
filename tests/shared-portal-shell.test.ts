@@ -18,6 +18,8 @@ describe('shared portal configuration', () => {
     expect(getPortalPageMeta('admin', '/admin/users').title).toBe('Users')
     expect(getPortalPageMeta('mentor', '/mentor/groups/peer-circle-1').title).toBe('Peer Circles')
     expect(getPortalPageMeta('learner', '/learner/course/modules/one').title).toBe('My Course')
+    expect(getPortalPageMeta('learner', '/learner/course/module/one/quiz').title).toBe('My Course')
+    expect(isPortalItemActive('/learner/course/module/one', '/learner/course/modules')).toBe(true)
   })
 
   it('does not let portal roots overmatch unrelated destinations', () => {

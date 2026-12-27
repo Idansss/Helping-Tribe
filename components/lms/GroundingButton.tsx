@@ -2,7 +2,13 @@
 
 import { useState } from 'react'
 import { Button } from '@/components/ui/button'
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog'
 import { Heart, X } from 'lucide-react'
 import { BreathingExercise } from './BreathingExercise'
 import { Grounding54321 } from './Grounding54321'
@@ -10,7 +16,9 @@ import { SafePlaceVisualization } from './SafePlaceVisualization'
 
 export function GroundingButton() {
   const [isOpen, setIsOpen] = useState(false)
-  const [selectedTool, setSelectedTool] = useState<'breathing' | '54321' | 'safe_place' | null>(null)
+  const [selectedTool, setSelectedTool] = useState<
+    'breathing' | '54321' | 'safe_place' | null
+  >(null)
   const handleOpen = () => {
     setIsOpen(true)
     // Track usage
@@ -22,15 +30,15 @@ export function GroundingButton() {
       // Keep the Supabase client out of the public page's critical JavaScript path.
       const { createClient } = await import('@/lib/supabase/client')
       const supabase = createClient()
-      const { data: { user } } = await supabase.auth.getUser()
+      const {
+        data: { user },
+      } = await supabase.auth.getUser()
       if (!user) return
 
-      await supabase
-        .from('grounding_tool_usage')
-        .insert({
-          user_id: user.id,
-          tool_type: toolType,
-        })
+      await supabase.from('grounding_tool_usage').insert({
+        user_id: user.id,
+        tool_type: toolType,
+      })
     } catch (error) {
       console.error('Error tracking grounding tool usage:', error)
     }
@@ -40,7 +48,7 @@ export function GroundingButton() {
     <>
       <Button
         onClick={handleOpen}
-        className="fixed bottom-6 right-6 h-14 w-14 rounded-full shadow-lg z-50"
+        className="portal-grounding-trigger fixed bottom-24 right-5 h-12 w-12 rounded-full shadow-lg z-30 md:bottom-6 md:right-6"
         size="icon"
         variant="default"
         aria-label="I feel overwhelmed - Get help"
@@ -49,14 +57,15 @@ export function GroundingButton() {
       </Button>
 
       <Dialog open={isOpen} onOpenChange={setIsOpen}>
-        <DialogContent className="max-w-md">
+        <DialogContent className="portal-floating max-w-md">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2">
               <Heart className="h-5 w-5 text-red-500" />
               You're Safe Here
             </DialogTitle>
             <DialogDescription>
-              Take a moment to ground yourself. Choose a tool that feels right for you.
+              Take a moment to ground yourself. Choose a tool that feels right
+              for you.
             </DialogDescription>
           </DialogHeader>
 
@@ -112,7 +121,8 @@ export function GroundingButton() {
 
               <div className="pt-4 border-t">
                 <p className="text-xs text-muted-foreground text-center">
-                  If you're in crisis, please reach out to a trusted person or professional.
+                  If you're in crisis, please reach out to a trusted person or
+                  professional.
                 </p>
               </div>
             </div>

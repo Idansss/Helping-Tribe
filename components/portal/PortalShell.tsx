@@ -3,6 +3,7 @@
 import type { ReactNode } from 'react'
 import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
+import { MotionConfig } from 'framer-motion'
 import { MobileBottomNav } from '@/components/navigation/mobile-bottom-nav'
 import { GroundingSupportLauncher } from '@/components/lms/GroundingSupportLauncher'
 import { isFullViewportRoute } from '@/lib/portal/full-viewport-routes'
@@ -20,19 +21,18 @@ type PortalShellProps = {
 
 export function PortalShell({ role, children }: PortalShellProps) {
   const pathname = usePathname()
-  const [collapsed, setCollapsed] = useState(false)
+  const [collapsed, setCollapsed] = useState(true)
   const [mobileOpen, setMobileOpen] = useState(false)
-  const [transitionsReady, setTransitionsReady] = useState(false)
   const isFullViewport = isFullViewportRoute(pathname)
 
   useEffect(() => {
     try {
-      setCollapsed(window.localStorage.getItem(SIDEBAR_PREFERENCE_KEY) === 'true')
+      setCollapsed(
+        window.localStorage.getItem(SIDEBAR_PREFERENCE_KEY) !== 'false'
+      )
     } catch {
-      setCollapsed(false)
+      setCollapsed(true)
     }
-    const frame = window.requestAnimationFrame(() => setTransitionsReady(true))
-    return () => window.cancelAnimationFrame(frame)
   }, [])
 
   useEffect(() => {
@@ -49,65 +49,66 @@ export function PortalShell({ role, children }: PortalShellProps) {
   }
 
   return (
-    <div
-      className={cn(
-        'portal-shell flex bg-background text-foreground',
-        isFullViewport ? 'h-dvh max-h-dvh overflow-hidden' : 'min-h-dvh'
-      )}
-    >
-      <PortalSidebar
-        role={role}
-        collapsed={collapsed}
-        onCollapsedChange={updateCollapsed}
-        mobileOpen={mobileOpen}
-        onMobileOpenChange={setMobileOpen}
-        transitionsReady={transitionsReady}
-      />
+    <MotionConfig reducedMotion="user">
       <div
+        data-role={role}
         className={cn(
-          'flex min-w-0 flex-1 flex-col',
+          'portal-shell flex bg-background text-foreground',
           isFullViewport ? 'h-dvh max-h-dvh overflow-hidden' : 'min-h-dvh'
         )}
       >
-        <PortalHeader
+        <PortalSidebar
           role={role}
           collapsed={collapsed}
-          onToggleCollapsed={() => updateCollapsed(!collapsed)}
-          onOpenMobileNavigation={() => setMobileOpen(true)}
+          onCollapsedChange={updateCollapsed}
+          mobileOpen={mobileOpen}
+          onMobileOpenChange={setMobileOpen}
         />
-        <main
-          id="main-content"
+        <div
           className={cn(
-            'portal-main min-w-0 flex-1 bg-background',
-            isFullViewport
-              ? cn(
-                  'flex min-h-0 flex-col overflow-hidden p-0',
-                  // Learner mobile bottom nav (h-16) must not cover workspace composers.
-                  role === 'learner' &&
-                    'pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0'
-                )
-              : 'px-4 py-5 pb-[calc(6rem+env(safe-area-inset-bottom))] sm:px-6 sm:py-6 lg:px-8 lg:pb-8'
+            'flex min-w-0 flex-1 flex-col',
+            isFullViewport ? 'h-dvh max-h-dvh overflow-hidden' : 'min-h-dvh'
           )}
         >
-          <div
+          <PortalHeader
+            role={role}
+            collapsed={collapsed}
+            onToggleCollapsed={() => updateCollapsed(!collapsed)}
+            onOpenMobileNavigation={() => setMobileOpen(true)}
+          />
+          <main
+            id="main-content"
             className={cn(
-              'portal-content w-full',
+              'portal-main min-w-0 flex-1 bg-background',
               isFullViewport
-                ? 'flex min-h-0 flex-1 flex-col'
-                : 'mx-auto max-w-[100rem] animate-in fade-in duration-[var(--motion-page)] motion-reduce:animate-none'
+                ? cn(
+                    'flex min-h-0 flex-col overflow-hidden p-0',
+                    // Learner mobile bottom nav (h-16) must not cover workspace composers.
+                    role === 'learner' &&
+                      'pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0'
+                  )
+                : 'px-4 py-5 pb-[calc(6rem+env(safe-area-inset-bottom))] sm:px-6 sm:py-6 lg:px-8 lg:pb-8'
             )}
           >
-            {children}
-          </div>
-        </main>
+            <div
+              className={cn(
+                'portal-content w-full',
+                isFullViewport
+                  ? 'flex min-h-0 flex-1 flex-col'
+                  : 'mx-auto max-w-[100rem]'
+              )}
+            >
+              {children}
+            </div>
+          </main>
+        </div>
+        {role === 'learner' ? (
+          <>
+            <MobileBottomNav />
+            {!isFullViewport ? <GroundingSupportLauncher /> : null}
+          </>
+        ) : null}
       </div>
-      {role === 'learner' ? (
-        <>
-          <MobileBottomNav />
-          {!isFullViewport ? <GroundingSupportLauncher /> : null}
-        </>
-      ) : null}
-    </div>
+    </MotionConfig>
   )
 }
-

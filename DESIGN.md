@@ -92,3 +92,12 @@ Motion explains hierarchy, preserves spatial continuity, confirms interaction, o
 | 2026-07-28 | Preserve teal, plum, gold, navy, and warm canvas | Retains brand recognition while improving contrast and system consistency. |
 | 2026-07-28 | Use editorial/product hybrid layout | The school needs warmth and authority without feeling like a generic education template. |
 | 2026-07-28 | Add reveal choreography and pointer-responsive hero depth | Extends polish beyond the hero while keeping motion purposeful and accessible. |
+
+
+## Portal dashboard system — December 2026
+
+The authenticated learner, mentor and admin areas use a scoped forest/sage system in `app/portal.css`. The public school website retains the typography and tokens above. User-approved references 04 (Plenum) and 05 (Yarrow) informed the asymmetric card composition, compact labelled rail, focused context panel and calendar column. No reference code or artwork was reused.
+
+Portal palette: canvas #f0f3eb, panel #fdfefb, ink #253e30, forest #284e3a, lime #deedb9, sage #e6ecdc, reflection/practice plum #eee9f3. Dark mode uses #15201a canvas and #1d2c23 panels. DM Sans is used throughout the portal; headings 28–35px, primary card titles 15–23px. Original paper-leaf SVG expresses learning and connection.
+
+Use the shared DashboardKit components, role route configuration and genuine Supabase data. Motion is limited to 320ms entrances, the navigation indicator, progress and numbers, short contextual-panel transitions and pointer highlights. Honor reduced motion. No idle loops, fabricated charts or unearned completion claims. Navigation arrows are Lucide SVGs; dropdowns use Radix; scrollbars and focus states follow the portal palette with forced-colors support.
