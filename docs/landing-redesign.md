@@ -23,7 +23,7 @@ These are visual references only. No source code, prompts, screenshots or creato
 
 ## Motion and access
 
-- Hero entrance runs once with an optional replay control. Pointer tilt responds only to mouse movement and is limited to 4 degrees on X and 7 degrees on Y; there is no idle render loop.
+- Hero entrance runs once with an optional replay control. The user-requested floating logo platform then moves gently up and down, with a persistent pause/resume control; offscreen and background-tab motion is suspended. Pointer tilt responds only to mouse movement and is limited to 4 degrees on X and 7 degrees on Y; there is no JavaScript render loop for the floating motion.
 - Learning stages use labelled native buttons with `aria-pressed`, matching text and a live description. The selected SVG platform lifts to indicate state.
 - Reduced-motion and low-data settings disable decorative sculpture motion. Reduced motion removes perspective tracking and replay while retaining all content. The connecting path draws on reveal rather than looping.
 - Decorative SVGs are hidden from assistive technology. Disclosures retain keyboard activation, navigation retains its mobile drawer, and controls use SVG icons and visible focus.

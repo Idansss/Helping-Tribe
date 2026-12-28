@@ -1,5 +1,7 @@
 'use client'
 
+import { ScrollHeader } from '@/components/ui/scroll-header'
+
 import type React from 'react'
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
@@ -31,7 +33,7 @@ export function LandingNav() {
   }, [])
 
   return (
-    <header
+    <ScrollHeader
       className="ht-public-header pointer-events-none fixed inset-x-0 top-3 z-50 px-[var(--page-gutter)]"
     >
       <nav
@@ -111,6 +113,6 @@ export function LandingNav() {
           </Dialog>
         </div>
       </nav>
-    </header>
+    </ScrollHeader>
   )
 }

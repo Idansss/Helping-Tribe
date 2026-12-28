@@ -1,11 +1,13 @@
 'use client'
 
-import { useRef, useState, type PointerEvent } from 'react'
+import { useEffect, useRef, useState, type PointerEvent } from 'react'
 import {
   BookOpen,
   Ear,
   HeartHandshake,
   NotebookPen,
+  Pause,
+  Play,
   RotateCcw,
   Users,
 } from 'lucide-react'
@@ -86,9 +88,27 @@ export function LearningSculpture() {
   const reduced = useReducedMotion()
   const { isLowData } = useLowData()
   const [replay, setReplay] = useState(0)
+  const [paused, setPaused] = useState(false)
+  const [visible, setVisible] = useState(false)
+  useEffect(() => {
+    const element = ref.current
+    if (!element) return
+    let inView = false
+    const update = () => setVisible(inView && !document.hidden)
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting
+      update()
+    })
+    observer.observe(element)
+    document.addEventListener('visibilitychange', update)
+    return () => {
+      observer.disconnect()
+      document.removeEventListener('visibilitychange', update)
+    }
+  }, [])
   const allowMotion = !reduced && !isLowData
   function tilt(event: PointerEvent<HTMLDivElement>) {
-    if (!allowMotion || event.pointerType !== 'mouse' || !ref.current) return
+    if (!allowMotion || paused || event.pointerType !== 'mouse' || !ref.current) return
     const rect = ref.current.getBoundingClientRect()
     ref.current.style.setProperty(
       '--sculpture-x',
@@ -108,6 +128,7 @@ export function LearningSculpture() {
       ref={ref}
       className="ht-sculpture"
       data-motion={allowMotion}
+      data-floating={allowMotion && !paused && visible}
       onPointerMove={tilt}
       onPointerLeave={reset}
     >
@@ -132,7 +153,9 @@ export function LearningSculpture() {
             <path d="m-124 49 124 69 124-69" />
           </g>
           <g className="ht-sculpture-top">
+            <g className="ht-sculpture-float">
             <Platform x={400} y={100} brand active scale={1.28} />
+            </g>
           </g>
           <g className="ht-sculpture-orbits">
             <path d="M95 154H215l36-21M549 133l36 21h120" />
@@ -154,6 +177,17 @@ export function LearningSculpture() {
         </span>
       </div>
       {allowMotion && (
+        <div className="ht-sculpture-controls">
+        <button
+          className="ht-motion-toggle"
+          type="button"
+          aria-label={paused ? 'Resume floating animation' : 'Pause floating animation'}
+          aria-pressed={paused}
+          onClick={() => { setPaused((value) => !value); reset() }}
+        >
+          {paused ? <Play size={13} aria-hidden="true" /> : <Pause size={13} aria-hidden="true" />}
+          <span>{paused ? 'Resume motion' : 'Pause motion'}</span>
+        </button>
         <button
           className="ht-replay"
           type="button"
@@ -163,6 +197,7 @@ export function LearningSculpture() {
           <RotateCcw size={13} aria-hidden="true" />
           <span>Replay</span>
         </button>
+        </div>
       )}
     </div>
   )

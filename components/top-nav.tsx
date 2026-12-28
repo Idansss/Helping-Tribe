@@ -1,10 +1,11 @@
+import { ScrollHeader } from '@/components/ui/scroll-header'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ThemeToggle } from '@/components/theme-toggle'
 
 export function TopNav() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/70 bg-background/90 backdrop-blur-xl">
+    <ScrollHeader className="sticky top-0 z-50 w-full border-b border-border/70 bg-background/90 backdrop-blur-xl">
       <div className="mx-auto flex h-[var(--nav-height)] max-w-7xl items-center justify-between gap-3 px-[var(--page-gutter)]">
         <Link href="/" className="flex min-w-0 items-center gap-2.5 rounded-lg transition-opacity hover:opacity-80">
           <span className="relative size-10 shrink-0 overflow-hidden rounded-xl bg-white ring-1 ring-border">
@@ -22,6 +23,6 @@ export function TopNav() {
           <ThemeToggle />
         </nav>
       </div>
-    </header>
+    </ScrollHeader>
   )
 }

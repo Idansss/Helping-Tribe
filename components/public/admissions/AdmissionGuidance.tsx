@@ -31,7 +31,7 @@ export function AdmissionGuidance({ className }: { className?: string }) {
   return (
     <aside
       className={cn(
-        'rounded-[1.35rem] border border-amber-500/25 bg-[linear-gradient(160deg,rgb(255_248_235)_0%,rgb(255_252_245)_100%)] p-5 shadow-[0_14px_36px_rgb(180_130_40/0.1)] dark:border-amber-400/20 dark:bg-[linear-gradient(160deg,rgb(42_32_18)_0%,rgb(28_24_16)_100%)]',
+        'admissions-guidance rounded-[1.35rem] border border-amber-500/25 bg-[linear-gradient(160deg,rgb(255_248_235)_0%,rgb(255_252_245)_100%)] p-5 shadow-[0_14px_36px_rgb(180_130_40/0.1)] dark:border-amber-400/20 dark:bg-[linear-gradient(160deg,rgb(42_32_18)_0%,rgb(28_24_16)_100%)]',
         className,
       )}
       aria-labelledby="admission-guidance-heading"

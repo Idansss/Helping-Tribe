@@ -19,14 +19,14 @@ export function PublicHome() {
   const showForm = status === 'open'
 
   return (
-    <div className="public-shell min-h-screen bg-[var(--canvas)] text-foreground">
+    <div className="public-shell ht-admissions min-h-screen bg-[var(--canvas)] text-foreground">
       <TopNav />
       <main id="main-content">
         <AdmissionsHero status={status} message={message} onRetry={retry} />
 
         <section
           id="applicant-journey"
-          className="relative scroll-mt-24 border-b border-border/70 bg-[linear-gradient(180deg,rgb(250_248_244)_0%,rgb(244_248_246)_100%)] dark:bg-[linear-gradient(180deg,rgb(11_19_32)_0%,rgb(14_24_36)_100%)]"
+          className="admissions-guidance-grid relative scroll-mt-24 border-b border-border/70 bg-[linear-gradient(180deg,rgb(250_248_244)_0%,rgb(244_248_246)_100%)] dark:bg-[linear-gradient(180deg,rgb(11_19_32)_0%,rgb(14_24_36)_100%)]"
         >
           <div className="mx-auto grid max-w-7xl gap-8 px-[var(--page-gutter)] py-12 lg:grid-cols-[1.35fr_0.85fr] lg:gap-10 lg:py-16">
             <ApplicationJourney />

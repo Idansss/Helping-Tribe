@@ -1,5 +1,7 @@
 'use client'
 
+import { ScrollHeader } from '@/components/ui/scroll-header'
+
 import { useEffect, useState } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
@@ -108,7 +110,7 @@ export function PortalHeader({
   }, [config.fallbackName, config.storageKey])
 
   return (
-    <header className="portal-header sticky top-0 z-40">
+    <ScrollHeader className="portal-header sticky top-0 z-40">
       <div className="flex h-[4.5rem] items-center gap-2 px-3 sm:gap-3 sm:px-5 lg:px-6">
         <button
           type="button"
@@ -177,7 +179,7 @@ export function PortalHeader({
               <DropdownMenu.Content
                 align="end"
                 sideOffset={8}
-                className="portal-floating z-[70] min-w-56 overflow-hidden rounded-xl border border-border bg-popover p-1.5 text-popover-foreground shadow-xl data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95"
+                className="ht-dropdown-surface portal-floating z-[70] min-w-56 overflow-hidden rounded-xl border border-border bg-popover p-1.5 text-popover-foreground shadow-xl data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95"
               >
                 <div className="px-3 py-2">
                   <p className="truncate text-sm font-semibold">
@@ -215,6 +217,6 @@ export function PortalHeader({
           </DropdownMenu.Root>
         </div>
       </div>
-    </header>
+    </ScrollHeader>
   )
 }

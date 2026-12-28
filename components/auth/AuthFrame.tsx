@@ -3,7 +3,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { ArrowLeft, ArrowUpRight, ShieldCheck } from 'lucide-react'
 import { ThemeToggle } from '@/components/theme-toggle'
-import { GrowthBloom } from '@/components/portal/DashboardKit'
+import { ScrollHeader } from '@/components/ui/scroll-header'
 
 export function AuthFrame({
   title,
@@ -44,7 +44,7 @@ export function AuthFrame({
           </p>
         </div>
         <div className="auth-growth-visual">
-          <GrowthBloom />
+          <div className="auth-landscape" aria-hidden="true" />
           <span>KNOWLEDGE. CARE. CONNECTION.</span>
         </div>
         <div className="auth-story-foot">
@@ -56,13 +56,13 @@ export function AuthFrame({
         </div>
       </aside>
       <div className="auth-form-side">
-        <div className="auth-form-nav">
+        <ScrollHeader className="auth-form-nav">
           <Link href="/">
             <ArrowLeft size={16} aria-hidden="true" />
             Back to the academy
           </Link>
           <ThemeToggle />
-        </div>
+        </ScrollHeader>
         <main id="main-content" className="auth-form-content">
           <span className="auth-role">
             <ShieldCheck size={15} aria-hidden="true" />

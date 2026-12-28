@@ -1,3 +1,4 @@
+import { ScrollHeader } from '@/components/ui/scroll-header'
 import type { ReactNode } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -7,7 +8,7 @@ import { ThemeToggle } from '@/components/theme-toggle'
 export function PublicUtilityFrame({ children }: { children: ReactNode }) {
   return (
     <div className="public-utility">
-      <header className="public-utility-header">
+      <ScrollHeader className="public-utility-header">
         <Link href="/" className="auth-brand">
           <span>
             <Image src="/logo.png" alt="" width={44} height={44} />
@@ -23,7 +24,7 @@ export function PublicUtilityFrame({ children }: { children: ReactNode }) {
           </Link>
           <ThemeToggle />
         </div>
-      </header>
+      </ScrollHeader>
       <main id="main-content" className="public-utility-content">
         {children}
       </main>

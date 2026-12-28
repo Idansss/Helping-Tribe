@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
 import { Bell, Loader2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
 import { formatDistanceToNow } from 'date-fns'
 
 export type NotificationRow = {
@@ -119,10 +120,10 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
   const iconClass = iconSize === 'sm' ? 'h-4 w-4' : 'h-5 w-5'
 
   return (
-    <div className="relative" data-dropdown>
+    <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger asChild>
       <button
         type="button"
-        onClick={() => setOpen((o) => !o)}
         className={className ?? 'rounded-lg p-2 text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground'}
         aria-label="Notifications"
         aria-expanded={open}
@@ -135,15 +136,8 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
           </span>
         )}
       </button>
-
-      {open && (
-        <>
-          <div
-            className="fixed inset-0 z-40"
-            aria-hidden
-            onClick={() => setOpen(false)}
-          />
-          <div role="dialog" aria-label="Notifications" className="absolute right-0 z-50 mt-2 w-[min(20rem,calc(100vw-1.5rem))] overflow-hidden rounded-xl border border-border bg-popover text-popover-foreground shadow-xl">
+      </PopoverTrigger>
+      <PopoverContent align="end" sideOffset={8} aria-label="Notifications" className="portal-floating w-[min(20rem,calc(100vw-1.5rem))] overflow-hidden">
             <div className="flex items-center justify-between border-b border-border px-3 py-2">
               <span className="text-xs font-semibold text-popover-foreground">Notifications</span>
               {unreadCount > 0 && (
@@ -188,9 +182,7 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
                 ))
               )}
             </div>
-          </div>
-        </>
-      )}
-    </div>
+      </PopoverContent>
+    </Popover>
   )
 }
