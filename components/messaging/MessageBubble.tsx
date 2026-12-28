@@ -75,7 +75,7 @@ export function MessageBubble({
           <p className="whitespace-pre-wrap break-words">{message.body}</p>
           <div
             className={cn(
-              'mt-1.5 flex items-center gap-1.5 text-[11px] tabular-nums',
+              'mt-1.5 flex items-center gap-1.5 text-[0.6875rem] tabular-nums',
               isOutgoing
                 ? 'justify-end text-primary-foreground/75'
                 : 'justify-start text-muted-foreground'

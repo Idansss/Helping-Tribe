@@ -27,6 +27,8 @@ import { Download, MessageCircle, Pencil, Loader2 } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { useToast } from '@/hooks/use-toast'
 import { format } from 'date-fns'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type ProfileRole = 'student' | 'mentor' | 'admin' | 'faculty'
 
@@ -169,12 +171,7 @@ export default function AdminUsersPage() {
   return (
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">Users</h1>
-          <p className="text-xs text-slate-500">
-            Manage users from Supabase profiles. Edit role, display name, and active status.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Users</>} description={<>Manage the people in your tribe, their roles, and their access.</>} />
         <div className="flex flex-wrap items-center gap-2">
           <Button size="sm" variant="outline" className="gap-2" onClick={handleExport}>
             <Download className="h-3 w-3" />
@@ -199,7 +196,7 @@ export default function AdminUsersPage() {
                 key={r}
                 type="button"
                 onClick={() => setFilterRole(r === 'All' ? 'All' : r)}
-                className={`px-2 py-1 rounded-full border text-[11px] ${
+                className={`px-2 py-1 rounded-full border text-[0.6875rem] ${
                   filterRole === r
                     ? 'bg-teal-600 text-white border-teal-600'
                     : 'border-slate-200 text-slate-600 hover:bg-slate-100'
@@ -244,7 +241,7 @@ export default function AdminUsersPage() {
                     <td className="px-3 py-2 align-middle">{p.email ?? '—'}</td>
                     <td className="px-3 py-2 align-middle">{p.full_name ?? '—'}</td>
                     <td className="px-3 py-2 align-middle">
-                      <Badge variant="outline" className="text-[11px]">
+                      <Badge variant="outline" className="text-[0.6875rem]">
                         {roleToLabel(p.role)}
                       </Badge>
                     </td>
@@ -264,13 +261,13 @@ export default function AdminUsersPage() {
                       <Button
                         variant="outline"
                         size="sm"
-                        className="h-7 text-[11px]"
+                        className="h-7 text-[0.6875rem]"
                         onClick={() => openEdit(p)}
                       >
                         <Pencil className="h-3 w-3 mr-1" />
                         Edit
                       </Button>
-                      <Button variant="outline" size="sm" asChild className="h-7 text-[11px]">
+                      <Button variant="outline" size="sm" asChild className="h-7 text-[0.6875rem]">
                         <Link href={`/admin/messages?to=${p.id}`}>
                           <MessageCircle className="h-3 w-3 mr-1" />
                           Message
@@ -286,8 +283,7 @@ export default function AdminUsersPage() {
       </Card>
 
       <p className="text-xs text-slate-500">
-        New users get a profile when they sign up. To allow admins to list and edit all users (including role and active flag), run{' '}
-        <code className="bg-slate-100 px-1 rounded">supabase/scripts/admin_profiles_policies.sql</code> in the Supabase SQL Editor.
+        Keep access appropriate to each person’s role. Changes to roles and account status take effect when saved.
       </p>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
@@ -301,7 +297,7 @@ export default function AdminUsersPage() {
             </div>
           </div>
           <div className="overflow-x-auto rounded-md border border-slate-200">
-            <table className="w-full text-[11px]">
+            <table className="w-full text-[0.6875rem]">
               <thead>
                 <tr className="bg-table-header text-muted-foreground">
                   <th className="px-3 py-2 text-left font-medium">Role</th>
@@ -339,7 +335,7 @@ export default function AdminUsersPage() {
           <DialogHeader>
             <DialogTitle>Edit user</DialogTitle>
             <DialogDescription>
-              Change display name, role, or active status. Saved to Supabase profiles.
+              Update this person’s name, role, or account status.
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-4 py-2">

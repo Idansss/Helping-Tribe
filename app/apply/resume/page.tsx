@@ -1,9 +1,10 @@
 'use client'
 
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent, CardHeader } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Button } from '@/components/ui/button'
@@ -47,7 +48,9 @@ export default function ApplyResumePage() {
 
       toast({
         title: 'Check your email',
-        description: json?.message || 'If we found a saved application, we sent the next steps to your email.',
+        description:
+          json?.message ||
+          'If we found a saved application, we sent the next steps to your email.',
       })
     } catch (error: any) {
       toast({
@@ -61,11 +64,13 @@ export default function ApplyResumePage() {
   }
 
   return (
-    <main id="main-content" className="min-h-screen bg-slate-50 px-4 py-10 text-slate-900">
+    <PublicUtilityFrame>
       <section className="mx-auto max-w-xl space-y-4">
         <Card className="border-slate-200 bg-white">
           <CardHeader>
-            <CardTitle className="text-xl">Resume application</CardTitle>
+            <h1 data-page-title="" className="text-xl">
+              Resume application
+            </h1>
             <p className="text-sm text-slate-600">
               Continue a previously saved draft with a secure resume link.
             </p>
@@ -73,18 +78,25 @@ export default function ApplyResumePage() {
           <CardContent className="space-y-5">
             {savedDraftId && savedDraftToken ? (
               <div className="rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm">
-                <p className="text-slate-600">Saved draft found on this device</p>
-                <p className="mt-1 break-all font-mono text-xs text-slate-700">{savedDraftId}</p>
+                <p className="text-slate-600">
+                  Saved draft found on this device
+                </p>
+                <p className="mt-1 break-all font-mono text-xs text-slate-700">
+                  {savedDraftId}
+                </p>
                 <Button
                   className="mt-3 w-full bg-teal-700 text-white hover:bg-teal-800"
-                  onClick={() => continueWithDraftId(savedDraftId, savedDraftToken)}
+                  onClick={() =>
+                    continueWithDraftId(savedDraftId, savedDraftToken)
+                  }
                 >
                   Continue saved draft
                 </Button>
               </div>
             ) : savedDraftId ? (
               <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
-                This saved draft needs a fresh secure resume link. Use your email below and we&apos;ll send it.
+                This saved draft needs a fresh secure resume link. Use your
+                email below and we&apos;ll send it.
               </div>
             ) : (
               <div className="rounded-lg border border-dashed border-slate-300 p-3 text-sm text-slate-600">
@@ -102,7 +114,12 @@ export default function ApplyResumePage() {
                 placeholder="you@example.com"
                 required
               />
-              <Button type="submit" variant="outline" className="w-full" disabled={loading}>
+              <Button
+                type="submit"
+                variant="outline"
+                className="w-full"
+                disabled={loading}
+              >
                 {loading ? 'Sending...' : 'Email me a secure resume link'}
               </Button>
             </form>
@@ -118,6 +135,6 @@ export default function ApplyResumePage() {
           </CardContent>
         </Card>
       </section>
-    </main>
+    </PublicUtilityFrame>
   )
 }

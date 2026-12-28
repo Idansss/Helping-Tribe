@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface Branch {
   id: string
@@ -122,13 +124,8 @@ export default function AdminBranchesPage() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">Branches</h1>
-          <p className="text-xs text-slate-500">
-            Create independent sub-portals for different states, campuses or
-            partner organizations.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Branches</>} description={<>Create independent sub-portals for different states, campuses or
+            partner organizations.</>} />
         <Button
           className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
           onClick={() => setShowForm(true)}
@@ -186,7 +183,7 @@ export default function AdminBranchesPage() {
                           className="h-7 text-xs"
                         />
                       ) : (
-                        <Badge variant="outline" className="text-[11px]">
+                        <Badge variant="outline" className="text-[0.6875rem]">
                           {branch.domain}
                         </Badge>
                       )}
@@ -200,7 +197,7 @@ export default function AdminBranchesPage() {
                           <Button
                             type="button"
                             size="sm"
-                            className="h-7 px-3 text-[11px] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                            className="h-7 px-3 text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
                             onClick={handleSaveEdit}
                           >
                             Save
@@ -209,7 +206,7 @@ export default function AdminBranchesPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-slate-600"
+                            className="h-7 px-3 text-[0.6875rem] text-slate-600"
                             onClick={handleCancelEdit}
                           >
                             Cancel
@@ -221,7 +218,7 @@ export default function AdminBranchesPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-slate-600"
+                            className="h-7 px-3 text-[0.6875rem] text-slate-600"
                             onClick={() => handleStartEdit(branch)}
                           >
                             Edit
@@ -230,7 +227,7 @@ export default function AdminBranchesPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-red-600 hover:text-red-700"
+                            className="h-7 px-3 text-[0.6875rem] text-red-600 hover:text-red-700"
                             onClick={() => handleDeleteBranch(branch.id)}
                           >
                             Delete
@@ -309,7 +306,7 @@ export default function AdminBranchesPage() {
           learning paths, while still sharing the same core HELP Foundations
           curriculum.
         </p>
-        <p className="text-[11px] text-slate-500">
+        <p className="text-[0.6875rem] text-slate-500">
           A future wizard can walk admins through creating a branch, mapping
           courses, and choosing which features to expose per branch.
         </p>

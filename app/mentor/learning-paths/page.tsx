@@ -8,6 +8,8 @@ import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Badge } from '@/components/ui/badge'
 import { Layers3 } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type LearningPath = {
   id: string
@@ -66,15 +68,8 @@ export default function MentorLearningPathsPage() {
   return (
     <div className="space-y-4">
         <div className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-2xl font-bold text-slate-900">
-              Learning paths
-            </h1>
-            <p className="text-sm text-slate-600 max-w-xl">
-              Guide learners through curated sequences of courses to achieve
-              specific counseling milestones.
-            </p>
-          </div>
+          <PageIntro  eyebrow="Your facilitator workspace" title={<>Learning paths</>} description={<>Guide learners through curated sequences of courses to achieve
+              specific counseling milestones.</>} />
           <Button
             className="bg-teal-600 hover:bg-teal-800 text-white text-xs"
             onClick={openForm}
@@ -104,7 +99,7 @@ export default function MentorLearningPathsPage() {
                   Use these to guide learners step-by-step through the curriculum.
                 </p>
               </div>
-              <Badge variant="outline" className="text-[11px]">
+              <Badge variant="outline" className="text-[0.6875rem]">
                 {paths.length} paths
               </Badge>
             </div>

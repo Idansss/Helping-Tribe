@@ -7,6 +7,8 @@ import { Input } from '@/components/ui/input'
 import { Bell, Search } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface NotificationRule {
   id: string
@@ -75,16 +77,9 @@ export default function AdminNotificationsPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">
-            Notifications
-          </h1>
-          <p className="text-xs text-slate-500">
-            Configure emails and in-app alerts for assignments, completions and
-            ethics-related events.
-          </p>
-        </div>
-        <Badge className="text-[11px] bg-emerald-50 text-emerald-700 border border-emerald-200">
+        <PageIntro  eyebrow="Programme operations" title={<>Notifications</>} description={<>Configure emails and in-app alerts for assignments, completions and
+            ethics-related events.</>} />
+        <Badge className="text-[0.6875rem] bg-emerald-50 text-emerald-700 border border-emerald-200">
           {activeCount} active rules
         </Badge>
       </div>
@@ -135,7 +130,7 @@ export default function AdminNotificationsPage() {
             </div>
 
             <div className="overflow-x-auto rounded-md border border-slate-200">
-              <table className="w-full text-[11px]">
+              <table className="w-full text-[0.6875rem]">
                 <thead>
                   <tr className="bg-slate-50 text-slate-500">
                     <th className="px-3 py-2 text-left font-medium">Rule</th>
@@ -167,8 +162,8 @@ export default function AdminNotificationsPage() {
                           variant={rule.enabled ? 'outline' : 'ghost'}
                           className={
                             rule.enabled
-                              ? 'h-7 px-3 text-[11px] border-emerald-300 text-emerald-700 bg-emerald-50'
-                              : 'h-7 px-3 text-[11px] border-slate-200 text-slate-500'
+                              ? 'h-7 px-3 text-[0.6875rem] border-emerald-300 text-emerald-700 bg-emerald-50'
+                              : 'h-7 px-3 text-[0.6875rem] border-slate-200 text-slate-500'
                           }
                           onClick={() => toggleRuleEnabled(rule.id)}
                         >
@@ -183,14 +178,14 @@ export default function AdminNotificationsPage() {
 
             {selectedRule && (
               <Card className="mt-3 p-3 space-y-1.5 bg-slate-50/80 border-dashed border-slate-200">
-                <p className="text-[11px] font-semibold text-slate-900">
+                <p className="text-[0.6875rem] font-semibold text-slate-900">
                   Preview: {selectedRule.name}
                 </p>
-                <p className="text-[11px] text-slate-500">
+                <p className="text-[0.6875rem] text-slate-500">
                   Sent to <span className="font-medium">{selectedRule.recipient}</span> when{' '}
                   <span className="font-medium">{selectedRule.event}</span> occurs.
                 </p>
-                <div className="mt-2 rounded-md bg-white border border-slate-200 px-3 py-2 text-[11px] text-slate-700">
+                <div className="mt-2 rounded-md bg-white border border-slate-200 px-3 py-2 text-[0.6875rem] text-slate-700">
                   {RULE_MESSAGES[selectedRule.id] ??
                     'This is where your email / in‑app message template will appear.'}
                 </div>
@@ -215,10 +210,10 @@ export default function AdminNotificationsPage() {
         </Tabs>
 
         <Card className="p-3 mt-2 space-y-1.5">
-          <p className="text-[11px] font-semibold text-slate-900">
+          <p className="text-[0.6875rem] font-semibold text-slate-900">
             Events catalog
           </p>
-          <p className="text-[11px] text-slate-600">
+          <p className="text-[0.6875rem] text-slate-600">
             Examples: assignment grading, assignment submission, certificate
             issued, course assignment, course completion, user addition/signup.
           </p>

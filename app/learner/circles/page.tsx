@@ -4,18 +4,15 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { PeerCircleList } from '@/components/lms/PeerCircleList'
 import { ActivityGate } from '@/components/lms/ActivityGate'
 import { useActivityGate } from '@/lib/hooks/useActivityGate'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 export default function LearnerCirclesPage() {
   const gate = useActivityGate('peer_learning')
 
   return (
     <div className="space-y-6 max-w-5xl">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">Peer Circles</h1>
-        <p className="text-slate-600 mt-1">
-          Helping skills are best learned together. Join Peer Learning Circles for discussion, role-play, and support with other trainees. Participation is central to the HELP Foundations methodology.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your community" title={<>Peer Circles</>} description={<>Helping skills are best learned together. Join Peer Learning Circles for discussion, role-play, and support with other trainees. Participation is central to the HELP Foundations methodology.</>} />
       <ActivityGate {...gate}>
         <Card className="border-slate-200">
           <CardHeader>

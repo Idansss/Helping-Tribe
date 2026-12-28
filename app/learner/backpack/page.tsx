@@ -7,6 +7,8 @@ import { Badge } from '@/components/ui/badge'
 import { Backpack, Trash2, FolderOpen, FileText } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import Link from 'next/link'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface SavedItem {
   id: string
@@ -52,12 +54,7 @@ export default function LearnerBackpackPage() {
 
   return (
     <div className="space-y-8 max-w-4xl">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">My Backpack</h1>
-        <p className="text-slate-600 mt-1">
-          Saved resources and bookmarks for quick access in the field. Add items from the Resource Directory or Quick Reference Tools.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your toolkit" title={<>My Backpack</>} description={<>Saved resources and bookmarks for quick access in the field. Add items from the Resource Directory or Quick Reference Tools.</>} />
 
       <Card className="border-slate-200">
         <CardHeader>
@@ -95,7 +92,7 @@ export default function LearnerBackpackPage() {
                       <FileText className="h-4 w-4 text-slate-500 shrink-0" />
                     )}
                     <span className="text-sm font-medium text-slate-900 truncate">{item.title || 'Saved item'}</span>
-                    <Badge variant="secondary" className="text-[10px] shrink-0">{item.resource_type}</Badge>
+                    <Badge variant="secondary" className="text-[0.625rem] shrink-0">{item.resource_type}</Badge>
                   </div>
                   <div className="flex items-center gap-1 shrink-0">
                     <button type="button" onClick={() => remove(item.id)} className="p-1.5 text-slate-500 hover:text-red-600" aria-label="Remove">

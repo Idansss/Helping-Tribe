@@ -20,6 +20,8 @@ import {
   Target,
 } from 'lucide-react'
 import Link from 'next/link'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const HELP_MODULES = [
   { week: 1, title: 'Helping Profession, Ethics, Cultural Competence', theme: 'Foundations' },
@@ -107,12 +109,7 @@ export default function LearnerCourseModulesPage() {
 
   return (
     <div className="space-y-8 max-w-5xl">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">My Course</h1>
-        <p className="text-slate-600 mt-1">
-          HELP Foundations Training — 9-week program in mental health and psychosocial support. Complete modules, attend Peer Learning Circles, and submit your Learning Journal to progress.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your learning space" title={<>My Course</>} description={<>HELP Foundations Training — 9-week program in mental health and psychosocial support. Complete modules, attend Peer Learning Circles, and submit your Learning Journal to progress.</>} />
 
       <LearnerOnboardingVideos
         title="Before you begin"
@@ -158,8 +155,8 @@ export default function LearnerCourseModulesPage() {
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
                         <span className={`text-xs font-medium ${locked ? 'text-slate-400' : 'text-slate-500'}`}>Week {mod.week}</span>
-                        <Badge variant="secondary" className={`text-[10px] ${locked ? 'opacity-50' : ''}`}>{mod.theme}</Badge>
-                        {locked && <span className="text-[10px] text-slate-400">Complete Week {mod.week - 1} first</span>}
+                        <Badge variant="secondary" className={`text-[0.625rem] ${locked ? 'opacity-50' : ''}`}>{mod.theme}</Badge>
+                        {locked && <span className="text-[0.625rem] text-slate-400">Complete Week {mod.week - 1} first</span>}
                       </div>
                       <h3 className={`font-semibold truncate ${locked ? 'text-slate-400' : 'text-slate-900'}`}>{mod.title}</h3>
                     </div>

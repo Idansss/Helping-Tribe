@@ -16,7 +16,7 @@ export function MessagingAvatar({
   size = 'md',
   className,
 }: MessagingAvatarProps) {
-  const dimension = size === 'sm' ? 'size-8 text-[11px]' : 'size-10 text-xs'
+  const dimension = size === 'sm' ? 'size-8 text-[0.6875rem]' : 'size-10 text-xs'
 
   if (avatarUrl) {
     return (

@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 import { Badge } from '@/components/ui/badge'
-import { Send, Clock, User, Reply, Trash2 } from 'lucide-react'
+import { ArrowLeft, Send, Clock, User, Reply, Trash2 } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { formatDistanceToNow } from 'date-fns'
 import { Profile } from '@/types'
@@ -201,9 +201,9 @@ export function DiscussionThread({ moduleId }: { moduleId: string }) {
     <div className="max-w-4xl mx-auto space-y-6">
       <div>
         <Button variant="ghost" asChild className="mb-4">
-          <Link href="/learner/discussions">← Back to all discussions</Link>
+          <Link href="/learner/discussions"><ArrowLeft className="mr-2 h-4 w-4" aria-hidden="true" />Back to all discussions</Link>
         </Button>
-        <h1 className="text-4xl font-bold">Discussion</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Discussion</h1>
         {prompt.module && (
           <div className="flex items-center gap-2 mt-2">
             <Badge variant="outline">Week {prompt.module.week_number}</Badge>
@@ -234,7 +234,7 @@ export function DiscussionThread({ moduleId }: { moduleId: string }) {
             value={replyingTo ? replyText : newResponse}
             onChange={(e) => replyingTo ? setReplyText(e.target.value) : setNewResponse(e.target.value)}
             placeholder="Share your thoughts, experiences, or insights..."
-            className="min-h-[120px]"
+            className="min-h-[7.5rem]"
           />
           <div className="flex items-center justify-between">
             {replyingTo && (

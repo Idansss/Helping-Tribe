@@ -1,9 +1,10 @@
 'use client'
 
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent, CardHeader } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Button } from '@/components/ui/button'
@@ -46,7 +47,11 @@ export default function SetPasswordPage() {
     e.preventDefault()
     if (!token) return
     if (newPassword.length < 8) {
-      toast({ variant: 'destructive', title: 'Password too short', description: 'Use at least 8 characters.' })
+      toast({
+        variant: 'destructive',
+        title: 'Password too short',
+        description: 'Use at least 8 characters.',
+      })
       return
     }
     if (newPassword !== confirmPassword) {
@@ -68,11 +73,18 @@ export default function SetPasswordPage() {
       const json = await res.json()
       if (!res.ok) throw new Error(json?.error || 'Failed to set password')
 
-      toast({ title: 'Password set', description: 'You can now log in with Matric Number + Password.' })
+      toast({
+        title: 'Password set',
+        description: 'You can now log in with Matric Number + Password.',
+      })
       router.push('/student/login')
       router.refresh()
     } catch (e: any) {
-      toast({ variant: 'destructive', title: 'Failed', description: e?.message || 'Error' })
+      toast({
+        variant: 'destructive',
+        title: 'Failed',
+        description: e?.message || 'Error',
+      })
     } finally {
       setSaving(false)
     }
@@ -82,10 +94,10 @@ export default function SetPasswordPage() {
   const paymentRequired = invalidReason === 'PAYMENT_REQUIRED'
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 flex items-center justify-center px-4 py-10">
+    <PublicUtilityFrame>
       <Card className="w-full max-w-md border-slate-200 bg-white">
         <CardHeader>
-          <CardTitle>Set your password</CardTitle>
+          <h1 data-page-title="">Set your password</h1>
           <p className="text-sm text-slate-600">
             {loading
               ? 'Validating link…'
@@ -147,6 +159,6 @@ export default function SetPasswordPage() {
           )}
         </CardContent>
       </Card>
-    </div>
+    </PublicUtilityFrame>
   )
 }

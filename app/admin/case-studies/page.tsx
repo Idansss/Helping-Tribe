@@ -25,6 +25,8 @@ import {
 import { createClient } from '@/lib/supabase/client'
 import { Briefcase, Plus, Pencil, Trash2, ArrowLeft, Loader2 } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type CaseStudyRow = {
   id: string
@@ -172,12 +174,7 @@ export default function AdminCaseStudiesPage() {
         </Button>
       </div>
       <div className="flex items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Case Studies</h1>
-          <p className="text-sm text-slate-600 mt-1">
-            Create and edit case studies. Learners see them in the Case Study Bank; mentors can view and assign them.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Case Studies</>} description={<>Create and edit case studies. Learners see them in the Case Study Bank; mentors can view and assign them.</>} />
         <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
           <Plus className="h-4 w-4 mr-2" />
           Add case study

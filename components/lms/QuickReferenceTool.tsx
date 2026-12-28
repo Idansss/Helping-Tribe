@@ -237,36 +237,36 @@ function generatePrintableContent(tool: QuickReferenceTool): string {
   <style>
     body {
       font-family: Arial, sans-serif;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 20px;
+      max-width: 50rem;
+      margin: 2.5rem auto;
+      padding: 1.25rem;
       line-height: 1.6;
     }
     h1 {
       color: #7c3aed;
       border-bottom: 2px solid #7c3aed;
-      padding-bottom: 10px;
+      padding-bottom: 0.625rem;
     }
     h2 {
       color: #6d28d9;
-      margin-top: 30px;
+      margin-top: 1.875rem;
     }
     .description {
       font-style: italic;
       color: #666;
-      margin-bottom: 20px;
+      margin-bottom: 1.25rem;
     }
     @media print {
-      body { margin: 0; padding: 15px; }
+      body { margin: 0; padding: 0.9375rem; }
       .no-print { display: none; }
     }
   </style>
 </head>
 <body>
-  <h1>${tool.title}</h1>
+  <h1 data-page-title="">${tool.title}</h1>
   ${tool.content.description ? `<p class="description">${tool.content.description}</p>` : ''}
   ${generateContentHTML(tool.content, tool.tool_type)}
-  <div class="no-print" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; text-align: center; color: #666; font-size: 12px;">
+  <div class="no-print" style="margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #ddd; text-align: center; color: #666; font-size: 0.75rem;">
     <p>HELP Foundations Training - Quick Reference Tool</p>
     <p>Generated on ${new Date().toLocaleDateString()}</p>
   </div>
@@ -279,7 +279,7 @@ function generateContentHTML(content: any, toolType: string): string {
   // Similar logic to PreviewContent but returns HTML string
   if (toolType === 'stages_of_helping' && content.stages) {
     return content.stages.map((stage: any) => `
-      <div style="margin-bottom: 20px; padding: 15px; background: #f5f5f5; border-radius: 5px;">
+      <div style="margin-bottom: 1.25rem; padding: 0.9375rem; background: #f5f5f5; border-radius: 0.3125rem;">
         <h2>${stage.stage}</h2>
         <p>${stage.description}</p>
         <p><strong>Key Skills:</strong> ${stage.key_skills?.join(', ')}</p>

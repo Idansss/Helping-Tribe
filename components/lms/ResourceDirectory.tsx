@@ -124,17 +124,7 @@ export function ResourceDirectory() {
   }
 
   if (tableMissing) {
-    return (
-      <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
-        <p className="font-medium">Resource Directory is not set up yet.</p>
-        <p className="mt-1 text-amber-800">
-          An admin needs to run the setup script in Supabase. After that, admins and mentors can add resources from their portals.
-        </p>
-        <p className="mt-2 text-xs text-amber-700">
-          Run <code className="rounded bg-amber-100 px-1">supabase/scripts/create_resources_and_admin_policies.sql</code> in Supabase Dashboard → SQL Editor.
-        </p>
-      </div>
-    )
+    return <div className="experience-unavailable" role="status"><h3>Your resource directory is taking a moment.</h3><p>Please check back shortly, or contact your facilitator if you need a resource now.</p></div>
   }
 
   return (
@@ -196,7 +186,7 @@ export function ResourceDirectory() {
                       resourceType="resource"
                       title={resource.title}
                     />
-                    <Badge className={`text-[10px] ${CATEGORY_COLORS[resource.category] || 'bg-slate-100 text-slate-800'}`}>
+                    <Badge className={`text-[0.625rem] ${CATEGORY_COLORS[resource.category] || 'bg-slate-100 text-slate-800'}`}>
                       {CATEGORY_LABELS[resource.category] || resource.category}
                     </Badge>
                   </div>
@@ -250,7 +240,7 @@ export function ResourceDirectory() {
                 {resource.tags && resource.tags.length > 0 && (
                   <div className="flex flex-wrap gap-1 pt-1">
                     {resource.tags.slice(0, 4).map((tag, idx) => (
-                      <Badge key={idx} variant="secondary" className="text-[10px] font-normal">
+                      <Badge key={idx} variant="secondary" className="text-[0.625rem] font-normal">
                         {tag}
                       </Badge>
                     ))}

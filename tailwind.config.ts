@@ -10,6 +10,7 @@ const config: Config = {
     './*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
+    screens: { sm: '512px', md: '614.4px', lg: '819.2px', xl: '1024px', '2xl': '1228.8px' },
     extend: {
       fontFamily: {
         sans: ['var(--font-body)', 'system-ui', 'sans-serif'],

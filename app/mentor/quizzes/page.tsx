@@ -25,6 +25,8 @@ import {
 import { createClient } from '@/lib/supabase/client'
 import { ArrowLeft, Plus, Pencil, Trash2, ListChecks, Loader2 } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type QuizRow = {
   id: string
@@ -271,12 +273,7 @@ export default function MentorQuizzesPage() {
         </Button>
       </div>
       <div className="flex items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Quizzes</h1>
-          <p className="text-sm text-slate-600 mt-1">
-            Create quizzes and set correct answers. Learners see published quizzes; once they submit an answer it is locked and cannot be changed.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Your facilitator workspace" title={<>Quizzes</>} description={<>Create quizzes and set correct answers. Learners see published quizzes; once they submit an answer it is locked and cannot be changed.</>} />
         <Button onClick={openCreateQuiz} className="bg-teal-600 hover:bg-teal-700 text-white">
           <Plus className="h-4 w-4 mr-2" />
           Add quiz

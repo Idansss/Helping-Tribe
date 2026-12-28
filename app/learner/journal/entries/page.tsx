@@ -4,6 +4,8 @@ import { Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { LearningJournal } from '@/components/lms/LearningJournal'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 function JournalEntriesContent() {
   const searchParams = useSearchParams()
@@ -11,12 +13,7 @@ function JournalEntriesContent() {
 
   return (
     <div className="space-y-6 max-w-4xl px-4 sm:px-6">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">Learning Journal</h1>
-        <p className="text-slate-600 mt-1">
-          Reflect on your personal growth, emotional intelligence, and professional development throughout the HELP Foundations Training. Weekly reflective journals are required for graduation.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your learning space" title={<>Learning Journal</>} description={<>Reflect on your personal growth, emotional intelligence, and professional development throughout the HELP Foundations Training. Weekly reflective journals are required for graduation.</>} />
       <Card className="border-slate-200">
         <CardHeader>
           <CardTitle className="text-base">Reflective practice</CardTitle>

@@ -1,3 +1,4 @@
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { APPLICATION_REVIEW_DAYS, PROGRAM_FULL_NAME } from '@/lib/brand/program'
@@ -19,12 +20,12 @@ export default async function ApplySuccessPage({ searchParams }: SuccessPageProp
   const applicationId = Array.isArray(idParam) ? idParam[0] : idParam
 
   return (
-    <main id="main-content" className="min-h-screen bg-slate-50 px-4 py-10 text-slate-900">
+    <PublicUtilityFrame>
       <section className="mx-auto max-w-2xl rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm md:p-8">
         <p className="inline-flex rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
           Application submitted
         </p>
-        <h1 className="mt-3 text-2xl font-bold tracking-tight md:text-3xl">
+        <h1 data-page-title="" className="mt-3 text-2xl font-bold tracking-tight md:text-3xl">
           Thank you. Your application has been received.
         </h1>
 
@@ -53,6 +54,6 @@ export default async function ApplySuccessPage({ searchParams }: SuccessPageProp
           </Link>
         </div>
       </section>
-    </main>
+    </PublicUtilityFrame>
   )
 }

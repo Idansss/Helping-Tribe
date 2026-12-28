@@ -5,6 +5,8 @@ import { Badge } from '@/components/ui/badge'
 import { Progress } from '@/components/ui/progress'
 import { Brain, Heart, Shield, MessageSquare, Users, BookOpen } from 'lucide-react'
 import Link from 'next/link'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const SKILL_AREAS = [
   { icon: Shield, name: 'Ethics & boundaries', desc: 'Confidentiality, cultural competence, professional limits', module: 'Modules 1–2' },
@@ -18,12 +20,7 @@ const SKILL_AREAS = [
 export default function LearnerSkillsPage() {
   return (
     <div className="max-w-4xl space-y-8">
-      <div>
-        <h1 className="text-2xl font-bold text-foreground">Skills</h1>
-        <p className="mt-1 text-muted-foreground">
-          The HELP Foundations Training builds skills and ethical practice for mental health and psychosocial support. Track how each module contributes to your development as an effective, ethical helper.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your learning space" title={<>Skills</>} description={<>The HELP Foundations Training builds skills and ethical practice for mental health and psychosocial support. Track how each module contributes to your development as an effective, ethical helper.</>} />
 
       <Card>
         <CardHeader>
@@ -41,7 +38,7 @@ export default function LearnerSkillsPage() {
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-2 flex-wrap">
                   <span className="font-semibold text-foreground">{name}</span>
-                  <Badge variant="outline" className="text-[10px]">{module}</Badge>
+                  <Badge variant="outline" className="text-[0.625rem]">{module}</Badge>
                 </div>
                 <p className="mt-0.5 text-sm text-muted-foreground">{desc}</p>
               </div>

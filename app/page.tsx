@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <div className="public-shell min-h-screen">
+    <div className="public-shell ht-landing min-h-screen">
       <JsonLd data={courseJsonLd()} />
       <LandingMotion />
       <LandingNav />

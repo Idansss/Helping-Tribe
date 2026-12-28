@@ -165,7 +165,7 @@ export function PeerReview({ assignmentId, submissionId, onReviewSubmitted }: Pe
               value={strengths}
               onChange={(e) => setStrengths(e.target.value)}
               placeholder="Be specific about what worked well in their submission..."
-              className="min-h-[100px]"
+              className="min-h-[6.25rem]"
             />
           </div>
 
@@ -178,7 +178,7 @@ export function PeerReview({ assignmentId, submissionId, onReviewSubmitted }: Pe
               value={improvements}
               onChange={(e) => setImprovements(e.target.value)}
               placeholder="Constructive suggestions for improvement..."
-              className="min-h-[100px]"
+              className="min-h-[6.25rem]"
             />
           </div>
 
@@ -239,7 +239,7 @@ export function PeerReview({ assignmentId, submissionId, onReviewSubmitted }: Pe
                   <p className="text-sm text-gray-700">{review.strengths}</p>
                 </div>
                 <div>
-                  <p className="text-sm font-medium text-purple-700 mb-1">→ Suggestions:</p>
+                  <p className="text-sm font-medium text-purple-700 mb-1">Suggestions:</p>
                   <p className="text-sm text-gray-700">{review.improvements}</p>
                 </div>
               </div>

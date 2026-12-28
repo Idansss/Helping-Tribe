@@ -30,7 +30,7 @@ export function MessageComposer({
   error,
 }: MessageComposerProps) {
   const textareaRef = useRef<HTMLTextAreaElement>(null)
-  const isDesktop = useMediaQuery(1024)
+  const isDesktop = useMediaQuery(819.2)
   const canSend = Boolean(value.trim()) && !disabled && !sending
 
   useEffect(() => {
@@ -75,7 +75,7 @@ export function MessageComposer({
             disabled={disabled || sending}
             rows={1}
             className={cn(
-              'min-h-[44px] max-h-[160px] resize-none border-0 bg-transparent px-2 py-2.5 shadow-none focus-visible:ring-0',
+              'min-h-[2.75rem] max-h-[10rem] resize-none border-0 bg-transparent px-2 py-2.5 shadow-none focus-visible:ring-0',
               'placeholder:text-muted-foreground/70'
             )}
             aria-describedby="messaging-composer-hint"

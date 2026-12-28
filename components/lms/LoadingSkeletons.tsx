@@ -16,47 +16,34 @@ export function PageTitleSkeleton() {
 /** Dashboard: welcome + 4 stat cards + activity + sidebar */
 export function DashboardSkeleton() {
   return (
-    <div className="space-y-6 max-w-7xl mx-auto">
-      <PageTitleSkeleton />
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-        {[1, 2, 3, 4].map((i) => (
-          <Card key={i} className="p-4">
-            <div className="flex items-center gap-2">
-              <Skeleton className="h-9 w-9 rounded-lg" />
-              <div className="space-y-1">
-                <Skeleton className="h-3 w-20" />
-                <Skeleton className="h-5 w-12" />
-              </div>
-            </div>
-          </Card>
-        ))}
+    <div
+      className="tribe-dashboard dashboard-loading"
+      role="status"
+      aria-label="Loading your dashboard"
+    >
+      <div className="dashboard-intro">
+        <div className="space-y-3">
+          <Skeleton className="h-3 w-28" />
+          <Skeleton className="h-9 w-64 max-w-full" />
+          <Skeleton className="h-3 w-72 max-w-full" />
+        </div>
       </div>
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div className="lg:col-span-2 space-y-6">
-          <Card className="p-5">
-            <Skeleton className="h-6 w-48 mb-2" />
-            <Skeleton className="h-4 w-full mb-4" />
-            <Skeleton className="h-32 w-full rounded-lg" />
-          </Card>
-          <Card className="p-5">
-            <Skeleton className="h-6 w-56 mb-2" />
-            <div className="flex gap-2 mt-4">
-              {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => (
-                <Skeleton key={i} className="h-10 flex-1 rounded" />
-              ))}
+      <div className="dashboard-layout">
+        <div className="dashboard-primary">
+          <Skeleton className="h-[19.375rem] w-full rounded-[1.4375rem]" />
+          <div className="dashboard-panel">
+            <Skeleton className="h-5 w-44" />
+            <div className="mt-7 flex items-center gap-6">
+              <Skeleton className="size-24 shrink-0 rounded-full" />
+              <Skeleton className="h-12 w-full rounded-xl" />
             </div>
-          </Card>
+          </div>
+          <div className="dashboard-tools-grid">
+            <Skeleton className="h-64 w-full rounded-[1.375rem]" />
+            <Skeleton className="h-64 w-full rounded-[1.375rem]" />
+          </div>
         </div>
-        <div className="space-y-6">
-          <Card className="p-5">
-            <Skeleton className="h-6 w-40 mb-2" />
-            <div className="space-y-3 mt-4">
-              {[1, 2, 3].map((i) => (
-                <Skeleton key={i} className="h-12 w-full" />
-              ))}
-            </div>
-          </Card>
-        </div>
+        <Skeleton className="h-[33.75rem] w-full rounded-[1.375rem]" />
       </div>
     </div>
   )

@@ -34,6 +34,8 @@ import {
   ChevronUp,
   ChevronDown,
 } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type ModuleOption = { id: string; title: string; week: number }
 
@@ -226,15 +228,8 @@ export default function MentorDiscussionsPage() {
         </Button>
       </div>
       <div className="flex items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <MessageSquare className="h-7 w-7 text-teal-600" />
-            Discussions
-          </h1>
-          <p className="text-sm text-slate-600 mt-1">
-            Manage discussion prompts by module and view forum activity. Same prompts learners see; add or edit here so the forum is never empty.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Your facilitator workspace" title={<><MessageSquare className="h-7 w-7 text-teal-600" />
+            Discussions</>} description={<>Manage discussion prompts by module and view forum activity. Same prompts learners see; add or edit here so the forum is never empty.</>} />
         <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
           <Plus className="h-4 w-4 mr-2" />
           Add prompt

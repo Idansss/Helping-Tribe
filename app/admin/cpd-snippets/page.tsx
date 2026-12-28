@@ -25,6 +25,8 @@ import {
 import { createClient } from '@/lib/supabase/client'
 import { GraduationCap, Plus, Pencil, Trash2, ArrowLeft, Loader2, Search } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type Snippet = {
   id: string
@@ -162,15 +164,8 @@ export default function AdminCpdSnippetsPage() {
       </div>
 
       <div className="flex items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <GraduationCap className="h-6 w-6 text-teal-600" />
-            CPD Snippets
-          </h1>
-          <p className="text-sm text-slate-600 mt-1">
-            Short learning cards for Continuing Professional Development. Visible to mentors and learners.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<><GraduationCap className="h-6 w-6 text-teal-600" />
+            CPD Snippets</>} description={<>Short learning cards for Continuing Professional Development. Visible to mentors and learners.</>} />
         <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
           <Plus className="h-4 w-4 mr-2" />
           Add snippet
@@ -236,10 +231,10 @@ export default function AdminCpdSnippetsPage() {
                     <td className="py-3 pr-4">
                       <div className="flex flex-wrap gap-1">
                         {(row.tags ?? []).slice(0, 3).map((tag) => (
-                          <Badge key={tag} variant="outline" className="text-[10px] text-slate-600">{tag}</Badge>
+                          <Badge key={tag} variant="outline" className="text-[0.625rem] text-slate-600">{tag}</Badge>
                         ))}
                         {(row.tags ?? []).length > 3 && (
-                          <Badge variant="outline" className="text-[10px] text-slate-400">+{row.tags.length - 3}</Badge>
+                          <Badge variant="outline" className="text-[0.625rem] text-slate-400">+{row.tags.length - 3}</Badge>
                         )}
                       </div>
                     </td>

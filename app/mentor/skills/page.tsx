@@ -43,6 +43,8 @@ import {
 import { useToast } from '@/hooks/use-toast'
 import { Toaster } from '@/components/ui/toaster'
 import { createClient } from '@/lib/supabase/client'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type ProficiencyLevel = 'beginner' | 'intermediate' | 'advanced' | 'expert'
 type SkillCategory = 'core-counseling' | 'ethical' | 'clinical' | 'communication'
@@ -231,12 +233,7 @@ export default function MentorSkillsPage() {
       <Toaster />
       <div className="space-y-6">
         <div className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-2xl font-bold text-slate-900">Skills (Counseling competencies)</h1>
-            <p className="text-sm text-slate-600 max-w-xl">
-              Track and nurture counseling skills like Active Listening, Empathetic Response and Trauma‑Informed Care.
-            </p>
-          </div>
+          <PageIntro  eyebrow="Your facilitator workspace" title={<>Skills (Counseling competencies)</>} description={<>Track and nurture counseling skills like Active Listening, Empathetic Response and Trauma‑Informed Care.</>} />
         </div>
 
         <Card className="p-6 space-y-6">
@@ -355,7 +352,7 @@ export default function MentorSkillsPage() {
         </Card>
 
         <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
-          <DialogContent className="sm:max-w-[500px]">
+          <DialogContent className="sm:max-w-[31.25rem]">
             <DialogHeader>
               <DialogTitle>Update Skill Proficiency</DialogTitle>
               <DialogDescription>Update your proficiency level and progress for {editingSkill?.name}.</DialogDescription>

@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 import { Badge } from '@/components/ui/badge'
-import { Save, CheckCircle2, Lightbulb, Target } from 'lucide-react'
+import { ArrowLeft, Save, CheckCircle2, Lightbulb, Target } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { format } from 'date-fns'
 import Link from 'next/link'
@@ -170,11 +170,11 @@ export function CaseStudyViewer({ caseStudyId }: { caseStudyId: string }) {
     <div className="max-w-4xl mx-auto space-y-6">
       <div>
         <Button variant="ghost" asChild className="mb-4">
-          <Link href="/learner/cases">← Back to Case Studies</Link>
+          <Link href="/learner/cases"><ArrowLeft className="mr-2 h-4 w-4" aria-hidden="true" />Back to Case Studies</Link>
         </Button>
         <div className="flex items-start justify-between">
           <div>
-            <h1 className="text-4xl font-bold">{caseStudy.title}</h1>
+            <h1 data-page-title="" className="text-4xl font-bold">{caseStudy.title}</h1>
             <div className="flex items-center gap-2 mt-2">
               {caseStudy.module && (
                 <Badge variant="outline">
@@ -250,6 +250,8 @@ export function CaseStudyViewer({ caseStudyId }: { caseStudyId: string }) {
                   <Button
                     variant="ghost"
                     size="sm"
+                    aria-label={showHints[question.id] ? `Hide hint for question ${idx + 1}` : `Show hint for question ${idx + 1}`}
+                    aria-expanded={!!showHints[question.id]}
                     onClick={() => setShowHints(prev => ({
                       ...prev,
                       [question.id]: !prev[question.id]
@@ -270,7 +272,7 @@ export function CaseStudyViewer({ caseStudyId }: { caseStudyId: string }) {
                 value={answers[question.id] || ''}
                 onChange={(e) => handleAnswerChange(question.id, e.target.value)}
                 placeholder="Your answer..."
-                className="min-h-[120px]"
+                className="min-h-[7.5rem]"
               />
             </div>
           ))}
@@ -290,7 +292,7 @@ export function CaseStudyViewer({ caseStudyId }: { caseStudyId: string }) {
             value={reflection}
             onChange={(e) => setReflection(e.target.value)}
             placeholder="What did you learn from analyzing this case? What would you do differently? What insights did you gain?"
-            className="min-h-[150px]"
+            className="min-h-[9.375rem]"
           />
         </CardContent>
       </Card>

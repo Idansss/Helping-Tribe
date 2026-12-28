@@ -51,11 +51,11 @@ export function PracticeToolbar({
           <Icon className="size-4" aria-hidden="true" />
         </div>
         <div className="min-w-0">
-          <p className="truncate text-sm font-semibold leading-tight text-foreground sm:text-[15px]">
+          <p className="truncate text-sm font-semibold leading-tight text-foreground sm:text-[0.9375rem]">
             {persona.name}
             <span className="font-normal text-muted-foreground"> · {persona.shortLabel}</span>
           </p>
-          <p className="mt-0.5 flex items-center gap-1.5 text-[11px] text-muted-foreground sm:text-xs">
+          <p className="mt-0.5 flex items-center gap-1.5 text-[0.6875rem] text-muted-foreground sm:text-xs">
             <span
               className={cn(
                 'size-1.5 shrink-0 rounded-full',

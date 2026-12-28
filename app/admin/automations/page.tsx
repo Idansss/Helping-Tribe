@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface Rule {
   id: string
@@ -128,13 +130,8 @@ export default function AdminAutomationsPage() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">Automations</h1>
-          <p className="text-xs text-slate-500">
-            Set up rule-based workflows for enrollments, reminders, and ethics
-            escalation.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Automations</>} description={<>Set up rule-based workflows for enrollments, reminders, and ethics
+            escalation.</>} />
         <Button
           className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
           onClick={() => setShowForm(true)}
@@ -205,7 +202,7 @@ export default function AdminAutomationsPage() {
                     <td className="px-3 py-2 align-middle">
                       <Badge
                         variant="outline"
-                        className="border-emerald-300 text-emerald-700 text-[11px]"
+                        className="border-emerald-300 text-emerald-700 text-[0.6875rem]"
                       >
                         Enabled
                       </Badge>
@@ -216,7 +213,7 @@ export default function AdminAutomationsPage() {
                           <Button
                             type="button"
                             size="sm"
-                            className="h-7 px-3 text-[11px] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                            className="h-7 px-3 text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
                             onClick={handleSaveEdit}
                           >
                             Save
@@ -225,7 +222,7 @@ export default function AdminAutomationsPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-slate-600"
+                            className="h-7 px-3 text-[0.6875rem] text-slate-600"
                             onClick={handleCancelEdit}
                           >
                             Cancel
@@ -237,7 +234,7 @@ export default function AdminAutomationsPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-slate-600"
+                            className="h-7 px-3 text-[0.6875rem] text-slate-600"
                             onClick={() => handleStartEdit(rule)}
                           >
                             Edit
@@ -246,7 +243,7 @@ export default function AdminAutomationsPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-red-600 hover:text-red-700"
+                            className="h-7 px-3 text-[0.6875rem] text-red-600 hover:text-red-700"
                             onClick={() => handleDeleteRule(rule.id)}
                           >
                             Delete
@@ -340,9 +337,9 @@ export default function AdminAutomationsPage() {
           one or more actions to perform automatically.
         </p>
         <ul className="space-y-1.5 text-xs text-slate-700">
-          <li>On user signup → assign onboarding course.</li>
-          <li>On course completion → issue certificate &amp; notify mentor.</li>
-          <li>On ethics quiz failed twice → notify admin and flag learner.</li>
+          <li>Assign an onboarding course when a user signs up.</li>
+          <li>Issue a certificate and notify the mentor when a course is completed.</li>
+          <li>Notify an admin when a learner needs support after two ethics quiz attempts.</li>
         </ul>
       </Card>
     </div>

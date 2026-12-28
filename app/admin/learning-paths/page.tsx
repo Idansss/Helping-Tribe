@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Badge } from '@/components/ui/badge'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface LearningPath {
   id: string
@@ -74,15 +76,8 @@ export default function AdminLearningPathsPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">
-            Learning paths
-          </h1>
-          <p className="text-xs text-slate-500">
-            Curate sequenced journeys across the 9‑week curriculum, electives,
-            and practicum.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Learning paths</>} description={<>Curate sequenced journeys across the 9‑week curriculum, electives,
+            and practicum.</>} />
         <Button
           className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
           onClick={openForm}
@@ -125,7 +120,7 @@ export default function AdminLearningPathsPage() {
                 Use these to assign journeys to cohorts or peer circles.
               </p>
             </div>
-            <Badge variant="outline" className="text-[11px]">
+            <Badge variant="outline" className="text-[0.6875rem]">
               {paths.length} paths
             </Badge>
           </div>

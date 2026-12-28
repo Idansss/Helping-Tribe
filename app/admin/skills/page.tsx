@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button'
 import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/components/ui/tabs'
 import { Badge } from '@/components/ui/badge'
 import { Input } from '@/components/ui/input'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface Skill {
   id: string
@@ -83,13 +85,8 @@ export default function AdminSkillsPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">Skills</h1>
-          <p className="text-xs text-slate-500">
-            Manage the counseling skill library, self-assessments and AI-driven
-            skill generation.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Skills</>} description={<>Manage the counseling skill library, self-assessments and AI-driven
+            skill generation.</>} />
         <Button
           className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
           onClick={() => setShowAddForm(true)}
@@ -119,7 +116,7 @@ export default function AdminSkillsPage() {
                 <span className="text-xs font-semibold text-slate-900">
                   Skill library
                 </span>
-                <Badge variant="outline" className="text-[10px]">
+                <Badge variant="outline" className="text-[0.625rem]">
                   {skills.length} skills
                 </Badge>
               </div>
@@ -138,18 +135,18 @@ export default function AdminSkillsPage() {
                       <p className="font-semibold text-slate-900">
                         {skill.name}
                       </p>
-                      <p className="text-[11px] text-slate-500">
+                      <p className="text-[0.6875rem] text-slate-500">
                         Level: {skill.level}
                       </p>
                     </div>
-                    <Badge variant="outline" className="text-[10px]">
+                    <Badge variant="outline" className="text-[0.625rem]">
                       Counseling skill
                     </Badge>
                   </div>
                 </Card>
               ))}
               {filteredSkills.length === 0 && (
-                <div className="col-span-full text-[11px] text-slate-500">
+                <div className="col-span-full text-[0.6875rem] text-slate-500">
                   No skills match “{search}”. Try another term.
                 </div>
               )}
@@ -169,7 +166,7 @@ export default function AdminSkillsPage() {
                 retry-after period, completion time.
               </li>
             </ul>
-            <p className="text-[11px] text-slate-500">
+            <p className="text-[0.6875rem] text-slate-500">
               An AI instruction field will allow you to describe your context
               (e.g. Nigerian counseling standards) so suggested skills fit your
               program.
@@ -206,7 +203,7 @@ export default function AdminSkillsPage() {
             <div className="space-y-1">
               <label
                 htmlFor="skill-name"
-                className="text-[11px] font-medium text-slate-700"
+                className="text-[0.6875rem] font-medium text-slate-700"
               >
                 Skill name
               </label>
@@ -221,7 +218,7 @@ export default function AdminSkillsPage() {
             <div className="space-y-1">
               <label
                 htmlFor="skill-level"
-                className="text-[11px] font-medium text-slate-700"
+                className="text-[0.6875rem] font-medium text-slate-700"
               >
                 Level
               </label>

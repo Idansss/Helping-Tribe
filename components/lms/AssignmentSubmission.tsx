@@ -225,7 +225,7 @@ export function AssignmentSubmission({ assignment }: { assignment: Assignment })
                 value={submissionText}
                 onChange={(e) => setSubmissionText(e.target.value)}
                 placeholder="Type your response here..."
-                className="min-h-[300px]"
+                className="min-h-[18.75rem]"
                 disabled={!canEdit}
               />
             </div>

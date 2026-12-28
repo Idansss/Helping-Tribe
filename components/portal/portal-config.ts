@@ -245,12 +245,13 @@ export const PORTAL_CONFIG: Readonly<Record<PortalRole, PortalConfig>> = {
 }
 
 export function isPortalItemActive(pathname: string, href: string) {
+  if (href === '/learner/course/modules' && pathname.startsWith('/learner/course/module/')) return true
   const exactOnly = href === '/admin' || href === '/mentor' || href === '/learner/dashboard'
   return pathname === href || (!exactOnly && pathname.startsWith(`${href}/`))
 }
 
 export function getPortalPageMeta(role: PortalRole, pathname: string): PortalPageMeta {
   const entries = Object.entries(PORTAL_CONFIG[role].pageMeta).sort(([a], [b]) => b.length - a.length)
-  const match = entries.find(([href]) => pathname === href || pathname.startsWith(`${href}/`))
+  const match = entries.find(([href]) => isPortalItemActive(pathname, href))
   return match?.[1] ?? genericMeta('Workspace', 'Helping Tribe Academy portal.')
 }

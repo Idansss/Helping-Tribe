@@ -14,6 +14,8 @@ import {
   writePortalProfileCache,
 } from '@/lib/portal-profile-cache'
 import { PORTAL_CONFIG } from '@/components/portal/portal-config'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const MENTOR_EXTRA_KEY = 'ht-mentor-profile-extra'
 const MENTOR_PORTAL_KEY = PORTAL_CONFIG.mentor.storageKey
@@ -188,12 +190,7 @@ export default function MentorSettingsPage() {
 
   return (
     <div className="space-y-4 max-w-3xl">
-      <div>
-        <h1 className="text-lg font-semibold text-slate-900">Mentor profile</h1>
-        <p className="text-xs text-slate-500">
-          Manage your personal details. Name and photo are saved to the database.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your facilitator workspace" title={<>Mentor profile</>} description={<>Manage your personal details. Name and photo are saved to the database.</>} />
 
       <Card className="p-4 space-y-4">
         <div className="flex items-center gap-3">
@@ -216,7 +213,7 @@ export default function MentorSettingsPage() {
           </div>
         </div>
 
-        <div className="text-[11px] text-slate-600">
+        <div className="text-[0.6875rem] text-slate-600">
           <label className="inline-flex items-center gap-2 cursor-pointer">
             <span className="px-3 py-1 rounded-md border border-slate-200 bg-slate-50 hover:bg-slate-100">
               {uploadingAvatar ? 'Uploading…' : 'Change photo'}
@@ -229,7 +226,7 @@ export default function MentorSettingsPage() {
               disabled={uploadingAvatar}
             />
           </label>
-          <span className="ml-2 text-[10px] text-slate-400">JPG or PNG, up to 2 MB.</span>
+          <span className="ml-2 text-[0.625rem] text-slate-400">JPG or PNG, up to 2 MB.</span>
         </div>
 
         <form onSubmit={handleSave} className="grid gap-3 text-xs md:grid-cols-2">
@@ -253,7 +250,7 @@ export default function MentorSettingsPage() {
               aria-readonly="true"
               className="text-xs bg-slate-50 cursor-not-allowed"
             />
-            <p className="text-[10px] text-slate-500">
+            <p className="text-[0.625rem] text-slate-500">
               This matches the email you use to sign in.
             </p>
           </div>
@@ -284,7 +281,7 @@ export default function MentorSettingsPage() {
               rows={3}
               className="text-xs"
             />
-            <p className="text-[10px] text-slate-500">
+            <p className="text-[0.625rem] text-slate-500">
               Appears on learner-facing pages where your profile is shown.
             </p>
           </div>
@@ -293,7 +290,7 @@ export default function MentorSettingsPage() {
               type="submit"
               size="sm"
               disabled={saving}
-              className="text-[11px] bg-teal-600 hover:bg-teal-700 text-white"
+              className="text-[0.6875rem] bg-teal-600 hover:bg-teal-700 text-white"
             >
               {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : 'Save changes'}
             </Button>

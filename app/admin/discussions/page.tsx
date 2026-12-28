@@ -34,6 +34,8 @@ import {
   ChevronUp,
   ChevronDown,
 } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type ModuleOption = { id: string; title: string; week: number }
 
@@ -228,15 +230,8 @@ export default function AdminDiscussionsPage() {
         </Button>
       </div>
       <div className="flex items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <MessageSquare className="h-7 w-7 text-teal-600" />
-            Discussions
-          </h1>
-          <p className="text-sm text-slate-600 mt-1">
-            Manage discussion prompts by module. Learners and mentors see these on the forum; add or edit prompts here so &quot;No discussion prompts yet&quot; is fixable without touching the DB.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<><MessageSquare className="h-7 w-7 text-teal-600" />
+            Discussions</>} description={<>Manage discussion prompts by module. Learners and mentors see these on the forum; add or edit prompts here so &quot;No discussion prompts yet&quot; is fixable without touching the DB.</>} />
         <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
           <Plus className="h-4 w-4 mr-2" />
           Add prompt

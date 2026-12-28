@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
 import { Bell, Loader2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
 import { formatDistanceToNow } from 'date-fns'
 
 export type NotificationRow = {
@@ -119,10 +120,10 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
   const iconClass = iconSize === 'sm' ? 'h-4 w-4' : 'h-5 w-5'
 
   return (
-    <div className="relative" data-dropdown>
+    <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger asChild>
       <button
         type="button"
-        onClick={() => setOpen((o) => !o)}
         className={className ?? 'rounded-lg p-2 text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground'}
         aria-label="Notifications"
         aria-expanded={open}
@@ -130,20 +131,13 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
       >
         <Bell className={iconClass} />
         {unreadCount > 0 && (
-          <span className="absolute right-0.5 top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-medium text-primary-foreground ring-2 ring-background">
+          <span className="absolute right-0.5 top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[0.625rem] font-medium text-primary-foreground ring-2 ring-background">
             {unreadCount > 9 ? '9+' : unreadCount}
           </span>
         )}
       </button>
-
-      {open && (
-        <>
-          <div
-            className="fixed inset-0 z-40"
-            aria-hidden
-            onClick={() => setOpen(false)}
-          />
-          <div role="dialog" aria-label="Notifications" className="absolute right-0 z-50 mt-2 w-[min(20rem,calc(100vw-1.5rem))] overflow-hidden rounded-xl border border-border bg-popover text-popover-foreground shadow-xl">
+      </PopoverTrigger>
+      <PopoverContent align="end" sideOffset={8} aria-label="Notifications" className="portal-floating w-[min(20rem,calc(100vw-1.5rem))] overflow-hidden">
             <div className="flex items-center justify-between border-b border-border px-3 py-2">
               <span className="text-xs font-semibold text-popover-foreground">Notifications</span>
               {unreadCount > 0 && (
@@ -151,7 +145,7 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
                   type="button"
                   variant="ghost"
                   size="sm"
-                  className="h-7 px-2 text-[10px] text-muted-foreground"
+                  className="h-7 px-2 text-[0.625rem] text-muted-foreground"
                   onClick={markAllRead}
                 >
                   Mark all read
@@ -177,20 +171,18 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
                       !n.read_at ? 'bg-primary/10' : ''
                     }`}
                   >
-                    <p className="text-[11px] font-medium text-popover-foreground">{n.title}</p>
+                    <p className="text-[0.6875rem] font-medium text-popover-foreground">{n.title}</p>
                     {n.body && (
-                      <p className="mt-0.5 line-clamp-2 text-[11px] text-muted-foreground">{n.body}</p>
+                      <p className="mt-0.5 line-clamp-2 text-[0.6875rem] text-muted-foreground">{n.body}</p>
                     )}
-                    <p className="mt-0.5 text-[10px] text-muted-foreground">
+                    <p className="mt-0.5 text-[0.625rem] text-muted-foreground">
                       {formatDistanceToNow(new Date(n.created_at), { addSuffix: true })}
                     </p>
                   </button>
                 ))
               )}
             </div>
-          </div>
-        </>
-      )}
-    </div>
+      </PopoverContent>
+    </Popover>
   )
 }

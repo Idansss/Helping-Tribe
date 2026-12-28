@@ -281,7 +281,7 @@ export default function MentorCalendarPage() {
                   Add event
                 </Button>
               </DialogTrigger>
-              <DialogContent className="sm:max-w-[500px]">
+              <DialogContent className="sm:max-w-[31.25rem]">
                 <DialogHeader>
                   <DialogTitle>Add New Event</DialogTitle>
                   <DialogDescription>
@@ -423,7 +423,7 @@ export default function MentorCalendarPage() {
                         <td
                           key={dayIdx}
                           onClick={() => handleDateClick(day)}
-                          className={`border border-dashed border-[#e2e8f0] h-20 align-top p-2 text-[11px] cursor-pointer hover:bg-teal-50 transition-colors ${
+                          className={`border border-dashed border-[#e2e8f0] h-20 align-top p-2 text-[0.6875rem] cursor-pointer hover:bg-teal-50 transition-colors ${
                             isCurrentMonth ? 'text-slate-700' : 'text-slate-400'
                           } ${isTodayDate ? 'bg-teal-50 font-semibold' : ''}`}
                         >
@@ -435,7 +435,7 @@ export default function MentorCalendarPage() {
                               {dayEvents.slice(0, 2).map((event) => (
                                 <div
                                   key={event.id}
-                                  className={`text-[9px] px-1 py-0.5 rounded border truncate ${getEventTypeColor(event.type)}`}
+                                  className={`text-[0.5625rem] px-1 py-0.5 rounded border truncate ${getEventTypeColor(event.type)}`}
                                   title={`${event.title} (${event.startTime} - ${event.endTime})`}
                                   onClick={(e) => {
                                     e.stopPropagation()
@@ -449,7 +449,7 @@ export default function MentorCalendarPage() {
                                 </div>
                               ))}
                               {dayEvents.length > 2 && (
-                                <div className="text-[9px] text-slate-500 px-1">
+                                <div className="text-[0.5625rem] text-slate-500 px-1">
                                   +{dayEvents.length - 2} more
                                 </div>
                               )}
@@ -464,8 +464,8 @@ export default function MentorCalendarPage() {
             </table>
           </div>
 
-          <p className="text-[11px] text-slate-500">
-            Personal events are saved in this browser. Admins manage the training schedule above from Admin → Calendar.
+          <p className="text-[0.6875rem] text-slate-500">
+            Personal events are saved in this browser. Admins manage the training schedule above from the admin calendar.
           </p>
         </Card>
         </div>

@@ -25,6 +25,8 @@ import {
 import { createClient } from '@/lib/supabase/client'
 import { FolderOpen, Plus, Pencil, Trash2, ArrowLeft, Loader2, FileText, Upload, BookOpen } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type ResourceRow = {
   id: string
@@ -332,12 +334,7 @@ export default function AdminResourcesPage() {
       {/* ── Resource Directory ──────────────────────────────────────────────── */}
       <div>
         <div className="flex items-center justify-between gap-4 mb-4">
-          <div>
-            <h1 className="text-2xl font-bold text-slate-900">Resource Directory</h1>
-            <p className="text-sm text-slate-600 mt-1">
-              Add and edit referral contacts (emergency, mental health, hospitals, NGOs). Learners and mentors see them on their Resources page.
-            </p>
-          </div>
+          <PageIntro  eyebrow="Programme operations" title={<>Resource Directory</>} description={<>Add and edit referral contacts (emergency, mental health, hospitals, NGOs). Learners and mentors see them on their Resources page.</>} />
           <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
             <Plus className="h-4 w-4 mr-2" />
             Add resource

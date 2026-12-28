@@ -76,7 +76,7 @@ export function DiscussionForum() {
   return (
     <div className="max-w-6xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">Discussion Forum</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Discussion Forum</h1>
         <p className="text-muted-foreground mt-2">
           Engage with your peers and share insights from each module
         </p>

@@ -85,7 +85,7 @@ export function MessageThread({
             return groups.map((group) => (
               <section key={group.key} aria-label={group.label} className="space-y-1">
                 <div className="sticky top-0 z-[1] flex justify-center py-2">
-                  <span className="rounded-full border border-border/70 bg-background/90 px-3 py-1 text-[11px] font-semibold text-muted-foreground shadow-sm backdrop-blur-sm">
+                  <span className="rounded-full border border-border/70 bg-background/90 px-3 py-1 text-[0.6875rem] font-semibold text-muted-foreground shadow-sm backdrop-blur-sm">
                     {group.label}
                   </span>
                 </div>

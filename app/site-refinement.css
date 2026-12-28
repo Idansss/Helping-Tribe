@@ -1,0 +1,306 @@
+/* The approved scenic identity continues into the admission and account journey. */
+:root {
+  --site-paper: #f8f6ef;
+  --site-panel: #fffdf7;
+  --site-ink: #263f31;
+  --site-muted: #596b56;
+  --site-line: #d8ded0;
+  --site-scene: url('/images/tribe-valley-dawn.webp');
+  --background: 47 39% 95%;
+  --card: 45 100% 98%;
+  --popover: 45 100% 98%;
+  --canvas: var(--site-paper);
+  --surface: var(--site-panel);
+  --surface-elevated: var(--site-panel);
+  --surface-muted: #ecefe3;
+  --text-primary: var(--site-ink);
+  --text-secondary: var(--site-muted);
+  --text-tertiary: var(--site-muted);
+  --dropdown-enter: 320ms;
+  --dropdown-exit: 200ms;
+  --ease-gentle: cubic-bezier(.22, 1, .36, 1);
+}
+.dark {
+  --site-paper: #102219;
+  --site-panel: #1a2e23;
+  --site-ink: #eff0df;
+  --site-muted: #b3bfab;
+  --site-line: #334b39;
+  --site-scene: url('/images/tribe-valley-twilight.webp');
+  --background: 150 36% 10%;
+  --card: 147 28% 14%;
+  --popover: 147 28% 14%;
+  --canvas: var(--site-paper);
+  --surface: var(--site-panel);
+  --surface-elevated: var(--site-panel);
+  --surface-muted: #1c3226;
+}
+::selection { background: #c8dba9; color: #203c2a; }
+input, textarea, [contenteditable='true'] { caret-color: hsl(var(--primary)); }
+.site-scroll-header {
+  transition: translate 380ms var(--ease-gentle), opacity 260ms ease;
+}
+.site-scroll-header[data-scroll-hidden='true'] {
+  translate: 0 calc(-100% - var(--portal-top-offset, 0px) - 2rem);
+  opacity: 0;
+  pointer-events: none;
+}
+.site-scroll-header:has(:focus-visible),
+.site-scroll-header:has([data-state='open']),
+.site-scroll-header:has([aria-haspopup][aria-expanded='true']) {
+  translate: 0 0;
+  opacity: 1;
+  pointer-events: auto;
+}
+.public-shell:not(.ht-landing) > .site-scroll-header,
+.public-utility-header {
+  position: sticky;
+  top: var(--portal-top-offset, 0px);
+  z-index: 50;
+  background: color-mix(in srgb, var(--site-paper) 94%, transparent);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--site-line);
+}
+.ht-dropdown-surface,
+[data-radix-menu-content],
+[data-radix-select-content],
+[data-radix-popper-content-wrapper] > [role='dialog'] {
+  transform-origin: var(--radix-dropdown-menu-content-transform-origin, var(--radix-popover-content-transform-origin, var(--radix-select-content-transform-origin, top center)));
+}
+.ht-dropdown-surface[data-state='open'],
+[data-radix-menu-content][data-state='open'] {
+  animation: ht-dropdown-in var(--dropdown-enter) var(--ease-gentle) both;
+}
+.ht-dropdown-surface[data-state='closed'],
+[data-radix-menu-content][data-state='closed'] {
+  animation: ht-dropdown-out var(--dropdown-exit) ease-in both;
+}
+@keyframes ht-dropdown-in {
+  from { opacity: 0; transform: translateY(-6px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes ht-dropdown-out {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(-3px) scale(.985); }
+}
+.ht-sculpture-float {
+  animation: ht-platform-float 4.8s ease-in-out infinite;
+  animation-play-state: paused;
+}
+.ht-sculpture[data-floating='true'] .ht-sculpture-float { animation-play-state: running; }
+@keyframes ht-platform-float {
+  0%, 100% { transform: translateY(5px); }
+  50% { transform: translateY(-13px); }
+}
+.ht-sculpture-controls {
+  position: absolute;
+  right: 1rem;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+.ht-sculpture-controls .ht-replay { position: static; }
+.ht-motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  min-height: 2.75rem;
+  padding: .4rem .75rem;
+  border: 1px solid color-mix(in srgb, var(--ht-line) 80%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ht-paper) 80%, transparent);
+  color: var(--ht-ink);
+  font-size: .65rem;
+}
+.ht-motion-toggle:hover { background: var(--ht-panel); }
+.ht-admissions {
+  --ht-ink: var(--site-ink);
+  --ht-paper: var(--site-paper);
+  --ht-line: var(--site-line);
+  --ht-green: #2e513b;
+  --ht-lime: #e2edbb;
+  color: var(--site-ink);
+  background: var(--site-paper);
+}
+.dark .ht-admissions { --ht-green: #d9e5bb; }
+.admissions-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 1px solid var(--site-line);
+}
+.admissions-landscape {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: linear-gradient(90deg, var(--site-paper) 4%, color-mix(in srgb, var(--site-paper) 92%, transparent) 47%, color-mix(in srgb, var(--site-paper) 22%, transparent)), var(--site-scene);
+  background-size: cover;
+  background-position: center, center 65%;
+}
+.admissions-hero-grid {
+  width: min(86rem, 100%);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: clamp(3rem, 6vw, 7rem);
+  padding: clamp(3.5rem, 7vw, 7rem) 2rem;
+}
+.admissions-back { color: var(--site-muted); font-size: .85rem; }
+.admissions-intro h1 {
+  max-width: 13ch;
+  margin: 1.25rem 0 1.75rem;
+  font-family: var(--font-body), sans-serif;
+  font-size: clamp(2.75rem, 4.7vw, 4.6rem);
+  line-height: 1.11;
+  font-weight: 500;
+  letter-spacing: -.04em;
+}
+.admissions-intro h1 em,
+.application-journey h2 em {
+  font-family: var(--font-display), 'Literata', serif;
+  font-weight: 400;
+}
+.admissions-intro > p { max-width: 48ch; font-size: 1.05rem; line-height: 1.8; color: var(--site-muted); }
+.admissions-status { margin-block: 1.75rem; }
+.admissions-status > div,
+.admissions-status[role='status'] {
+  color: var(--site-ink);
+  border-color: var(--site-line);
+}
+.admissions-status > p { color: var(--site-muted); }
+.admissions-status button { background: var(--site-panel); color: var(--site-ink); border-color: var(--site-line); }
+.admissions-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; }
+.ht-admissions .ht-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  min-height: 3.5rem;
+  padding: .85rem 1.75rem;
+  border-radius: 999px;
+  background: #2e513b;
+  color: #f7f6e9;
+  font-size: .9rem;
+  font-weight: 500;
+  transition: background 220ms ease, transform 220ms var(--ease-gentle);
+}
+.ht-admissions .ht-button:hover { background: #203f2e; transform: translateY(-1px); }
+.ht-admissions .ht-button:disabled { opacity: .65; cursor: not-allowed; transform: none; }
+.dark .ht-admissions .ht-button { background: #e2edbb; color: #203c2a; }
+.admissions-resume,
+.admissions-next { display: inline-flex; min-height: 2.75rem; gap: .65rem; align-items: center; font-size: .85rem; }
+.admissions-resume { text-decoration: underline; text-underline-offset: .35rem; }
+.admissions-next { margin-top: 2rem; color: var(--site-muted); }
+.admissions-portals {
+  padding: 2rem;
+  border: 1px solid var(--site-line);
+  background: var(--site-panel);
+  border-radius: 1.25rem;
+}
+.admissions-portals > div { padding-bottom: 1.5rem; }
+.admissions-portals h2 { font-weight: 500; font-size: 1.75rem; }
+.admissions-portals ul { margin-top: .75rem; }
+.admissions-portals li + li { margin-top: 0; border-top: 1px solid var(--site-line); }
+.admissions-portals .admissions-portal-link {
+  display: flex;
+  min-height: 7rem;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem .25rem;
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  transition: color 220ms ease;
+}
+.admissions-portal-link:hover { color: hsl(var(--primary)); }
+.admissions-portal-icon { display: grid; place-items: center; width: 2rem; flex-shrink: 0; background: transparent; border: 0; }
+.ht-admissions .admissions-guidance-grid {
+  background: var(--site-paper);
+}
+.ht-admissions .admissions-guidance-grid > div { max-width: 86rem; padding: 5rem 2rem; }
+.application-journey h2 { font-size: clamp(2rem, 3vw, 3rem); max-width: 16ch; line-height: 1.25; font-weight: 500; letter-spacing: -.035em; }
+.application-journey > p { max-width: 48ch; color: var(--site-muted); margin-top: 1.25rem; line-height: 1.8; }
+.application-journey ol { margin-top: 2.5rem; }
+.application-journey li { display: flex; gap: 1.75rem; align-items: baseline; padding-block: 1.5rem; border-top: 1px solid var(--site-line); }
+.application-journey li > span { font-family: var(--font-display), serif; font-size: 1.5rem; color: var(--site-muted); }
+.application-journey h3 { font-weight: 600; font-size: 1.1rem; }
+.application-journey li p { color: var(--site-muted); line-height: 1.7; margin-top: .4rem; font-size: .95rem; }
+.ht-admissions .admissions-guidance { background: var(--surface-muted); border-color: var(--site-line); box-shadow: none; }
+.ht-admissions .admissions-guidance > div > span { background: transparent; color: var(--site-muted); }
+.ht-admissions .admissions-guidance :where(svg, p[class*='text-amber']) { color: var(--site-muted); }
+.ht-admissions #application-form { background: var(--surface-muted); }
+.ht-admissions #application-form > div { max-width: 70rem; }
+.ht-admissions #application-form-heading { font-family: var(--font-display), serif; font-weight: 400; letter-spacing: -.03em; }
+.ht-admissions #application-form [data-ui='card'] { box-shadow: none; border-radius: 1.25rem; }
+.public-utility { position: relative; isolation: isolate; background: var(--site-paper); }
+.public-utility:before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 32rem;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--site-paper) 80%, transparent), var(--site-paper)), var(--site-scene) center 52% / cover;
+}
+.public-utility-content { padding-top: 4.5rem; }
+.public-utility-content > :is(section, article, [data-ui='card']) { box-shadow: none; border: 1px solid var(--site-line); background: var(--site-panel); }
+.public-utility [data-page-title] { font-family: var(--font-display), serif; font-weight: 400; letter-spacing: -.03em; }
+.public-utility :is(button, a):is(.bg-teal-600, .bg-teal-700),
+.auth-experience :is(button, a):is(.bg-teal-600, .bg-teal-700) { color: hsl(var(--primary-foreground)); }
+.public-utility-header { width: 100%; padding-inline: max(2rem, calc((100% - 80rem) / 2)); }
+.auth-story { background: var(--site-paper); color: var(--site-ink); isolation: isolate; }
+.auth-story:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, var(--site-paper) 12%, color-mix(in srgb, var(--site-paper) 92%, transparent) 30%, color-mix(in srgb, var(--site-paper) 8%, transparent) 75%, var(--site-paper)), var(--site-scene) center / cover;
+}
+.auth-story-copy h2 { font-family: var(--font-display), serif; font-style: italic; font-weight: 400; line-height: 1.2; letter-spacing: -.03em; }
+.auth-story-copy :is(.experience-eyebrow, p:last-child), .auth-story-foot, .auth-growth-visual > span { color: var(--site-muted); }
+.auth-growth-visual { min-height: 15rem; flex: 1; }
+.auth-growth-visual > span { bottom: 2rem; }
+.auth-story-foot { border-color: var(--site-line); }
+.auth-form-side { background: var(--site-panel); }
+.auth-form-nav { top: var(--portal-top-offset, 0px); z-index: 40; background: var(--site-panel); }
+.auth-form-content h1 { font-family: var(--font-display), serif; font-weight: 400; letter-spacing: -.03em; }
+.portal-shell { --p-canvas: #f5f5ed; --p-panel: #fffef8; }
+.dark .portal-shell { --p-canvas: #12241b; --p-panel: #1b3024; }
+.portal-shell .experience-page-intro { border-bottom: 1px solid var(--p-line); padding-bottom: 1.75rem; }
+@media (max-width: 900px) {
+  .admissions-hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .admissions-intro h1 { max-width: 18ch; }
+  .admissions-landscape { background-image: linear-gradient(180deg, var(--site-paper) 3%, color-mix(in srgb, var(--site-paper) 88%, transparent) 40%, color-mix(in srgb, var(--site-paper) 35%, transparent)), var(--site-scene); }
+  .admissions-portals { max-width: 48rem; }
+}
+@media (max-width: 614.4px) {
+  .admissions-hero-grid { padding: 2.5rem 1.25rem; }
+  .admissions-intro h1 { font-size: 2.65rem; }
+  .admissions-portals { padding: 1.5rem; }
+  .admissions-actions { align-items: stretch; flex-direction: column; }
+  .admissions-actions .ht-button { width: 100%; }
+  .ht-admissions .admissions-guidance-grid > div { padding: 3rem 1.25rem; }
+  .public-utility-header { padding-inline: 1.25rem; }
+  .public-utility-content { padding-top: 2rem; }
+  .ht-sculpture-controls { bottom: -.5rem; right: .25rem; }
+  .ht-motion-toggle { font-size: .65rem; min-height: 2.75rem; }
+  .auth-story:before { background: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-scroll-header { transition: none; }
+  .ht-sculpture-float { animation: none; transform: none; }
+  .ht-dropdown-surface[data-state], [data-radix-menu-content][data-state] { animation: none; }
+}
+@media (forced-colors: active) {
+  .admissions-landscape, .auth-story:before, .public-utility:before { display: none; }
+  .admissions-portals, .ht-motion-toggle { border: 1px solid CanvasText; }
+}
+
+.ht-accordion-content[data-state="open"] { animation-duration: 320ms; animation-timing-function: var(--ease-gentle); }
+.ht-accordion-content[data-state="closed"] { animation-duration: 240ms; }
+@media (prefers-reduced-motion: reduce) { .ht-accordion-content[data-state] { animation-duration: 1ms; } }

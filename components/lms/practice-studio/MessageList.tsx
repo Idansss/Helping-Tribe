@@ -57,11 +57,11 @@ const MessageRow = memo(function MessageRow({
 
       <div className={cn('min-w-0 max-w-[min(100%,42rem)]', isLearner && 'max-w-[min(100%,36rem)]')}>
         <div className={cn('mb-1 flex items-baseline gap-2', isLearner && 'justify-end')}>
-          <span className="text-[11px] font-semibold text-muted-foreground">
+          <span className="text-[0.6875rem] font-semibold text-muted-foreground">
             {isLearner ? 'You' : persona.name}
           </span>
           {time ? (
-            <span className="text-[11px] tabular-nums text-muted-foreground/70">{time}</span>
+            <span className="text-[0.6875rem] tabular-nums text-muted-foreground/70">{time}</span>
           ) : null}
         </div>
         <div
@@ -75,7 +75,7 @@ const MessageRow = memo(function MessageRow({
           <p className="whitespace-pre-wrap break-words">{message.content}</p>
         </div>
         {!isLearner ? (
-          <p className="mt-1 text-[11px] text-muted-foreground">Simulated client</p>
+          <p className="mt-1 text-[0.6875rem] text-muted-foreground">Simulated client</p>
         ) : null}
       </div>
     </div>

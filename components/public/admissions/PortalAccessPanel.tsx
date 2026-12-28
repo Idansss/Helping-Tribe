@@ -35,13 +35,13 @@ export function PortalAccessPanel({ className }: { className?: string }) {
   return (
     <section
       className={cn(
-        'rounded-[1.6rem] border border-border/80 bg-card/95 p-5 shadow-[var(--shadow-elevated)] backdrop-blur-xl sm:p-6',
+        'admissions-portals',
         className,
       )}
       aria-labelledby="portal-access-heading"
     >
       <div className="border-b border-border/70 pb-4">
-        <p className="text-[0.68rem] font-bold uppercase tracking-[0.16em] text-primary">Portal access</p>
+
         <h2 id="portal-access-heading" className="mt-1 font-display text-2xl font-semibold tracking-tight text-foreground">
           Choose your portal
         </h2>
@@ -56,7 +56,7 @@ export function PortalAccessPanel({ className }: { className?: string }) {
             <Link
               href={href}
               className={cn(
-                'group flex min-h-[4.5rem] items-center gap-3.5 rounded-2xl border px-3.5 py-3.5 transition-[background-color,border-color,transform,box-shadow] duration-200',
+                'admissions-portal-link group',
                 'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background',
                 emphasis
                   ? 'border-primary/25 bg-primary/[0.04] hover:-translate-y-0.5 hover:border-primary/45 hover:bg-primary/[0.07] hover:shadow-[0_12px_28px_rgb(13_94_87/0.12)]'
@@ -65,7 +65,7 @@ export function PortalAccessPanel({ className }: { className?: string }) {
             >
               <span
                 className={cn(
-                  'grid size-11 shrink-0 place-items-center rounded-xl border',
+                  'admissions-portal-icon',
                   emphasis
                     ? 'border-primary/20 bg-primary/10 text-primary'
                     : 'border-border bg-muted text-muted-foreground group-hover:text-primary',

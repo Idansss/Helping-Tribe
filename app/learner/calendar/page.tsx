@@ -2,16 +2,13 @@
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { WeeklyCalendar } from '@/components/lms/WeeklyCalendar'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 export default function LearnerCalendarPage() {
   return (
     <div className="space-y-6 max-w-5xl">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">Calendar</h1>
-        <p className="text-slate-600 mt-1">
-          Your weekly schedule: independent study, Peer Learning Circles, facilitator-led sessions, quizzes, and assignment due dates. Stay on track for 80% attendance and on-time submissions.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your learning space" title={<>Calendar</>} description={<>Your weekly schedule: independent study, Peer Learning Circles, facilitator-led sessions, quizzes, and assignment due dates. Stay on track for 80% attendance and on-time submissions.</>} />
       <Card className="border-slate-200">
         <CardHeader>
           <CardTitle className="text-base">My events</CardTitle>

@@ -10,6 +10,8 @@ import { QuizListSkeleton } from '@/components/lms/LoadingSkeletons'
 import { ListChecks, ArrowRight, CheckCircle2 } from 'lucide-react'
 import { ActivityGate } from '@/components/lms/ActivityGate'
 import { useActivityGate } from '@/lib/hooks/useActivityGate'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type Quiz = {
   id: string
@@ -74,15 +76,8 @@ export default function LearnerQuizzesPage() {
 
   return (
     <div className="space-y-6 max-w-4xl">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <ListChecks className="h-7 w-7 text-teal-600" />
-          Quizzes
-        </h1>
-        <p className="text-slate-600 mt-1">
-          Quizzes are set by your mentors and admins. Once you submit an answer it is locked—you cannot change it. Take your time and choose carefully.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your learning space" title={<><ListChecks className="h-7 w-7 text-teal-600" />
+          Quizzes</>} description={<>Quizzes are set by your mentors and admins. Once you submit an answer it is locked—you cannot change it. Take your time and choose carefully.</>} />
 
       <ActivityGate {...gate}>
       {loading ? (

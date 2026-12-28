@@ -1,43 +1,59 @@
-import type React from 'react'
-import { ArrowUpRight, Globe2, HeartHandshake, ShieldCheck } from 'lucide-react'
+import { Ear, Globe2, HeartHandshake, ShieldCheck } from 'lucide-react'
 
+const principles = [
+  {
+    icon: Ear,
+    title: 'Listen with intention',
+    text: 'Make room for another person’s experience, and learn how to respond with care.',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Practise with integrity',
+    text: 'Build an understanding of ethics, boundaries, safeguarding and referral.',
+  },
+  {
+    icon: Globe2,
+    title: 'Understand the context',
+    text: 'Explore helping skills through Nigerian and African community contexts.',
+  },
+]
 export function WhySection() {
   return (
-    <section id="about" className="bg-background">
-      <div className="section-shell grid gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20">
-        <div data-reveal="heading">
-          <p className="eyebrow">A school built around human practice</p>
-          <h2 className="display-xl mt-4 max-w-xl text-foreground">
-            Knowledge matters. How you hold it matters more.
-          </h2>
+    <section id="about" className="ht-about ht-section">
+      <div className="ht-section-heading" data-reveal="heading">
+        <p className="ht-kicker">A SCHOOL FOR HUMAN CONNECTION</p>
+        <h2>
+          Care grows
+          <br />
+          <em>with knowledge.</em>
+        </h2>
+      </div>
+      <div className="ht-about-content" data-reveal>
+        <p className="ht-lead">
+          You already know what it means to care. This is a place to turn that
+          intention into a more thoughtful, grounded helping practice.
+        </p>
+        <p>
+          The Helping Tribe brings counselling and positive psychology into a
+          guided learning experience. Develop practical skills, reflect on your
+          own growth, and learn alongside people who want to make a difference
+          in their communities.
+        </p>
+        <div className="ht-principles">
+          {principles.map(({ icon: Icon, title, text }) => (
+            <article key={title}>
+              <Icon size={21} aria-hidden="true" />
+              <div>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </div>
+            </article>
+          ))}
         </div>
-        <div className="space-y-10 lg:pt-16" data-reveal>
-          <p className="prose-measure text-lg text-muted-foreground">
-            Helping work asks for more than theory. It asks for ethics, reflection, cultural awareness and the steady confidence to know when to listen, act, supervise or refer.
-          </p>
-          {/* Hairline top borders rather than boxed cards — quieter, more editorial. */}
-          <div className="grid gap-8 sm:grid-cols-3 sm:gap-6">
-            {[
-              { icon: ShieldCheck, title: 'Ethical grounding', text: 'Safeguarding and professional responsibility are part of the learning journey.' },
-              { icon: Globe2, title: 'Context matters', text: 'Examples and practice are shaped for Nigerian and African communities.' },
-              { icon: HeartHandshake, title: 'Supported growth', text: 'Reflection, peer learning and feedback connect knowledge to practice.' },
-            ].map(({ icon: Icon, title, text }, index) => (
-              <article
-                key={title}
-                className="group border-t border-border pt-5"
-                data-reveal
-                style={{ '--reveal-delay': `${index * 120}ms` } as React.CSSProperties}
-              >
-                <div className="flex items-center justify-between">
-                  <Icon className="size-5 text-primary" aria-hidden="true" />
-                  <ArrowUpRight className="size-4 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
-                </div>
-                <h3 className="mt-5 text-base font-bold text-foreground">{title}</h3>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">{text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
+        <span className="ht-about-note">
+          <HeartHandshake size={16} aria-hidden="true" />
+          Learning with care, for the people around you.
+        </span>
       </div>
     </section>
   )

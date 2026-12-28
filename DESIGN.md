@@ -11,33 +11,21 @@ Care is a practice: knowledge, reflection, application, and connection form one 
 ## Visual direction
 
 - Editorial typography paired with precise product UI.
-- Warm off-white canvases alternate with deep navy immersion sections.
-- Teal is the primary action and guidance colour. Plum adds reflective depth. Muted gold marks milestones and completion.
+- Warm cream canvases and forest surfaces extend the scenic dawn/twilight identity.
+- Forest is the primary action and guidance colour; lime highlights primary actions in dark mode. Plum distinguishes reflection and practice.
 - Depth is created with layering, light, translucency, and restrained perspective. Do not apply shadows or rounded cards to every surface.
 
 ## Typography
 
-- Display: Newsreader, optical serif, weights 400-600.
+- Display: Literata for public and account editorial headings; DM Sans for operational headings.
 - Body and UI: DM Sans, weights 400-700.
-- Display tracking: -0.035em to -0.045em at large sizes.
+- Display tracking: -0.02em to -0.04em at large sizes.
 - Body copy: 16-18px with 1.65-1.75 line height on marketing pages.
 - Eyebrows: 12px, weight 700, 0.16em tracking, uppercase.
 
 ## Colour
 
-- Canvas: `#faf8f4`
-- Surface: `#ffffff`
-- Surface muted: `#eef7f4`
-- Deep navy: `#0b1320`
-- Primary teal: `#0d5e57`
-- Soft teal: `#68c4b8`
-- Reflective plum: `#5b2a86`
-- Milestone gold: `#c6a365`
-- Primary ink: `#0b1320`
-- Secondary ink: `#334155`
-- Tertiary ink: `#64748b`
-
-Dark mode uses `#101924` as canvas, `#17222f` as surface, `#68c4b8` as primary, `#c5a7e6` as plum, and `#d8bd7a` as gold.
+Public light: warm paper #f8f6ef, panel #fffdf7, ink #263f31, muted forest #596b56, line #d8ded0, forest action #2e513b and lime #e2edbb. Public dark: paper #102219, panel #1a2e23, ink #eff0df, secondary #b3bfab and line #334b39. Operational pages retain their semantic forest/sage/plum palette described below. Inputs, popovers and browser surfaces use semantic tokens in both themes.
 
 ## Layout and spacing
 
@@ -67,7 +55,7 @@ Motion explains hierarchy, preserves spatial continuity, confirms interaction, o
 ## Depth and 3D
 
 - Perspective is reserved for the learning-loop hero and occasional product demonstrations.
-- Maximum pointer tilt: 7 degrees on X, 9 degrees on Y.
+- Maximum public-hero pointer tilt: 4 degrees on X, 7 degrees on Y.
 - Separate foreground, content, and atmosphere with modest `translateZ` values rather than extreme rotation.
 - Lighting follows the pointer only on fine-pointer devices.
 - Do not use WebGL for decorative scenes that CSS can render more efficiently.
@@ -92,3 +80,38 @@ Motion explains hierarchy, preserves spatial continuity, confirms interaction, o
 | 2026-07-28 | Preserve teal, plum, gold, navy, and warm canvas | Retains brand recognition while improving contrast and system consistency. |
 | 2026-07-28 | Use editorial/product hybrid layout | The school needs warmth and authority without feeling like a generic education template. |
 | 2026-07-28 | Add reveal choreography and pointer-responsive hero depth | Extends polish beyond the hero while keeping motion purposeful and accessible. |
+
+
+## Portal dashboard system — December 2026
+
+The learner, mentor and admin areas use a forest/sage system in `app/portal.css`, extended across the public website and account/application journey through `app/experience.css`. User-approved references 04 (Plenum) and 05 (Yarrow) informed the asymmetric card composition, compact labelled rail, focused context panel and calendar column. No reference code or artwork was reused.
+
+Portal palette: canvas #f0f3eb, panel #fdfefb, ink #253e30, forest #284e3a, lime #deedb9, sage #e6ecdc, reflection/practice plum #eee9f3. Dark mode uses #15201a canvas and #1d2c23 panels. DM Sans is used throughout the portal; headings 28–35px, primary card titles 15–23px. Original paper-leaf SVG expresses learning and connection.
+
+Use the shared DashboardKit components, role route configuration and genuine Supabase data. Motion is limited to 320ms entrances, the navigation indicator, progress and numbers, short contextual-panel transitions and pointer highlights. Honor reduced motion. No idle loops, fabricated charts or unearned completion claims. Navigation arrows are Lucide SVGs; dropdowns use Radix; scrollbars and focus states follow the portal palette with forced-colors support.
+
+## Full experience refinement
+
+Desktop uses an 80% root type scale and proportional rem dimensions so normal browser zoom has the compact density selected by the user. Responsive thresholds follow that scale. Narrow phone layouts restore a 100% root scale for readable forms and touch controls. Do not use CSS zoom or a transform on the document; retain browser zoom, text scaling and normal layout flow.
+
+Use `PageIntro` for page identity, shared semantic cards/forms/tables, `AuthFrame` for role login, and `PublicUtilityFrame` for account recovery, support, payment and policy pages. Preserve existing form validation, data loaders, role permissions and payment handlers. The public landing page uses the original logo, scenic landscape and layered learning-platform illustration with actual programme information.
+
+The search command palette is a role-aware page finder with keyboard selection and explicit empty results. Greetings use local time, 48 templates, and recent-template history. The sun/moon control uses original CSS lighting/craters/stars inspired by the user-supplied Sergi Zal reference; it changes theme with a brief crossfade and honors reduced motion. Sidebar collapse animates the containing width over 340ms while keeping its text stable.
+
+## Scenic public landing page
+
+The separate landing selection combines 02 Lemon and 06 Chatsheet motion concepts with 03 Scenic Light and 04 Cinematic Dark. `app/landing.css` scopes the landing composition and footer; the portal retains its own system. Original dawn/twilight landscape WebPs express one imagined setting in two themes. DM Sans carries interface/body text and Literata italic gives the editorial headings a warmer voice.
+
+The hero has a finite SVG platform entrance, optional replay and restrained mouse tilt. Four connected learning platforms respond to keyboard-accessible Learn/Practise/Reflect/Connect buttons. Curriculum and FAQ use native disclosures; every week remains available without pinned horizontal scrolling. Reduced motion and low-data mode remove decorative sculpture animation. No idle animation loop or WebGL dependency was added. See `docs/landing-redesign.md` for the reference ledger, asset provenance and browser verification.
+
+## Complete-site follow-through
+
+The admissions hero, role sign-in pages and utility/account/policy pages share the approved scenic identity. Admissions uses an editorial introduction, a simple role-access list, a numbered process and the existing seven-step form. The shared components reach every route without changing loaders, validation or permissions. Operational pages keep their compact task layout.
+
+`ScrollHeader` hides the navigation after downward travel and returns on upward travel, near the top, or keyboard focus. Small directional thresholds prevent jitter. Open menus keep their trigger available; reduced motion removes the travel transition.
+
+Dropdowns and selects use a shared 320ms ease-out entrance and 200ms exit. The date picker's month/year controls now use the themed Radix select, and notifications use the same popover primitive with Escape/focus restoration.
+
+At the user's explicit request, the hero logo platform floats up and down over 4.8 seconds. A pause/resume control is always available when motion is enabled. IntersectionObserver and document visibility pause it offscreen or in a background tab; low-data and reduced-motion preferences disable it. This is the intentional exception to the no-idle-motion rule for operational pages.
+
+Impeccable is installed as project development guidance; see `.agents/skills/impeccable/INSTALLATION.md`. Product facts remain in `PRODUCT.md`.

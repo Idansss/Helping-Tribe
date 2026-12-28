@@ -3,6 +3,8 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { BookOpen, Award, Users, Calendar, FileText, LayoutGrid } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const PROGRAM_HIGHLIGHTS = [
   { icon: BookOpen, label: '9 modules', desc: 'From ethics to crisis intervention' },
@@ -15,17 +17,10 @@ const PROGRAM_HIGHLIGHTS = [
 export default function MentorCatalogPage() {
   return (
     <div className="max-w-4xl space-y-8">
-      <div>
-        <h1 className="flex items-center gap-2 text-2xl font-bold text-foreground">
-          <LayoutGrid className="size-7 text-primary" aria-hidden="true" />
-          Catalog
-        </h1>
-        <p className="mt-1 text-muted-foreground">
-          This is the same catalog learners see. HELP Foundations Training — the 9-week program by
+      <PageIntro  eyebrow="Your facilitator workspace" title={<><LayoutGrid className="size-7 text-primary" aria-hidden="true" />
+          Catalog</>} description={<>This is the same catalog learners see. HELP Foundations Training — the 9-week program by
           Blakmoh Wellbeing Foundation. Use it to reference what learners can enroll in and to
-          align your mentoring with the curriculum.
-        </p>
-      </div>
+          align your mentoring with the curriculum.</>} />
 
       <Card className="border-primary/25 bg-gradient-to-br from-primary/10 via-card to-card">
         <CardHeader>

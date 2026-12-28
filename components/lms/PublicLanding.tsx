@@ -58,7 +58,7 @@ export function PublicLanding() {
       <section className="bg-gradient-to-b from-primary/10 to-background py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center space-y-6">
-            <h1 className="text-5xl md:text-6xl font-bold">
+            <h1 data-page-title="" className="text-5xl md:text-6xl font-bold">
               Equipping the Hands That Help
             </h1>
             <p className="text-xl text-muted-foreground">

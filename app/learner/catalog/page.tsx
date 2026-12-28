@@ -5,6 +5,8 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { BookOpen, Award, Users, Calendar, FileText, CheckCircle2 } from 'lucide-react'
 import Link from 'next/link'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const PROGRAM_HIGHLIGHTS = [
   { icon: BookOpen, label: '9 modules', desc: 'From ethics to crisis intervention' },
@@ -17,14 +19,9 @@ const PROGRAM_HIGHLIGHTS = [
 export default function LearnerCatalogPage() {
   return (
     <div className="max-w-4xl space-y-8">
-      <div>
-        <h1 className="text-2xl font-bold text-foreground">Catalog</h1>
-        <p className="mt-1 text-muted-foreground">
-          HELP Foundations Training — the 9-week program by Blakmoh Wellbeing Foundation. Train to
+      <PageIntro  eyebrow="Your toolkit" title={<>Catalog</>} description={<>HELP Foundations Training — the 9-week program by Blakmoh Wellbeing Foundation. Train to
           become a skilled, ethical helper in mental health and psychosocial support in Nigeria and
-          similar contexts. Mentors see the same catalog; admins manage the course store.
-        </p>
-      </div>
+          similar contexts. Mentors see the same catalog; admins manage the course store.</>} />
 
       <Card className="border-primary/25 bg-gradient-to-br from-primary/10 via-card to-card">
         <CardHeader>

@@ -281,7 +281,7 @@ export function CertificationSystem() {
 
   if (loading) {
     return (
-      <div className="flex items-center justify-center min-h-[400px]">
+      <div className="flex items-center justify-center min-h-[25rem]">
         <p className="text-muted-foreground">Loading certification status...</p>
       </div>
     )
@@ -291,7 +291,7 @@ export function CertificationSystem() {
     <div className="max-w-4xl mx-auto space-y-6">
       <Script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" strategy="lazyOnload" />
       <div>
-        <h1 className="text-4xl font-bold">Certification</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Certification</h1>
         <p className="text-muted-foreground mt-2">
           Your certificate of completion for the HELP Foundations Training — driven by your actual progress.
         </p>
@@ -300,7 +300,7 @@ export function CertificationSystem() {
       <Card>
         <CardHeader>
           <CardTitle>Certificate Requirements</CardTitle>
-          <CardDescription>Complete all requirements to earn your certificate (data from Supabase)</CardDescription>
+          <CardDescription>Complete all requirements to earn your certificate </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="flex items-center justify-between p-4 border rounded-lg">

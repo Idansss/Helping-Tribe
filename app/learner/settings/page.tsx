@@ -23,6 +23,8 @@ import {
   readPortalProfileCache,
   writePortalProfileCache,
 } from '@/lib/portal-profile-cache'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type LearnerProfile = {
   fullName: string
@@ -235,10 +237,7 @@ export default function LearnerSettingsPage() {
 
   return (
     <div className="space-y-6 max-w-2xl">
-      <div>
-        <h1 className="text-xl font-bold text-slate-900">Settings</h1>
-        <p className="text-sm text-slate-500 mt-0.5">Manage your account, password, and notification preferences.</p>
-      </div>
+      <PageIntro  eyebrow="Your account" title={<>Settings</>} description={<>Manage your account, password, and notification preferences.</>} />
 
       {/* ── Profile ── */}
       <Card className="p-5 space-y-4">
@@ -256,11 +255,11 @@ export default function LearnerSettingsPage() {
           <div className="space-y-1">
             <p className="text-sm font-medium text-slate-900">{profile.fullName || 'Learner'}</p>
             <p className="text-xs text-slate-500">{profile.email}</p>
-            <Badge variant="outline" className="text-[10px] capitalize">{profile.role}</Badge>
+            <Badge variant="outline" className="text-[0.625rem] capitalize">{profile.role}</Badge>
           </div>
         </div>
 
-        <div className="text-[11px] text-slate-600">
+        <div className="text-[0.6875rem] text-slate-600">
           <label className="inline-flex items-center gap-2 cursor-pointer">
             <span className="px-3 py-1.5 rounded-md border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs">
               {uploadingAvatar ? 'Uploading…' : 'Change photo'}
@@ -273,7 +272,7 @@ export default function LearnerSettingsPage() {
               disabled={uploadingAvatar}
             />
           </label>
-          <span className="ml-2 text-[10px] text-slate-400">JPG or PNG, up to 2 MB.</span>
+          <span className="ml-2 text-[0.625rem] text-slate-400">JPG or PNG, up to 2 MB.</span>
         </div>
 
         <form onSubmit={handleSaveProfile} className="space-y-3">
@@ -297,7 +296,7 @@ export default function LearnerSettingsPage() {
               aria-readonly="true"
               className="text-sm bg-slate-50 cursor-not-allowed"
             />
-            <p className="text-[10px] text-slate-500">Your email cannot be changed here.</p>
+            <p className="text-[0.625rem] text-slate-500">Your email cannot be changed here.</p>
           </div>
           <Button type="submit" size="sm" disabled={saving} className="bg-teal-600 hover:bg-teal-700 text-white">
             {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : 'Save profile'}
@@ -366,7 +365,7 @@ export default function LearnerSettingsPage() {
             <label key={key} className="flex items-center justify-between gap-4 cursor-pointer">
               <div>
                 <p className="text-sm text-slate-800">{label}</p>
-                <p className="text-[11px] text-slate-500">{description}</p>
+                <p className="text-[0.6875rem] text-slate-500">{description}</p>
               </div>
               <input
                 type="checkbox"
@@ -404,7 +403,7 @@ export default function LearnerSettingsPage() {
             Delete account
           </Button>
         </div>
-        <p className="text-[10px] text-slate-400">
+        <p className="text-[0.625rem] text-slate-400">
           Deleting your account will permanently remove all your progress, journals, and submissions. Contact your program coordinator if you need help.
         </p>
       </Card>

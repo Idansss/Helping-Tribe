@@ -17,6 +17,8 @@ import {
 } from '@/components/ui/dialog'
 import { createClient } from '@/lib/supabase/client'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface NewsletterIssue {
   id: string
@@ -174,15 +176,8 @@ export default function AdminNewsletterPage() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900 flex items-center gap-2">
-            <Mail className="h-5 w-5 text-[var(--talent-primary)]" />
-            Newsletter Management
-          </h1>
-          <p className="text-xs text-slate-500 mt-1">
-            Create, edit, and send newsletter issues to your subscribers.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<><Mail className="h-5 w-5 text-[var(--talent-primary)]" />
+            Newsletter Management</>} description={<>Create, edit, and send newsletter issues to your subscribers.</>} />
         {!showForm && (
           <Button
             onClick={() => setShowForm(true)}
@@ -252,7 +247,7 @@ export default function AdminNewsletterPage() {
                 value={content}
                 onChange={(e) => setContent(e.target.value)}
                 placeholder="Write your newsletter content here..."
-                className="text-sm min-h-[200px]"
+                className="text-sm min-h-[12.5rem]"
                 required
               />
             </div>
@@ -292,13 +287,13 @@ export default function AdminNewsletterPage() {
                     <div className="flex items-center gap-2">
                       <h3 className="text-sm font-semibold text-slate-900">{issue.subject}</h3>
                       {issue.sent_at ? (
-                        <Badge className="bg-emerald-100 text-emerald-700 text-[10px]">Sent</Badge>
+                        <Badge className="bg-emerald-100 text-emerald-700 text-[0.625rem]">Sent</Badge>
                       ) : (
-                        <Badge className="bg-slate-100 text-slate-700 text-[10px]">Draft</Badge>
+                        <Badge className="bg-slate-100 text-slate-700 text-[0.625rem]">Draft</Badge>
                       )}
                     </div>
                     <p className="text-xs text-slate-600 line-clamp-2">{issue.content}</p>
-                    <div className="flex items-center gap-4 text-[11px] text-slate-500">
+                    <div className="flex items-center gap-4 text-[0.6875rem] text-slate-500">
                       <span className="flex items-center gap-1">
                         <Calendar className="h-3 w-3" />
                         Created: {formatDate(issue.created_at)}
@@ -346,7 +341,7 @@ export default function AdminNewsletterPage() {
               <div key={subscriber.id} className="flex items-center justify-between border border-slate-200 rounded-md p-3 hover:bg-slate-50 transition-colors">
                 <div>
                   <p className="text-sm font-medium text-slate-900">{subscriber.email}</p>
-                  <p className="text-[11px] text-slate-500">Subscribed: {formatDate(subscriber.subscribed_at)}</p>
+                  <p className="text-[0.6875rem] text-slate-500">Subscribed: {formatDate(subscriber.subscribed_at)}</p>
                 </div>
                 <Button
                   size="sm"

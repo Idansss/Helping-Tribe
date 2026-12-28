@@ -4,21 +4,16 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button'
 import { UserCircle, MessageCircle, ClipboardList, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 export default function MentorPracticePage() {
   return (
     <div className="max-w-4xl space-y-6">
-      <div>
-        <h1 className="flex items-center gap-2 text-2xl font-bold text-foreground">
-          <UserCircle className="size-7 text-primary" aria-hidden="true" />
-          Practice Client
-        </h1>
-        <p className="mt-1 text-muted-foreground">
-          Learners use the Practice Client to have simulated conversations with AI personas (e.g.
+      <PageIntro  eyebrow="Your facilitator workspace" title={<><UserCircle className="size-7 text-primary" aria-hidden="true" />
+          Practice Client</>} description={<>Learners use the Practice Client to have simulated conversations with AI personas (e.g.
           Temi, Amara, Tobi) and build helping skills. You don’t run sessions here—you review their
-          work in Grading.
-        </p>
-      </div>
+          work in Grading.</>} />
 
       <Card className="border-primary/25 bg-gradient-to-br from-primary/10 via-card to-card">
         <CardHeader>

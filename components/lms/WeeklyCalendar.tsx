@@ -92,17 +92,7 @@ export function WeeklyCalendar() {
   }
 
   if (tableMissing) {
-    return (
-      <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
-        <p className="font-medium">Calendar is not set up yet.</p>
-        <p className="mt-1 text-amber-800">
-          An admin needs to run the setup script in Supabase. After that, admins and mentors can add events from their portals.
-        </p>
-        <p className="mt-2 text-xs text-amber-700">
-          Run <code className="rounded bg-amber-100 px-1">supabase/scripts/create_weekly_events_and_admin_policies.sql</code> in Supabase Dashboard → SQL Editor.
-        </p>
-      </div>
-    )
+    return <div className="experience-unavailable" role="status"><h3>Your calendar is temporarily unavailable.</h3><p>Please check back shortly. Your facilitator can help you confirm upcoming sessions.</p></div>
   }
 
   return (
@@ -138,7 +128,7 @@ export function WeeklyCalendar() {
           return (
             <div
               key={dayIdx}
-              className={`min-h-[320px] rounded-lg border p-2 ${
+              className={`min-h-[20rem] rounded-lg border p-2 ${
                 isToday ? 'bg-teal-50 border-teal-200' : 'bg-slate-50/50 border-slate-200'
               }`}
             >
@@ -156,30 +146,30 @@ export function WeeklyCalendar() {
                       <div className="space-y-1">
                         <div className="flex items-center gap-1">
                           <Icon className="h-3 w-3 shrink-0" />
-                          <Badge className={`${config.color} text-[10px]`}>{config.label}</Badge>
+                          <Badge className={`${config.color} text-[0.625rem]`}>{config.label}</Badge>
                         </div>
                         <p className="text-xs font-semibold line-clamp-2">{event.title}</p>
                         {event.scheduled_date && (
-                          <div className="flex items-center gap-1 text-[11px] text-slate-500">
+                          <div className="flex items-center gap-1 text-[0.6875rem] text-slate-500">
                             <Clock className="h-3 w-3 shrink-0" />
                             {format(new Date(event.scheduled_date), 'h:mm a')}
                           </div>
                         )}
                         {event.week_number != null && (
-                          <p className="text-[11px] text-slate-500">Week {event.week_number}</p>
+                          <p className="text-[0.6875rem] text-slate-500">Week {event.week_number}</p>
                         )}
                         {event.meeting_link && (
                           <a
                             href={event.meeting_link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-block text-[11px] text-teal-700 hover:underline"
+                            className="inline-block text-[0.6875rem] text-teal-700 hover:underline"
                           >
                             Join
                           </a>
                         )}
                         {event.module_id && event.event_type === 'discussion_prompt' && (
-                          <Link href={`/learner/discussions/${event.module_id}`} className="inline-block text-[11px] text-teal-700 hover:underline">
+                          <Link href={`/learner/discussions/${event.module_id}`} className="inline-block text-[0.6875rem] text-teal-700 hover:underline">
                             View
                           </Link>
                         )}
@@ -197,7 +187,7 @@ export function WeeklyCalendar() {
         {Object.entries(EVENT_TYPE_CONFIG).map(([type, config]) => {
           const Icon = config.icon
           return (
-            <Badge key={type} variant="secondary" className={`text-[10px] ${config.color}`}>
+            <Badge key={type} variant="secondary" className={`text-[0.625rem] ${config.color}`}>
               <Icon className="h-3 w-3 mr-1" />
               {config.label}
             </Badge>

@@ -125,7 +125,7 @@ export function AssessmentList() {
   return (
     <div className="max-w-6xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">Assessment Tools</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Assessment Tools</h1>
         <p className="text-muted-foreground mt-2">
           Complete assessments to help us improve the training program
         </p>

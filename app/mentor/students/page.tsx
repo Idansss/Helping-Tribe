@@ -8,6 +8,8 @@ import { createClient } from '@/lib/supabase/client'
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
 import { Users, Search, MessageCircle } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface StudentRow {
   id: string
@@ -120,15 +122,8 @@ export default function MentorStudentsPage() {
   return (
     <div className="space-y-6">
         <div className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-2xl font-bold text-slate-900">
-              Learners
-            </h1>
-            <p className="text-sm text-slate-600">
-              View the students in your program and quickly scan their
-              progress.
-            </p>
-          </div>
+          <PageIntro  eyebrow="Your facilitator workspace" title={<>Learners</>} description={<>View the students in your program and quickly scan their
+              progress.</>} />
           <div className="hidden md:flex items-center gap-2 text-xs text-slate-500">
             <Users className="h-4 w-4" />
             <span>{students.length} learners</span>

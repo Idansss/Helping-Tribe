@@ -6,6 +6,8 @@ import { Card } from '@/components/ui/card'
 import { StatsCard } from '@/components/admin/StatsCard'
 import { Button } from '@/components/ui/button'
 import { CalendarRange, FileDown, LineChart } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const DATE_RANGE_OPTIONS = ['Last 30 days', 'Last 90 days', 'This year'] as const
 
@@ -37,13 +39,8 @@ export default function AdminReportsPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">Reports</h1>
-          <p className="text-xs text-slate-500">
-            Analyze learner progress, ethics completion, practicum outcomes and
-            community impact.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Reports</>} description={<>Analyze learner progress, ethics completion, practicum outcomes and
+            community impact.</>} />
         <div className="flex items-center gap-2">
           <div className="relative">
             <Button
@@ -56,7 +53,7 @@ export default function AdminReportsPage() {
               {dateRange}
             </Button>
             {isRangeOpen && (
-              <Card className="absolute right-0 mt-1 w-40 p-1 text-[11px] shadow-lg z-20">
+              <Card className="absolute right-0 mt-1 w-40 p-1 text-[0.6875rem] shadow-lg z-20">
                 {DATE_RANGE_OPTIONS.map(option => (
                   <button
                     key={option}
@@ -142,7 +139,7 @@ export default function AdminReportsPage() {
                 </h2>
                 <LineChart className="h-4 w-4 text-[var(--talent-primary)]" />
               </div>
-              <div className="h-32 rounded-lg bg-slate-50 border border-dashed flex items-end gap-2 px-4 pb-3 text-[10px] text-slate-500">
+              <div className="h-32 rounded-lg bg-slate-50 border border-dashed flex items-end gap-2 px-4 pb-3 text-[0.625rem] text-slate-500">
                 {[40, 55, 65, 72, 68, 80].map((value, index) => (
                   <div key={index} className="flex-1 flex flex-col items-center gap-1">
                     <div
@@ -158,7 +155,7 @@ export default function AdminReportsPage() {
                   </div>
                 ))}
               </div>
-              <p className="mt-2 text-[11px] text-slate-500">
+              <p className="mt-2 text-[0.6875rem] text-slate-500">
                 Weekly completion activity appears here as learner progress is recorded.
               </p>
             </Card>
@@ -171,7 +168,7 @@ export default function AdminReportsPage() {
               Training matrix will map users (rows) against courses (columns)
               with completion dots and status colors.
             </div>
-            <div className="text-[11px] text-slate-500">
+            <div className="text-[0.6875rem] text-slate-500">
               You’ll be able to search by user, filter by course or branch, and{' '}
               <span className="font-medium">export to Excel</span> for offline
               analysis.
@@ -185,7 +182,7 @@ export default function AdminReportsPage() {
               Timeline view will show longitudinal engagement, completions and
               community support metrics across months.
             </div>
-            <div className="text-[11px] text-slate-500">
+            <div className="text-[0.6875rem] text-slate-500">
               Filters will include From/To date, Event, User and Course, with a
               clear reset option so admins can quickly slice the audit history.
             </div>

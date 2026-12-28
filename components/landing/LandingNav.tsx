@@ -1,5 +1,7 @@
 'use client'
 
+import { ScrollHeader } from '@/components/ui/scroll-header'
+
 import type React from 'react'
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
@@ -31,8 +33,8 @@ export function LandingNav() {
   }, [])
 
   return (
-    <header
-      className="pointer-events-none fixed inset-x-0 top-3 z-50 px-[var(--page-gutter)]"
+    <ScrollHeader
+      className="ht-public-header pointer-events-none fixed inset-x-0 top-3 z-50 px-[var(--page-gutter)]"
     >
       <nav
         aria-label="Public navigation"
@@ -46,11 +48,11 @@ export function LandingNav() {
       >
         <Link href="/" className="flex min-w-0 items-center gap-2.5 rounded-lg">
           <span className="landing-nav-logo relative size-10 shrink-0 overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-border">
-            <Image src="/logo.png" alt="" fill sizes="40px" className="object-contain p-0.5" priority />
+            <Image src="/logo.png" alt="" fill sizes="2.5rem" className="object-contain p-0.5" priority />
           </span>
           <span className="min-w-0 leading-none">
             <span className="block truncate font-display text-[1.08rem] font-semibold text-foreground sm:text-xl">Helping Tribe</span>
-            <span className="mt-1 block truncate text-[10px] font-semibold uppercase tracking-[0.14em] text-foreground/70">Academy</span>
+            <span className="mt-1 block truncate text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-foreground/70">Academy</span>
           </span>
         </Link>
 
@@ -111,6 +113,6 @@ export function LandingNav() {
           </Dialog>
         </div>
       </nav>
-    </header>
+    </ScrollHeader>
   )
 }
