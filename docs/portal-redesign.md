@@ -15,6 +15,7 @@ No source code, prompts, artwork, screenshots or assets from the selected paid d
 ## Component architecture
 
 - `PortalShell`, `PortalSidebar` and `PortalHeader`: one role-aware shell. Keep every configured destination accessible by group, search and mobile navigation.
+- The sidebar and header accept an inherited `--portal-top-offset` for hosts with a top toolbar. Sidebar height subtracts that space; the logo and Settings/HT footer do not shrink, while rail and context menus scroll independently. The local preview measures its toolbar with ResizeObserver so browser zoom and wrapping cannot clip the footer.
 - `DashboardKit`: common entrance, panel, number, progress and illustration components.
 - `LearnerDashboard`: presentation driven by the existing learner loader.
 - `OperationsDashboard`: presentation driven by existing mentor/admin loaders.
@@ -48,5 +49,6 @@ No source code, prompts, artwork, screenshots or assets from the selected paid d
 - Edge browser: reviewed all three roles on desktop and narrow mobile layouts. No horizontal overflow at the tested 320px / 390px viewport settings. Checked contextual navigation, complete mobile destinations, search keyboard access, profile menu, dark mode, calendar month/date filtering, empty/loading/error presentation and retry.
 - Reduced-motion emulation: transforms/transition duration reduced as intended. Forced-colors emulation: active navigation outline and progress ring use system colors. Emulation and viewport overrides were reset afterwards.
 - Full-viewport learner messaging shell: content bottom aligns with the mobile navigation boundary within one subpixel; the support launcher stays out of the workspace.
+- Sidebar follow-up: reproduced the preview toolbar pushing HT below the viewport, corrected the available height, and checked the footer before/after page scrolling and in a short desktop window. Settings and HT remained fully inside the viewport while the overflowing context menu scrolled independently. Production build passed after this CSS fix.
 
 The local browser preview imports the real shared shell and dashboard presentation components into an isolated fixture harness outside the application. Its clearly labelled sample metrics and events do not ship to the production application. Non-dashboard links in that harness display a preview destination placeholder. Live authenticated data, end-to-end messaging and production RLS still require a smoke test in the configured deployment before release. No authentication gate, database schema or server permission was changed.
