@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { Card, CardContent } from '@/components/ui/card'
-import { Search } from 'lucide-react'
+import { ArrowLeft, Search } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { isMissingRelationError } from '@/lib/supabase/migrations'
 import { QuickReferenceToolCard } from './QuickReferenceTool'
@@ -93,11 +93,11 @@ export function QuickReferenceTools() {
           <div>
             <button
               onClick={() => setSelectedTool(null)}
-              className="text-sm text-primary hover:underline mb-2"
+              className="inline-flex items-center gap-2 text-sm text-primary hover:underline mb-2"
             >
-              ← Back to all tools
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />Back to all tools
             </button>
-            <h1 className="text-4xl font-bold">{selectedTool.title}</h1>
+            <h1 data-page-title="" className="text-4xl font-bold">{selectedTool.title}</h1>
             {selectedTool.content.description && (
               <p className="text-muted-foreground mt-2">{selectedTool.content.description}</p>
             )}
@@ -115,7 +115,7 @@ export function QuickReferenceTools() {
   return (
     <div className="max-w-6xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">Quick Reference Tools</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Quick Reference Tools</h1>
         <p className="text-muted-foreground mt-2">
           Printable guides and checklists for your helping practice
         </p>

@@ -47,7 +47,7 @@ export function AdmissionsHero({
         <div className="max-w-2xl">
           <div className="flex items-center gap-3">
             <span className="relative size-12 overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-white/25">
-              <Image src="/logo.png" alt="" fill sizes="48px" className="object-contain p-0.5" priority />
+              <Image src="/logo.png" alt="" fill sizes="3rem" className="object-contain p-0.5" priority />
             </span>
             <div>
               <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-[#9de2d8]">
@@ -57,7 +57,7 @@ export function AdmissionsHero({
             </div>
           </div>
 
-          <h1 className="mt-7 font-display text-[clamp(2.35rem,5.5vw,4.25rem)] font-medium leading-[0.98] tracking-[-0.04em] text-balance">
+          <h1 data-page-title="" className="mt-7 font-display text-[clamp(2.35rem,5.5vw,4.25rem)] font-medium leading-[0.98] tracking-[-0.04em] text-balance">
             Begin your journey into skilled, ethical helping.
           </h1>
 

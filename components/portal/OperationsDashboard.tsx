@@ -118,7 +118,7 @@ export function OperationsDashboard({
       <DashboardReveal>
         <DashboardIntro
           eyebrow={admin ? 'THE TRIBE AT A GLANCE' : 'YOUR MENTOR SPACE'}
-          title={`Welcome back, ${name.split(' ')[0]}.`}
+          name={name}
           description={
             admin
               ? 'A clear view of your people, your programme, and what needs you next.'

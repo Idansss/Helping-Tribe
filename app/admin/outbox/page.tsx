@@ -5,6 +5,8 @@ import { createClient } from '@/lib/supabase/client'
 import { Card } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type OutboxRow = {
   id: string
@@ -53,12 +55,7 @@ export default function AdminOutboxPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-start justify-between gap-3">
-        <div>
-          <h1 className="text-xl font-semibold text-slate-900">Email outbox</h1>
-          <p className="text-sm text-slate-600">
-            Simulated outbound emails for approvals and set-password links.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Email outbox</>} description={<>Simulated outbound emails for approvals and set-password links.</>} />
         <Button variant="outline" size="sm" onClick={loadOutbox} disabled={loading}>
           Refresh
         </Button>

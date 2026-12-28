@@ -48,7 +48,7 @@ export function FacultySection() {
                     src={person.photo}
                     alt=""
                     fill
-                    sizes="(min-width: 1024px) 22rem, (min-width: 640px) 45vw, 90vw"
+                    sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 90vw"
                     className="faculty-portrait object-cover"
                   />
                 </div>

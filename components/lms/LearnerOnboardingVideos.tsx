@@ -84,7 +84,7 @@ function VideoCard({
       <div className="mb-3 flex items-start justify-between gap-3">
         <div>
           <div className="mb-2 flex items-center gap-2">
-            <Badge variant="outline" className="text-[10px] uppercase tracking-wide">
+            <Badge variant="outline" className="text-[0.625rem] uppercase tracking-wide">
               {badgeLabel}
             </Badge>
           </div>

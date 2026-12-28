@@ -126,7 +126,7 @@ export function AssessmentEngine({ moduleId }: AssessmentEngineProps) {
 
   if (loading) {
     return (
-      <div className="flex items-center justify-center min-h-[400px]">
+      <div className="flex items-center justify-center min-h-[25rem]">
         <p className="text-muted-foreground">Loading quiz...</p>
       </div>
     )
@@ -134,7 +134,7 @@ export function AssessmentEngine({ moduleId }: AssessmentEngineProps) {
 
   if (!quiz || questions.length === 0) {
     return (
-      <div className="flex items-center justify-center min-h-[400px]">
+      <div className="flex items-center justify-center min-h-[25rem]">
         <p className="text-muted-foreground">No quiz available for this module</p>
       </div>
     )
@@ -230,7 +230,7 @@ export function AssessmentEngine({ moduleId }: AssessmentEngineProps) {
                               }`}
                             >
                               <div className="flex items-center gap-2">
-                                <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-300 bg-white text-[11px] font-semibold text-slate-600">
+                                <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-300 bg-white text-[0.6875rem] font-semibold text-slate-600">
                                   {label}
                                 </span>
                                 <span className="font-medium">{option.text}</span>

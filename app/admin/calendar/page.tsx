@@ -26,6 +26,8 @@ import { createClient } from '@/lib/supabase/client'
 import { CalendarDays, Plus, Pencil, Trash2, ArrowLeft, Loader2 } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
 import { format } from 'date-fns'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type EventRow = {
   id: string
@@ -165,12 +167,7 @@ export default function AdminCalendarPage() {
         </Button>
       </div>
       <div className="flex items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Calendar (Training schedule)</h1>
-          <p className="text-sm text-slate-600 mt-1">
-            Add and edit weekly events. Learners and mentors see this schedule on their Calendar pages.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Calendar (Training schedule)</>} description={<>Add and edit weekly events. Learners and mentors see this schedule on their Calendar pages.</>} />
         <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
           <Plus className="h-4 w-4 mr-2" />
           Add event

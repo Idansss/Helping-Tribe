@@ -8,6 +8,8 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface Group {
   id: string
@@ -126,13 +128,8 @@ export default function AdminGroupsPage() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">Groups</h1>
-          <p className="text-xs text-slate-500">
-            Organize learners into peer circles, campuses, and cohorts for
-            targeted assignments.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Groups</>} description={<>Organize learners into peer circles, campuses, and cohorts for
+            targeted assignments.</>} />
         <Button
           className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
           onClick={() => setShowForm(true)}
@@ -188,7 +185,7 @@ export default function AdminGroupsPage() {
                           className="h-7 text-xs"
                         />
                       ) : (
-                        <Badge variant="outline" className="text-[11px]">
+                        <Badge variant="outline" className="text-[0.6875rem]">
                           {group.type}
                         </Badge>
                       )}
@@ -205,7 +202,7 @@ export default function AdminGroupsPage() {
                           <Button
                             type="button"
                             size="sm"
-                            className="h-7 px-3 text-[11px] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                            className="h-7 px-3 text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
                             onClick={handleSaveEdit}
                           >
                             Save
@@ -214,7 +211,7 @@ export default function AdminGroupsPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-slate-600"
+                            className="h-7 px-3 text-[0.6875rem] text-slate-600"
                             onClick={handleCancelEdit}
                           >
                             Cancel
@@ -226,7 +223,7 @@ export default function AdminGroupsPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-slate-600"
+                            className="h-7 px-3 text-[0.6875rem] text-slate-600"
                             onClick={() => handleStartEdit(group)}
                           >
                             Edit
@@ -235,7 +232,7 @@ export default function AdminGroupsPage() {
                             type="button"
                             size="sm"
                             variant="ghost"
-                            className="h-7 px-3 text-[11px] text-red-600 hover:text-red-700"
+                            className="h-7 px-3 text-[0.6875rem] text-red-600 hover:text-red-700"
                             onClick={() => handleDeleteGroup(group.id)}
                           >
                             Delete
@@ -314,7 +311,7 @@ export default function AdminGroupsPage() {
           learners at once (e.g. all members of a peer circle or a campus
           cohort).
         </p>
-        <p className="text-[11px] text-slate-500">
+        <p className="text-[0.6875rem] text-slate-500">
           In a later iteration, this page will include a full “Add group”
           wizard, course assignment panel, and filters by branch/cohort.
         </p>

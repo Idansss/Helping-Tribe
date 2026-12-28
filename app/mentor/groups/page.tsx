@@ -17,6 +17,8 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type PeerCircleRow = {
   id: string
@@ -273,14 +275,7 @@ export default function MentorGroupsPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">
-            Groups (Peer Circles)
-          </h1>
-          <p className="text-sm text-slate-600 max-w-xl">
-            Create peer circles and add learners. They will see their circle and peers on their portal.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Your facilitator workspace" title={<>Groups (Peer Circles)</>} description={<>Create peer circles and add learners. They will see their circle and peers on their portal.</>} />
         <Button
           className="bg-teal-600 hover:bg-teal-800 text-white text-xs"
           onClick={() => setShowForm(true)}
@@ -310,7 +305,7 @@ export default function MentorGroupsPage() {
               <h2 className="text-sm font-semibold text-slate-900">Existing groups</h2>
               <p className="text-xs text-slate-500">Add learners so they see their circle and peers.</p>
             </div>
-            <Badge variant="outline" className="text-[11px]">
+            <Badge variant="outline" className="text-[0.6875rem]">
               {circles.length} groups
             </Badge>
           </div>
@@ -346,7 +341,7 @@ export default function MentorGroupsPage() {
                         <div>
                           <span className="font-medium text-slate-900">{c.name}</span>
                           {c.description && (
-                            <p className="text-[11px] text-slate-500 mt-0.5">{c.description}</p>
+                            <p className="text-[0.6875rem] text-slate-500 mt-0.5">{c.description}</p>
                           )}
                         </div>
                       )}
@@ -358,7 +353,7 @@ export default function MentorGroupsPage() {
                           <Button
                             type="button"
                             size="sm"
-                            className="h-7 px-3 text-[11px] bg-teal-600 hover:bg-teal-800 text-white"
+                            className="h-7 px-3 text-[0.6875rem] bg-teal-600 hover:bg-teal-800 text-white"
                             onClick={saveEdit}
                             disabled={savingEdit}
                           >
@@ -368,7 +363,7 @@ export default function MentorGroupsPage() {
                             type="button"
                             size="sm"
                             variant="outline"
-                            className="h-7 px-3 text-[11px]"
+                            className="h-7 px-3 text-[0.6875rem]"
                             onClick={cancelEdit}
                           >
                             Cancel
@@ -380,7 +375,7 @@ export default function MentorGroupsPage() {
                             type="button"
                             size="sm"
                             variant="outline"
-                            className="h-7 px-3 text-[11px]"
+                            className="h-7 px-3 text-[0.6875rem]"
                             onClick={() => openMembersDialog(c.id)}
                           >
                             <UserPlus className="h-3.5 w-3.5 mr-1" />
@@ -390,7 +385,7 @@ export default function MentorGroupsPage() {
                             type="button"
                             size="sm"
                             variant="outline"
-                            className="h-7 px-3 text-[11px]"
+                            className="h-7 px-3 text-[0.6875rem]"
                             onClick={() => startEdit(c)}
                           >
                             Edit
@@ -399,7 +394,7 @@ export default function MentorGroupsPage() {
                             type="button"
                             size="sm"
                             variant="outline"
-                            className="h-7 px-3 text-[11px] text-red-600"
+                            className="h-7 px-3 text-[0.6875rem] text-red-600"
                             onClick={() => deleteGroup(c.id)}
                           >
                             Delete

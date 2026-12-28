@@ -1,5 +1,6 @@
 'use client'
 
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import Link from 'next/link'
@@ -61,10 +62,10 @@ export default function PayClient() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-900">
+    <PublicUtilityFrame>
       <div className="mx-auto max-w-2xl space-y-6">
         <div className="flex items-center justify-between">
-          <h1 className="text-xl font-semibold text-slate-900">Course payment</h1>
+          <h1 data-page-title="" className="text-xl font-semibold text-slate-900">Course payment</h1>
           <Link href="/apply" className="text-sm text-slate-600 hover:underline">
             Back to application
           </Link>
@@ -159,6 +160,6 @@ export default function PayClient() {
           </CardContent>
         </Card>
       </div>
-    </div>
+    </PublicUtilityFrame>
   )
 }

@@ -145,7 +145,7 @@ export default function LearnerModulePage({
 
   if (loading) {
     return (
-      <div className="flex items-center justify-center min-h-[300px] text-slate-500">
+      <div className="flex items-center justify-center min-h-[18.75rem] text-slate-500">
         Loading module…
       </div>
     )

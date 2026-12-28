@@ -257,7 +257,7 @@ export function CoursePlayer({ moduleId }: CoursePlayerProps) {
 
   if (loading) {
     return (
-      <div className="flex items-center justify-center min-h-[400px]">
+      <div className="flex items-center justify-center min-h-[25rem]">
         <p className="text-muted-foreground">Loading course content...</p>
       </div>
     )
@@ -265,7 +265,7 @@ export function CoursePlayer({ moduleId }: CoursePlayerProps) {
 
   if (!module) {
     return (
-      <div className="flex items-center justify-center min-h-[400px]">
+      <div className="flex items-center justify-center min-h-[25rem]">
         <p className="text-muted-foreground">Module not found</p>
       </div>
     )
@@ -598,7 +598,7 @@ export function CoursePlayer({ moduleId }: CoursePlayerProps) {
                 </label>
                 <textarea
                   {...register('reflection')}
-                  className="w-full min-h-[150px] p-3 border rounded-md"
+                  className="w-full min-h-[9.375rem] p-3 border rounded-md"
                   placeholder="Share your thoughts and reflections on this lesson..."
                   disabled={isCompleted || submitting}
                 />
@@ -615,7 +615,7 @@ export function CoursePlayer({ moduleId }: CoursePlayerProps) {
                 </label>
                 <textarea
                   {...register('keyTakeaways')}
-                  className="w-full min-h-[100px] p-3 border rounded-md"
+                  className="w-full min-h-[6.25rem] p-3 border rounded-md"
                   placeholder="What are the main points you learned?"
                   disabled={isCompleted || submitting}
                 />

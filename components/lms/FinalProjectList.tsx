@@ -102,7 +102,7 @@ export function FinalProjectList() {
   return (
     <div className="max-w-6xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">Final Projects</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Final Projects</h1>
         <p className="text-muted-foreground mt-2">
           Complete your capstone project to demonstrate your integrated helping skills
         </p>

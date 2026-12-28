@@ -30,7 +30,7 @@ export function DashboardSkeleton() {
       </div>
       <div className="dashboard-layout">
         <div className="dashboard-primary">
-          <Skeleton className="h-[310px] w-full rounded-[23px]" />
+          <Skeleton className="h-[19.375rem] w-full rounded-[1.4375rem]" />
           <div className="dashboard-panel">
             <Skeleton className="h-5 w-44" />
             <div className="mt-7 flex items-center gap-6">
@@ -39,11 +39,11 @@ export function DashboardSkeleton() {
             </div>
           </div>
           <div className="dashboard-tools-grid">
-            <Skeleton className="h-64 w-full rounded-[22px]" />
-            <Skeleton className="h-64 w-full rounded-[22px]" />
+            <Skeleton className="h-64 w-full rounded-[1.375rem]" />
+            <Skeleton className="h-64 w-full rounded-[1.375rem]" />
           </div>
         </div>
-        <Skeleton className="h-[540px] w-full rounded-[22px]" />
+        <Skeleton className="h-[33.75rem] w-full rounded-[1.375rem]" />
       </div>
     </div>
   )

@@ -34,7 +34,7 @@ function PersonaDetails({ persona }: { persona: PracticePersona }) {
           {persona.focus.map((skill) => (
             <li
               key={skill}
-              className={cn('rounded-md px-2 py-0.5 text-[11px] font-medium', persona.accentSoft)}
+              className={cn('rounded-md px-2 py-0.5 text-[0.6875rem] font-medium', persona.accentSoft)}
             >
               {skill}
             </li>
@@ -151,7 +151,7 @@ export function PersonaSelector({
                 <span className="block truncate text-sm font-semibold leading-tight text-foreground">
                   {active.name}
                 </span>
-                <span className="block truncate text-[11px] leading-tight text-muted-foreground">
+                <span className="block truncate text-[0.6875rem] leading-tight text-muted-foreground">
                   {active.shortLabel}
                 </span>
               </span>
@@ -208,7 +208,7 @@ export function PersonaSelector({
           </span>
           <span className="min-w-0 text-left">
             <span className="block truncate text-sm font-semibold leading-tight">{active.name}</span>
-            <span className="block truncate text-[11px] leading-tight text-muted-foreground">
+            <span className="block truncate text-[0.6875rem] leading-tight text-muted-foreground">
               {active.shortLabel}
             </span>
           </span>

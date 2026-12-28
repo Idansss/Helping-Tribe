@@ -1,3 +1,4 @@
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Mail, Phone, Clock, ArrowLeft } from 'lucide-react'
@@ -12,21 +13,18 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <main
-      id="main-content"
-      className="min-h-screen bg-gradient-to-b from-emerald-50/60 via-slate-50 to-slate-100 px-4 py-10 text-slate-900"
-    >
+    <PublicUtilityFrame>
       <section className="mx-auto flex max-w-4xl flex-col gap-8 md:flex-row md:items-stretch">
         <div className="relative flex-1 overflow-hidden rounded-2xl bg-emerald-900 px-6 py-8 text-emerald-50 shadow-xl md:px-8">
           <div className="absolute -left-10 -top-10 h-40 w-40 rounded-full bg-emerald-700/40 blur-3xl" />
           <div className="absolute -bottom-16 -right-8 h-40 w-40 rounded-full bg-emerald-500/40 blur-3xl" />
 
-          <span className="inline-flex items-center gap-2 rounded-full bg-emerald-800/80 px-3 py-1 text-[11px] font-medium uppercase tracking-wide">
+          <span className="inline-flex items-center gap-2 rounded-full bg-emerald-800/80 px-3 py-1 text-[0.6875rem] font-medium uppercase tracking-wide">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" />
             We are here to help
           </span>
 
-          <h1 className="mt-4 text-3xl font-semibold tracking-tight md:text-4xl">
+          <h1 data-page-title="" className="mt-4 text-3xl font-semibold tracking-tight md:text-4xl">
             Contact Support
           </h1>
           <p className="mt-3 max-w-md text-sm text-emerald-100/90">
@@ -114,6 +112,6 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
-    </main>
+    </PublicUtilityFrame>
   )
 }

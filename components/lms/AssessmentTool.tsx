@@ -157,7 +157,7 @@ export function AssessmentTool({ assessmentId }: AssessmentToolProps) {
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">{assessment.title}</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">{assessment.title}</h1>
         {assessment.description && (
           <p className="text-muted-foreground mt-2">{assessment.description}</p>
         )}
@@ -205,7 +205,7 @@ export function AssessmentTool({ assessmentId }: AssessmentToolProps) {
               {question.type === 'scale' && question.scale && (
                 <div className="space-y-2">
                   <div className="flex items-center gap-4">
-                    <span className="text-xs text-muted-foreground min-w-[100px]">
+                    <span className="text-xs text-muted-foreground min-w-[6.25rem]">
                       {question.scale.labels?.min || question.scale.min}
                     </span>
                     <div className="flex-1 flex gap-2">
@@ -228,7 +228,7 @@ export function AssessmentTool({ assessmentId }: AssessmentToolProps) {
                         )
                       })}
                     </div>
-                    <span className="text-xs text-muted-foreground min-w-[100px] text-right">
+                    <span className="text-xs text-muted-foreground min-w-[6.25rem] text-right">
                       {question.scale.labels?.max || question.scale.max}
                     </span>
                   </div>

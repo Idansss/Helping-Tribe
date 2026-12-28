@@ -154,7 +154,7 @@ export function PracticeStudio({ caseStudyId, clientName, systemPrompt }: Practi
 
   useEffect(() => {
     const motionMq = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const wideMq = window.matchMedia('(min-width: 768px)')
+    const wideMq = window.matchMedia('(min-width: 614.4px)')
     const updateMotion = () => setPrefersReducedMotion(motionMq.matches)
     const updateWide = () => setIsWide(wideMq.matches)
     updateMotion()

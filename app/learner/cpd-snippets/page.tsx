@@ -20,6 +20,8 @@ import {
 } from '@/components/ui/dialog'
 import { createClient } from '@/lib/supabase/client'
 import { GraduationCap, Search, Loader2, Tag, ChevronRight } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type Snippet = {
   id: string
@@ -96,15 +98,8 @@ export default function LearnerCpdSnippetsPage() {
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <GraduationCap className="h-6 w-6 text-teal-600" />
-          CPD Snippets
-        </h1>
-        <p className="text-sm text-slate-600 mt-1">
-          Quick-reference cards to support your Continuing Professional Development.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your toolkit" title={<><GraduationCap className="h-6 w-6 text-teal-600" />
+          CPD Snippets</>} description={<>Quick-reference cards to support your Continuing Professional Development.</>} />
 
       {/* Filters */}
       <div className="flex flex-col sm:flex-row gap-3">
@@ -164,7 +159,7 @@ export default function LearnerCpdSnippetsPage() {
                       <div className="flex flex-wrap gap-1 mt-3 items-center">
                         <Tag className="h-3 w-3 text-slate-400" />
                         {snippet.tags.map((tag) => (
-                          <span key={tag} className="text-[10px] text-slate-500">{tag}</span>
+                          <span key={tag} className="text-[0.625rem] text-slate-500">{tag}</span>
                         ))}
                       </div>
                     )}

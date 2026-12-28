@@ -6,6 +6,8 @@ import { Card } from '@/components/ui/card'
 import { EmptyState } from '@/components/admin/EmptyState'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface StoreCourse {
   id: string
@@ -80,13 +82,8 @@ export default function AdminCourseStorePage() {
   return (
     <div className="space-y-4 max-w-6xl mx-auto">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">Course store</h1>
-          <p className="text-xs text-slate-500">
-            Browse and add pre‑built counseling content, power skills and
-            Nigerian case studies.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Course store</>} description={<>Browse and add pre‑built counseling content, power skills and
+            Nigerian case studies.</>} />
         <Button
           variant="outline"
           size="sm"
@@ -128,7 +125,7 @@ export default function AdminCourseStorePage() {
             </div>
           </div>
 
-          <div className="flex flex-wrap gap-2 text-[11px]">
+          <div className="flex flex-wrap gap-2 text-[0.6875rem]">
             <Badge variant="outline">Power Skills</Badge>
             <Badge variant="outline">Workplace Essentials</Badge>
             <Badge variant="outline">Engaging Learning</Badge>
@@ -148,14 +145,14 @@ export default function AdminCourseStorePage() {
                     <h3 className="text-xs font-semibold text-slate-900 line-clamp-2">
                       {course.title}
                     </h3>
-                    <p className="text-[11px] text-slate-500">
+                    <p className="text-[0.6875rem] text-slate-500">
                       {course.provider} • {course.level}
                     </p>
                   </div>
                   <div className="mt-3 flex items-center justify-between">
                     <Badge
                       variant="outline"
-                      className="text-[10px] border-slate-200 text-slate-600"
+                      className="text-[0.625rem] border-slate-200 text-slate-600"
                     >
                       {isAdded ? 'Added to portal' : 'External catalog'}
                     </Badge>

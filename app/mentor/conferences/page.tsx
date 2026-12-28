@@ -48,6 +48,8 @@ import {
 } from '@/components/ui/dialog'
 import { createClient } from '@/lib/supabase/client'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type Conference = {
   id: string
@@ -390,10 +392,7 @@ export default function MentorConferencesPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Conferences (Live sessions)</h1>
-          <p className="text-sm text-slate-600 max-w-xl">Schedule and manage online supervision sessions, group debriefs and live teaching.</p>
-        </div>
+        <PageIntro  eyebrow="Your facilitator workspace" title={<>Conferences (Live sessions)</>} description={<>Schedule and manage online supervision sessions, group debriefs and live teaching.</>} />
       </div>
 
       {conferences.length > 0 && (
@@ -542,10 +541,10 @@ export default function MentorConferencesPage() {
                           </td>
                           <td className="px-3 py-2 text-slate-600">{c.duration_mins} mins</td>
                           <td className="px-3 py-2">
-                            <Badge variant="outline" className="text-[10px]"><MapPin className="h-3 w-3 mr-1" />{c.location}</Badge>
+                            <Badge variant="outline" className="text-[0.625rem]"><MapPin className="h-3 w-3 mr-1" />{c.location}</Badge>
                           </td>
                           <td className="px-3 py-2">
-                            <Badge variant="outline" className={`text-[10px] ${statusConfig.className}`}>{statusConfig.label}</Badge>
+                            <Badge variant="outline" className={`text-[0.625rem] ${statusConfig.className}`}>{statusConfig.label}</Badge>
                           </td>
                           <td className="px-3 py-2" onClick={(e) => e.stopPropagation()}>
                             <DropdownMenu>

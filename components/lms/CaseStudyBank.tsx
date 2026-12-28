@@ -116,17 +116,7 @@ export function CaseStudyBank() {
   }
 
   if (tableMissing) {
-    return (
-      <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
-        <p className="font-medium">Case Study Bank is not set up yet.</p>
-        <p className="mt-1 text-amber-800">
-          An admin needs to run the setup script in Supabase so case studies can be created and shown here. Once set up, admins and mentors can add case studies from their portals.
-        </p>
-        <p className="mt-2 text-xs text-amber-700">
-          Run <code className="rounded bg-amber-100 px-1">supabase/scripts/create_case_studies_and_admin_policies.sql</code> in Supabase Dashboard → SQL Editor.
-        </p>
-      </div>
-    )
+    return <div className="experience-unavailable" role="status"><h3>Case studies are temporarily unavailable.</h3><p>Please check back shortly, or continue with another part of your learning.</p></div>
   }
 
   return (

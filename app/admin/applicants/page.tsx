@@ -7,6 +7,8 @@ import { getApiData, getApiErrorMessage } from '@/lib/api/contracts'
 import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type Applicant = {
   id: string
@@ -619,7 +621,7 @@ export default function ApplicantsPage() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
         {SUBMISSION_FIELDS.map((field) => (
           <div key={field.key} className="rounded-md border border-slate-200 bg-white p-2">
-            <div className="text-[11px] uppercase tracking-wide text-slate-500">{field.label}</div>
+            <div className="text-[0.6875rem] uppercase tracking-wide text-slate-500">{field.label}</div>
             <div className="text-sm text-slate-900 whitespace-pre-wrap break-words">
               {formatSubmissionValue(selectedSubmission[field.key])}
             </div>
@@ -635,12 +637,7 @@ export default function ApplicantsPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-        <h1 className="text-xl font-semibold text-slate-900">Applicants</h1>
-        <p className="text-sm text-slate-600">
-          Review applications, approve to generate a matric number, then manage half/full payment from the processed panel.
-        </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Applicants</>} description={<>Review applications, approve to generate a matric number, then manage half/full payment from the processed panel.</>} />
         <Button variant="outline" size="sm" asChild>
           <Link href="/admin/outbox">Email outbox</Link>
         </Button>
@@ -670,7 +667,7 @@ export default function ApplicantsPage() {
                     <div className="text-xs text-slate-600">
                       {a.phone_whatsapp} • {a.email}
                     </div>
-                    <div className="text-[11px] text-slate-500">
+                    <div className="text-[0.6875rem] text-slate-500">
                       Submitted: {new Date(a.created_at).toLocaleString()}
                     </div>
                   </div>
@@ -810,19 +807,19 @@ export default function ApplicantsPage() {
                             {processedDetails.expectedTotalFeeNgn !== null && (
                               <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
                                 <div className="rounded-md border border-slate-200 bg-white p-2">
-                                  <div className="text-[11px] uppercase tracking-wide text-slate-500">Total fee</div>
+                                  <div className="text-[0.6875rem] uppercase tracking-wide text-slate-500">Total fee</div>
                                   <div className="text-sm font-semibold text-slate-900">
                                     {formatMoney(processedDetails.expectedTotalFeeNgn)}
                                   </div>
                                 </div>
                                 <div className="rounded-md border border-slate-200 bg-white p-2">
-                                  <div className="text-[11px] uppercase tracking-wide text-slate-500">Amount paid</div>
+                                  <div className="text-[0.6875rem] uppercase tracking-wide text-slate-500">Amount paid</div>
                                   <div className="text-sm font-semibold text-slate-900">
                                     {formatMoney(processedDetails.amountPaidNgn)}
                                   </div>
                                 </div>
                                 <div className="rounded-md border border-slate-200 bg-white p-2">
-                                  <div className="text-[11px] uppercase tracking-wide text-slate-500">Balance due</div>
+                                  <div className="text-[0.6875rem] uppercase tracking-wide text-slate-500">Balance due</div>
                                   <div className="text-sm font-semibold text-slate-900">
                                     {formatMoney(processedDetails.balanceDueNgn)}
                                   </div>

@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { motion, useReducedMotion } from 'framer-motion'
 import NumberFlow from '@number-flow/react'
 import { ArrowRight, ArrowUpRight, type LucideIcon } from 'lucide-react'
+import { PersonalGreeting } from './PersonalGreeting'
 import { cn } from '@/lib/utils/cn'
 
 export function DashboardReveal({
@@ -42,7 +43,7 @@ export function DashboardIntro({
 }: {
   name?: string
   eyebrow: string
-  title?: string
+  title?: ReactNode
   description: string
   action?: ReactNode
 }) {
@@ -50,8 +51,8 @@ export function DashboardIntro({
     <div className="dashboard-intro">
       <div>
         <p className="portal-eyebrow">{eyebrow}</p>
-        <h1>
-          {title ?? `A little progress, ${name?.split(' ')[0] || 'every day'}.`}
+        <h1 data-page-title="">
+          {title ?? (name ? <PersonalGreeting name={name} /> : 'A little progress, every day.')}
         </h1>
         <p className="dashboard-intro-copy">{description}</p>
       </div>

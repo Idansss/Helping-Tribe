@@ -215,7 +215,7 @@ export function GrowthOrbitVisual() {
           setInView(entry.isIntersecting)
           if (entry.isIntersecting) setRevealed(true)
         },
-        { threshold: 0.15, rootMargin: '48px' },
+        { threshold: 0.15, rootMargin: '3rem' },
       )
       observer.observe(node)
     } else {

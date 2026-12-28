@@ -9,7 +9,7 @@ import { CURRICULUM_MODULES } from '@/lib/brand/site-config'
 // Desktop-only garnish, so it stays out of the initial bundle.
 const NumberFlow = dynamic(() => import('@number-flow/react'), { ssr: false })
 
-const DESKTOP_QUERY = '(min-width: 1024px)'
+const DESKTOP_QUERY = '(min-width: 819.2px)'
 const TOTAL_WEEKS = CURRICULUM_MODULES.length
 
 /**
@@ -17,7 +17,7 @@ const TOTAL_WEEKS = CURRICULUM_MODULES.length
  *
  * Renders as a vertical stepped timeline by default — that is the markup in the
  * server HTML, so every week title and description is indexable and the section
- * works with JavaScript disabled. On viewports of 1024px and up, and only when
+ * works with JavaScript disabled. On viewports of 64rem and up, and only when
  * the visitor has not asked for reduced motion, it upgrades to a scroll-pinned
  * horizontal track. Pinned horizontal scroll is hostile on touch devices, so
  * phones and tablets keep the vertical timeline.

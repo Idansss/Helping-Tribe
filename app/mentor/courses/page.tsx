@@ -45,6 +45,8 @@ import {
   DialogTitle,
   DialogTrigger,
 } from '@/components/ui/dialog'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface ModuleRow {
   id: string
@@ -376,12 +378,7 @@ export default function MentorCoursesPage() {
   return (
     <div className="space-y-6">
         <div className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-2xl font-bold text-slate-900">Courses</h1>
-            <p className="text-sm text-slate-600">
-              Manage your courses and track learner progress through each module.
-            </p>
-          </div>
+          <PageIntro  eyebrow="Your facilitator workspace" title={<>Courses</>} description={<>Manage your courses and track learner progress through each module.</>} />
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button className="bg-teal-600 hover:bg-teal-700 text-white text-xs">
@@ -810,25 +807,25 @@ export default function MentorCoursesPage() {
                 <div className="space-y-4">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <Card className="p-3 border-[#e2e8f0]">
-                      <p className="text-[11px] text-slate-500">Title</p>
+                      <p className="text-[0.6875rem] text-slate-500">Title</p>
                       <p className="text-sm font-semibold text-slate-900">
                         {selectedCourse.title}
                       </p>
                     </Card>
                     <Card className="p-3 border-[#e2e8f0]">
-                      <p className="text-[11px] text-slate-500">Code</p>
+                      <p className="text-[0.6875rem] text-slate-500">Code</p>
                       <p className="text-sm font-semibold text-slate-900">
                         {selectedCourse.code || `WEEK-${String(selectedCourse.week_number).padStart(2, '0')}`}
                       </p>
                     </Card>
                     <Card className="p-3 border-[#e2e8f0]">
-                      <p className="text-[11px] text-slate-500">Week</p>
+                      <p className="text-[0.6875rem] text-slate-500">Week</p>
                       <p className="text-sm font-semibold text-slate-900">
                         Week {selectedCourse.week_number}
                       </p>
                     </Card>
                     <Card className="p-3 border-[#e2e8f0]">
-                      <p className="text-[11px] text-slate-500">Completion</p>
+                      <p className="text-[0.6875rem] text-slate-500">Completion</p>
                       <p className="text-sm font-semibold text-slate-900">
                         {selectedCourse.completion_rate ?? 0}%
                       </p>
@@ -836,7 +833,7 @@ export default function MentorCoursesPage() {
                   </div>
 
                   <div className="rounded-md border border-[#e2e8f0] bg-white p-3">
-                    <p className="text-[11px] text-slate-500 mb-1">
+                    <p className="text-[0.6875rem] text-slate-500 mb-1">
                       Description
                     </p>
                     <p className="text-sm text-slate-700 whitespace-pre-wrap">
@@ -849,7 +846,7 @@ export default function MentorCoursesPage() {
                   <div className="rounded-md border border-[#e2e8f0] bg-white p-3">
                     <div className="flex items-center justify-between gap-2 mb-2">
                       <div>
-                        <p className="text-[11px] text-slate-500">Imported file</p>
+                        <p className="text-[0.6875rem] text-slate-500">Imported file</p>
                         <p className="text-sm font-medium text-slate-900">
                           {selectedCourse.importFileName?.trim().length
                             ? selectedCourse.importFileName
@@ -948,7 +945,7 @@ export default function MentorCoursesPage() {
                       <p className="text-sm font-semibold text-slate-900">
                         {selectedCourse.title}
                       </p>
-                      <p className="text-[11px] text-slate-500">
+                      <p className="text-[0.6875rem] text-slate-500">
                         Week {selectedCourse.week_number} •{' '}
                         {selectedCourse.category ?? 'General'}
                       </p>
@@ -1096,7 +1093,7 @@ export default function MentorCoursesPage() {
           <Card className="p-4 border-[#e2e8f0]">
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-[11px] text-slate-500">Total courses</p>
+                <p className="text-[0.6875rem] text-slate-500">Total courses</p>
                 <p className="text-2xl font-semibold text-slate-900">
                   {totalCourses}
                 </p>
@@ -1109,7 +1106,7 @@ export default function MentorCoursesPage() {
           <Card className="p-4 border-[#e2e8f0]">
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-[11px] text-slate-500">Average completion</p>
+                <p className="text-[0.6875rem] text-slate-500">Average completion</p>
                 <p className="text-2xl font-semibold text-slate-900">
                   {avgCompletion}%
                 </p>
@@ -1122,7 +1119,7 @@ export default function MentorCoursesPage() {
           <Card className="p-4 border-[#e2e8f0]">
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-[11px] text-slate-500">Weeks covered</p>
+                <p className="text-[0.6875rem] text-slate-500">Weeks covered</p>
                 <p className="text-2xl font-semibold text-slate-900">
                   {activeWeeks}
                 </p>
@@ -1182,7 +1179,7 @@ export default function MentorCoursesPage() {
           </div>
 
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-            <p className="text-[11px] text-slate-500">
+            <p className="text-[0.6875rem] text-slate-500">
               Showing{' '}
               <span className="font-medium text-slate-700">
                 {filteredModules.length}
@@ -1193,7 +1190,7 @@ export default function MentorCoursesPage() {
             </p>
             {selectedCount > 0 && (
               <div className="flex items-center gap-2">
-                <span className="text-[11px] text-slate-500">
+                <span className="text-[0.6875rem] text-slate-500">
                   {selectedCount} selected
                 </span>
                 <Button
@@ -1310,7 +1307,7 @@ export default function MentorCoursesPage() {
                       <h2 className="font-semibold text-slate-900">
                         {m.title}
                       </h2>
-                      <p className="mt-0.5 text-[11px] text-slate-500">
+                      <p className="mt-0.5 text-[0.6875rem] text-slate-500">
                         {m.category ?? 'General'} •{' '}
                         {m.code
                           ? m.code

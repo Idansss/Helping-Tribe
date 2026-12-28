@@ -174,7 +174,7 @@ export function MessageComposer({
 
       {reasoningEnabled ? (
         <div className="border-t border-border pt-1.5">
-          <p className="px-2.5 pb-1 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+          <p className="px-2.5 pb-1 text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-foreground">
             Reasoning
           </p>
           <ReasoningMenu
@@ -232,7 +232,7 @@ export function MessageComposer({
             disabled={disabled || sending}
             rows={1}
             className={cn(
-              'min-h-[44px] max-h-[160px] resize-none border-0 bg-transparent px-2 py-1.5 shadow-none focus-visible:ring-0',
+              'min-h-[2.75rem] max-h-[10rem] resize-none border-0 bg-transparent px-2 py-1.5 shadow-none focus-visible:ring-0',
               'placeholder:text-muted-foreground/65'
             )}
             aria-describedby="practice-composer-hint practice-composer-count"
@@ -354,7 +354,7 @@ export function MessageComposer({
               <p
                 id="practice-composer-count"
                 className={cn(
-                  'hidden text-[11px] tabular-nums sm:block',
+                  'hidden text-[0.6875rem] tabular-nums sm:block',
                   overLimit ? 'font-semibold text-destructive' : 'text-muted-foreground'
                 )}
               >
@@ -378,7 +378,7 @@ export function MessageComposer({
           </div>
         </div>
 
-        <p id="practice-composer-hint" className="mt-1.5 px-1 text-center text-[11px] text-muted-foreground">
+        <p id="practice-composer-hint" className="mt-1.5 px-1 text-center text-[0.6875rem] text-muted-foreground">
           <span className="hidden sm:inline">Enter to send · Shift + Enter for a new line · </span>
           Simulated practice only
         </p>

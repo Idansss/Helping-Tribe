@@ -3,16 +3,13 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { ResourceDirectory } from '@/components/lms/ResourceDirectory'
 import { WeeklyDocuments } from '@/components/lms/WeeklyDocuments'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 export default function MentorResourcesPage() {
   return (
     <div className="space-y-4">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">Resources</h1>
-        <p className="text-sm text-slate-600 mt-1 max-w-xl">
-          Same Resource Directory as learners: referral contacts (emergency, mental health, hospitals, NGOs). Admins add and edit resources from the admin portal.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your facilitator workspace" title={<>Resources</>} description={<>Same Resource Directory as learners: referral contacts (emergency, mental health, hospitals, NGOs). Admins add and edit resources from the admin portal.</>} />
       <Card className="border-slate-200">
         <CardHeader>
           <CardTitle className="text-base">Resource Directory</CardTitle>

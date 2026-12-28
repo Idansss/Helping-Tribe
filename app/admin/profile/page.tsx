@@ -14,6 +14,8 @@ import {
   readPortalProfileCache,
   writePortalProfileCache,
 } from '@/lib/portal-profile-cache'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const PROFILE_EXTRA_KEY = 'ht-admin-profile-extra'
 const ADMIN_PORTAL_KEY = PORTAL_CONFIG.admin.storageKey
@@ -165,11 +167,9 @@ export default function AdminProfilePage() {
           (uploadError as any).error === 'Bucket not found'
         ) {
           toast({
-            title: 'Storage bucket missing',
+            title: 'Photo upload unavailable',
             description:
-              'The "avatars" bucket does not exist in Supabase Storage. ' +
-              'Run supabase/scripts/create_avatars_bucket.sql in the Supabase SQL Editor, ' +
-              'or create a public bucket named "avatars" in Storage → New bucket.',
+              'We could not upload your photo. Please try again later or contact support.',
             variant: 'destructive',
           })
           return
@@ -211,12 +211,7 @@ export default function AdminProfilePage() {
 
   return (
     <div className="space-y-4 max-w-3xl">
-      <div>
-        <h1 className="text-lg font-semibold text-slate-900">Admin profile</h1>
-        <p className="text-xs text-slate-500">
-          Manage your personal details. Name and photo are saved to the database.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Programme operations" title={<>Admin profile</>} description={<>Manage your personal details. Name and photo are saved to the database.</>} />
 
       <Card className="p-4 space-y-4">
         <div className="flex items-center gap-3">
@@ -239,7 +234,7 @@ export default function AdminProfilePage() {
           </div>
         </div>
 
-        <div className="text-[11px] text-slate-600">
+        <div className="text-[0.6875rem] text-slate-600">
           <label className="inline-flex items-center gap-2 cursor-pointer">
             <span className="px-3 py-1 rounded-md border border-slate-200 bg-slate-50 hover:bg-slate-100">
               {uploadingAvatar ? 'Uploading…' : 'Change photo'}
@@ -252,7 +247,7 @@ export default function AdminProfilePage() {
               disabled={uploadingAvatar}
             />
           </label>
-          <span className="ml-2 text-[10px] text-slate-400">JPG or PNG, up to 2 MB.</span>
+          <span className="ml-2 text-[0.625rem] text-slate-400">JPG or PNG, up to 2 MB.</span>
         </div>
 
         <form onSubmit={handleSave} className="grid gap-3 text-xs md:grid-cols-2">
@@ -276,7 +271,7 @@ export default function AdminProfilePage() {
               aria-readonly="true"
               className="text-xs bg-slate-50 cursor-not-allowed"
             />
-            <p className="text-[10px] text-slate-500">
+            <p className="text-[0.625rem] text-slate-500">
               This matches the email you use to sign in.
             </p>
           </div>
@@ -313,7 +308,7 @@ export default function AdminProfilePage() {
               type="submit"
               size="sm"
               disabled={saving}
-              className="text-[11px] bg-teal-600 hover:bg-teal-700 text-white"
+              className="text-[0.6875rem] bg-teal-600 hover:bg-teal-700 text-white"
             >
               {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : 'Save profile'}
             </Button>

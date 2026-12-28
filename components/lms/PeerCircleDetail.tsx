@@ -172,7 +172,7 @@ export function PeerCircleDetail({ circleId }: PeerCircleDetailProps) {
   return (
     <div className="max-w-6xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">{circle.name}</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">{circle.name}</h1>
         {circle.description && (
           <p className="text-muted-foreground mt-2">{circle.description}</p>
         )}

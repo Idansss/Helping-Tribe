@@ -18,6 +18,8 @@ import {
 import { BookOpen, PlusCircle, Loader2, Pencil, FileText, Trash2 } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface SimpleModule {
   id: string
@@ -291,14 +293,7 @@ export default function AdminCoursesPage() {
   return (
     <div className="space-y-6 max-w-5xl mx-auto">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-3xl font-bold text-[var(--talent-primary-dark)]">
-            Courses &amp; learning structure
-          </h1>
-          <p className="text-sm text-muted-foreground">
-            Lightweight course builder for the 9‑week counseling program.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Courses &amp; learning structure</>} description={<>Lightweight course builder for the 9‑week counseling program.</>} />
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -466,7 +461,7 @@ export default function AdminCoursesPage() {
                 </>
               )}
             </Button>
-            <p className="text-[11px] text-muted-foreground mt-2">
+            <p className="text-[0.6875rem] text-muted-foreground mt-2">
               If you see &quot;schema cache&quot; or &quot;table not found&quot;, run <code className="bg-muted px-1 rounded">supabase/scripts/create_modules_table.sql</code> in Supabase → SQL Editor.
             </p>
           </form>
@@ -538,7 +533,7 @@ export default function AdminCoursesPage() {
                   value={editContent}
                   onChange={(e) => setEditContent(e.target.value)}
                   placeholder="Type instructions, readings, or notes here. Students will see this when they open the module."
-                  className="min-h-[160px] resize-y"
+                  className="min-h-[10rem] resize-y"
                 />
               </div>
               <div>

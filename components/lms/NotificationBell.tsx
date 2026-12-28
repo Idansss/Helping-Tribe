@@ -130,7 +130,7 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
       >
         <Bell className={iconClass} />
         {unreadCount > 0 && (
-          <span className="absolute right-0.5 top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-medium text-primary-foreground ring-2 ring-background">
+          <span className="absolute right-0.5 top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[0.625rem] font-medium text-primary-foreground ring-2 ring-background">
             {unreadCount > 9 ? '9+' : unreadCount}
           </span>
         )}
@@ -151,7 +151,7 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
                   type="button"
                   variant="ghost"
                   size="sm"
-                  className="h-7 px-2 text-[10px] text-muted-foreground"
+                  className="h-7 px-2 text-[0.625rem] text-muted-foreground"
                   onClick={markAllRead}
                 >
                   Mark all read
@@ -177,11 +177,11 @@ export function NotificationBell({ className, iconSize = 'md' }: NotificationBel
                       !n.read_at ? 'bg-primary/10' : ''
                     }`}
                   >
-                    <p className="text-[11px] font-medium text-popover-foreground">{n.title}</p>
+                    <p className="text-[0.6875rem] font-medium text-popover-foreground">{n.title}</p>
                     {n.body && (
-                      <p className="mt-0.5 line-clamp-2 text-[11px] text-muted-foreground">{n.body}</p>
+                      <p className="mt-0.5 line-clamp-2 text-[0.6875rem] text-muted-foreground">{n.body}</p>
                     )}
-                    <p className="mt-0.5 text-[10px] text-muted-foreground">
+                    <p className="mt-0.5 text-[0.625rem] text-muted-foreground">
                       {formatDistanceToNow(new Date(n.created_at), { addSuffix: true })}
                     </p>
                   </button>

@@ -1,3 +1,4 @@
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { PROGRAM_FULL_NAME } from '@/lib/brand/program'
@@ -11,9 +12,9 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <main id="main-content" className="min-h-screen bg-slate-50 px-4 py-10 text-slate-900">
+    <PublicUtilityFrame>
       <article className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
-        <h1 className="text-2xl font-bold tracking-tight md:text-3xl">Terms of Service</h1>
+        <h1 data-page-title="" className="text-2xl font-bold tracking-tight md:text-3xl">Terms of Service</h1>
         <p className="mt-3 text-sm text-slate-600">
           Last updated: February 16, 2026
         </p>
@@ -45,6 +46,6 @@ export default function TermsPage() {
           </Link>
         </div>
       </article>
-    </main>
+    </PublicUtilityFrame>
   )
 }

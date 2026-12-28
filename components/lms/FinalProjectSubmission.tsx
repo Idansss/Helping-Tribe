@@ -185,7 +185,7 @@ export function FinalProjectSubmission({ projectId }: FinalProjectSubmissionProp
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">{project.title}</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">{project.title}</h1>
         <p className="text-muted-foreground mt-2">{project.description}</p>
         {project.due_date && (
           <div className="flex items-center gap-2 mt-2">

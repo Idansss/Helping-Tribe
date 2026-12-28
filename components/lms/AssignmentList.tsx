@@ -130,7 +130,7 @@ export function AssignmentList() {
   return (
     <div className="max-w-6xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">Assignments</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Assignments</h1>
         <p className="text-muted-foreground mt-2">
           Complete your assignments and track your progress
         </p>

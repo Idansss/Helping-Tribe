@@ -1,10 +1,10 @@
 'use client'
 
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { Eye, EyeOff } from 'lucide-react'
-import { BlurBlobs } from '@/components/blur-blobs'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent, CardHeader } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Button } from '@/components/ui/button'
@@ -30,7 +30,7 @@ export default function ResetPasswordPage() {
     supabase.auth.exchangeCodeForSession(code).then(({ error }) => {
       setState(error ? 'invalid' : 'ready')
     })
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   async function handleSubmit(e: React.FormEvent) {
@@ -46,7 +46,9 @@ export default function ResetPasswordPage() {
     }
     setSaving(true)
     try {
-      const { error } = await supabase.auth.updateUser({ password: newPassword })
+      const { error } = await supabase.auth.updateUser({
+        password: newPassword,
+      })
       if (error) throw error
       setState('done')
     } catch (err: any) {
@@ -57,25 +59,34 @@ export default function ResetPasswordPage() {
   }
 
   return (
-    <div className="relative min-h-screen">
-      <BlurBlobs />
-      <div className="mx-auto flex min-h-screen w-full max-w-md items-center justify-center px-4 py-12">
+    <PublicUtilityFrame>
+      <div className="mx-auto w-full max-w-md">
         <Card className="w-full border-slate-200 bg-white/95 shadow-lg backdrop-blur-sm">
           <CardHeader>
-            <CardTitle className="font-display text-2xl">Set new password</CardTitle>
+            <h1 data-page-title="" className="font-display text-2xl">
+              Set new password
+            </h1>
           </CardHeader>
           <CardContent>
             {state === 'loading' && (
-              <p className="text-sm text-muted-foreground">Verifying reset link…</p>
+              <p className="text-sm text-muted-foreground">
+                Verifying reset link…
+              </p>
             )}
 
             {state === 'invalid' && (
               <div className="space-y-4">
                 <div className="rounded-xl bg-red-50 border border-red-200 p-4 text-sm text-red-800">
                   <p className="font-semibold">Link invalid or expired</p>
-                  <p className="mt-1 text-red-700">This reset link has expired or already been used. Please request a new one.</p>
+                  <p className="mt-1 text-red-700">
+                    This reset link has expired or already been used. Please
+                    request a new one.
+                  </p>
                 </div>
-                <Button asChild className="w-full bg-teal-600 text-white hover:bg-teal-700">
+                <Button
+                  asChild
+                  className="w-full bg-teal-600 text-white hover:bg-teal-700"
+                >
                   <Link href="/forgot-password">Request new link</Link>
                 </Button>
               </div>
@@ -84,7 +95,9 @@ export default function ResetPasswordPage() {
             {state === 'ready' && (
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="space-y-2">
-                  <Label htmlFor="newPassword" className="text-sm font-medium">New password</Label>
+                  <Label htmlFor="newPassword" className="text-sm font-medium">
+                    New password
+                  </Label>
                   <div className="relative">
                     <Input
                       id="newPassword"
@@ -100,15 +113,26 @@ export default function ResetPasswordPage() {
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
                       className="absolute right-3.5 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
-                      aria-label={showPassword ? 'Hide password' : 'Show password'}
+                      aria-label={
+                        showPassword ? 'Hide password' : 'Show password'
+                      }
                     >
-                      {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                      {showPassword ? (
+                        <EyeOff className="h-4 w-4" />
+                      ) : (
+                        <Eye className="h-4 w-4" />
+                      )}
                     </button>
                   </div>
                 </div>
 
                 <div className="space-y-2">
-                  <Label htmlFor="confirmPassword" className="text-sm font-medium">Confirm password</Label>
+                  <Label
+                    htmlFor="confirmPassword"
+                    className="text-sm font-medium"
+                  >
+                    Confirm password
+                  </Label>
                   <Input
                     id="confirmPassword"
                     type={showPassword ? 'text' : 'password'}
@@ -137,9 +161,14 @@ export default function ResetPasswordPage() {
               <div className="space-y-4">
                 <div className="rounded-xl bg-teal-50 border border-teal-200 p-4 text-sm text-teal-800">
                   <p className="font-semibold">Password updated!</p>
-                  <p className="mt-1 text-teal-700">Your password has been changed. You can now log in.</p>
+                  <p className="mt-1 text-teal-700">
+                    Your password has been changed. You can now log in.
+                  </p>
                 </div>
-                <Button asChild className="w-full bg-teal-600 text-white hover:bg-teal-700">
+                <Button
+                  asChild
+                  className="w-full bg-teal-600 text-white hover:bg-teal-700"
+                >
                   <Link href="/mentor-login">Go to login</Link>
                 </Button>
               </div>
@@ -147,6 +176,6 @@ export default function ResetPasswordPage() {
           </CardContent>
         </Card>
       </div>
-    </div>
+    </PublicUtilityFrame>
   )
 }

@@ -65,18 +65,18 @@ export function ConversationListItem({
             >
               {conversation.otherName}
             </span>
-            <span className="shrink-0 text-[11px] tabular-nums text-muted-foreground">
+            <span className="shrink-0 text-[0.6875rem] tabular-nums text-muted-foreground">
               {relativeTime}
             </span>
           </span>
 
           <span className="mt-0.5 flex items-center gap-2">
-            <span className="truncate text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+            <span className="truncate text-[0.6875rem] font-medium uppercase tracking-wide text-muted-foreground">
               {roleLabel(conversation.otherRole)}
             </span>
             {unread ? (
               <span
-                className="inline-flex min-w-5 shrink-0 items-center justify-center rounded-full bg-primary px-1.5 py-0.5 text-[10px] font-semibold text-primary-foreground"
+                className="inline-flex min-w-5 shrink-0 items-center justify-center rounded-full bg-primary px-1.5 py-0.5 text-[0.625rem] font-semibold text-primary-foreground"
                 aria-label={`${conversation.unreadCount} unread messages`}
               >
                 {conversation.unreadCount > 99 ? '99+' : conversation.unreadCount}

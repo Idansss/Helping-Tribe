@@ -216,9 +216,9 @@ export function LearningJournal({ initialModuleId }: { initialModuleId?: string 
           msg.toLowerCase().includes('learning_journals') ||
           msg.toLowerCase().includes('does not exist'))
       toast({
-        title: isMissingTable ? 'Journal table missing' : 'Save failed',
+        title: isMissingTable ? 'Journal temporarily unavailable' : 'Save failed',
         description: isMissingTable
-          ? 'Run supabase/scripts/create_learning_journals_table.sql in Supabase Dashboard → SQL Editor, then try again.'
+          ? 'Your journal could not be saved. Please try again later or contact support.'
           : msg,
         variant: 'destructive',
       })
@@ -239,7 +239,7 @@ export function LearningJournal({ initialModuleId }: { initialModuleId?: string 
   return (
     <div className="max-w-6xl mx-auto space-y-6 px-1 sm:px-2">
       <div>
-        <h1 className="text-4xl font-bold">Learning Journal</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Learning Journal</h1>
         <p className="text-muted-foreground mt-2">
           Document your reflections and insights throughout the course
         </p>
@@ -355,7 +355,7 @@ export function LearningJournal({ initialModuleId }: { initialModuleId?: string 
                     disabled={saving || !selectedModuleId}
                     variant="default"
                     title={!selectedModuleId ? 'Select a module from the list to save' : undefined}
-                    className="min-w-[100px] bg-teal-600 hover:bg-teal-700 text-white border-0 shadow-sm disabled:opacity-60 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:hover:bg-slate-300"
+                    className="min-w-[6.25rem] bg-teal-600 hover:bg-teal-700 text-white border-0 shadow-sm disabled:opacity-60 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:hover:bg-slate-300"
                   >
                     {saved ? (
                       <>
@@ -395,7 +395,7 @@ export function LearningJournal({ initialModuleId }: { initialModuleId?: string 
                         value={promptAnswers[prompt.id] || ''}
                         onChange={(e) => handlePromptAnswer(prompt.id, e.target.value)}
                         placeholder={prompt.placeholder || 'Your reflection...'}
-                        className="w-full min-h-[120px] p-4 border rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-ring"
+                        className="w-full min-h-[7.5rem] p-4 border rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-ring"
                       />
                       {promptAnswers[prompt.id] && (
                         <p className="text-xs text-muted-foreground flex items-center gap-1">
@@ -423,7 +423,7 @@ export function LearningJournal({ initialModuleId }: { initialModuleId?: string 
                       value={content}
                       onChange={(e) => setContent(e.target.value)}
                       placeholder="Any additional thoughts, insights, or notes..."
-                      className="w-full min-h-[150px] p-4 border rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-ring"
+                      className="w-full min-h-[9.375rem] p-4 border rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-ring"
                     />
                   </div>
                 </div>
@@ -432,7 +432,7 @@ export function LearningJournal({ initialModuleId }: { initialModuleId?: string 
                   value={content}
                   onChange={(e) => setContent(e.target.value)}
                   placeholder="Write your reflections, insights, and notes here..."
-                  className="w-full min-h-[500px] p-4 border rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-ring"
+                  className="w-full min-h-[31.25rem] p-4 border rounded-md resize-none focus:outline-none focus:ring-2 focus:ring-ring"
                 />
               )}
             </CardContent>

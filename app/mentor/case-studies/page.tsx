@@ -6,6 +6,8 @@ import { Badge } from '@/components/ui/badge'
 import { createClient } from '@/lib/supabase/client'
 import { Briefcase, Loader2, BookOpen } from 'lucide-react'
 import { CaseStudyCard } from '@/components/lms/CaseStudyCard'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type CaseStudyRow = {
   id: string
@@ -57,12 +59,7 @@ export default function MentorCaseStudiesPage() {
 
   return (
     <div className="space-y-4">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">Case Studies</h1>
-        <p className="text-sm text-slate-600 mt-1 max-w-xl">
-          View case studies available in the Case Study Bank. Learners see these on their portal; admins create and edit them from the admin portal.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your facilitator workspace" title={<>Case Studies</>} description={<>View case studies available in the Case Study Bank. Learners see these on their portal; admins create and edit them from the admin portal.</>} />
 
       {loading ? (
         <Card className="p-6 border-slate-200">
@@ -80,7 +77,7 @@ export default function MentorCaseStudiesPage() {
         <Card className="p-6 border-slate-200">
           <BookOpen className="h-10 w-10 text-slate-400 mx-auto mb-2" />
           <p className="text-sm text-slate-600 text-center">No case studies yet.</p>
-          <p className="text-xs text-slate-500 text-center mt-1">Admins can add them from Admin → Case Studies.</p>
+          <p className="text-xs text-slate-500 text-center mt-1">Admins can add them from the Case Studies workspace.</p>
         </Card>
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

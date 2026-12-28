@@ -69,7 +69,7 @@ export function MobileBottomNav() {
               href={item.href}
               aria-current={active ? 'page' : undefined}
               className={cn(
-                'flex min-w-0 flex-col items-center justify-center gap-1 rounded-lg px-1 text-[10px] font-semibold text-muted-foreground',
+                'flex min-w-0 flex-col items-center justify-center gap-1 rounded-lg px-1 text-[0.625rem] font-semibold text-muted-foreground',
                 active && 'text-primary'
               )}
             >
@@ -84,7 +84,7 @@ export function MobileBottomNav() {
           <DialogTrigger asChild>
             <button
               type="button"
-              className="flex min-w-0 flex-col items-center justify-center gap-1 rounded-lg px-1 text-[10px] font-semibold text-muted-foreground"
+              className="flex min-w-0 flex-col items-center justify-center gap-1 rounded-lg px-1 text-[0.625rem] font-semibold text-muted-foreground"
               aria-label="Open all learner destinations"
             >
               <Menu className="size-5" aria-hidden="true" />
@@ -130,7 +130,7 @@ export function MobileBottomNav() {
                   >
                     <h3
                       id={`mobile-nav-${group.label}`}
-                      className="px-3 text-[11px] font-bold uppercase tracking-[0.14em] text-muted-foreground"
+                      className="px-3 text-[0.6875rem] font-bold uppercase tracking-[0.14em] text-muted-foreground"
                     >
                       {group.label}
                     </h3>

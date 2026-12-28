@@ -36,6 +36,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { createClient } from '@/lib/supabase/client'
 import { Loader2 } from 'lucide-react'
 import { useToast } from '@/hooks/use-toast'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type GradingType =
   | 'assignments'
@@ -310,15 +312,8 @@ export default function MentorGradingHubPage() {
   return (
     <div className="space-y-4">
         <div className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-2xl font-bold text-slate-900">
-              Grading Hub
-            </h1>
-            <p className="text-sm text-slate-600 max-w-xl">
-              Central place to review case studies, ethics quizzes, practice
-              recordings, journals and final projects.
-            </p>
-          </div>
+          <PageIntro  eyebrow="Your facilitator workspace" title={<>Grading Hub</>} description={<>Central place to review case studies, ethics quizzes, practice
+              recordings, journals and final projects.</>} />
         </div>
 
         <Card className="p-4 border-[#e2e8f0]">
@@ -332,7 +327,7 @@ export default function MentorGradingHubPage() {
                 >
                   <span className="mr-2">{TYPE_LABELS[key]}</span>
                   {countsByType[key].pending > 0 && (
-                    <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-primary px-1 text-[10px] text-primary-foreground">
+                    <span className="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-primary px-1 text-[0.625rem] text-primary-foreground">
                       {countsByType[key].pending}
                     </span>
                   )}
@@ -417,11 +412,11 @@ export default function MentorGradingHubPage() {
                                 <p className="text-sm font-semibold text-slate-900 truncate">
                                   {it.title}
                                 </p>
-                                <Badge variant="outline" className={`text-[10px] ${statusBadge}`}>
+                                <Badge variant="outline" className={`text-[0.625rem] ${statusBadge}`}>
                                   {statusText}
                                 </Badge>
                                 {it.status === 'reviewed' && typeof it.score === 'number' && (
-                                  <Badge className="bg-slate-100 text-slate-700 hover:bg-slate-100 text-[10px]">
+                                  <Badge className="bg-slate-100 text-slate-700 hover:bg-slate-100 text-[0.625rem]">
                                     Score: {it.score}%
                                   </Badge>
                                 )}
@@ -430,12 +425,12 @@ export default function MentorGradingHubPage() {
                                 <span className="font-medium">{it.learnerName}</span> •{' '}
                                 {it.courseTitle}
                               </p>
-                              <div className="mt-2 flex items-center gap-2 text-[11px] text-slate-500">
+                              <div className="mt-2 flex items-center gap-2 text-[0.6875rem] text-slate-500">
                                 <Clock className="h-3.5 w-3.5" />
                                 <span>Submitted {formatDateTime(it.submittedAt)}</span>
                               </div>
                               {it.notes && (
-                                <p className="mt-2 text-[11px] text-slate-500">
+                                <p className="mt-2 text-[0.6875rem] text-slate-500">
                                   <span className="font-medium text-slate-600">Notes:</span>{' '}
                                   {it.notes}
                                 </p>
@@ -482,23 +477,23 @@ export default function MentorGradingHubPage() {
               <div className="space-y-4">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   <Card className="p-3 border-[#e2e8f0]">
-                    <p className="text-[11px] text-slate-500">Learner</p>
+                    <p className="text-[0.6875rem] text-slate-500">Learner</p>
                     <p className="text-sm font-semibold text-slate-900">
                       {selected.learnerName}
                     </p>
                   </Card>
                   <Card className="p-3 border-[#e2e8f0]">
-                    <p className="text-[11px] text-slate-500">Course</p>
+                    <p className="text-[0.6875rem] text-slate-500">Course</p>
                     <p className="text-sm font-semibold text-slate-900">
                       {selected.courseTitle}
                     </p>
                   </Card>
                   <Card className="p-3 border-[#e2e8f0] md:col-span-2">
-                    <p className="text-[11px] text-slate-500">Submission</p>
+                    <p className="text-[0.6875rem] text-slate-500">Submission</p>
                     <p className="text-sm font-semibold text-slate-900">
                       {selected.title}
                     </p>
-                    <p className="text-[11px] text-slate-500 mt-1">
+                    <p className="text-[0.6875rem] text-slate-500 mt-1">
                       Type: {TYPE_LABELS[selected.type]} • Submitted{' '}
                       {formatDateTime(selected.submittedAt)}
                     </p>
@@ -528,7 +523,7 @@ export default function MentorGradingHubPage() {
                       value={feedback}
                       onChange={(e) => setFeedback(e.target.value)}
                       placeholder="Write feedback the learner will see…"
-                      className="min-h-[90px] text-sm"
+                      className="min-h-[5.625rem] text-sm"
                     />
                   </div>
                 </div>

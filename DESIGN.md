@@ -96,8 +96,16 @@ Motion explains hierarchy, preserves spatial continuity, confirms interaction, o
 
 ## Portal dashboard system — December 2026
 
-The authenticated learner, mentor and admin areas use a scoped forest/sage system in `app/portal.css`. The public school website retains the typography and tokens above. User-approved references 04 (Plenum) and 05 (Yarrow) informed the asymmetric card composition, compact labelled rail, focused context panel and calendar column. No reference code or artwork was reused.
+The learner, mentor and admin areas use a forest/sage system in `app/portal.css`, extended across the public website and account/application journey through `app/experience.css`. User-approved references 04 (Plenum) and 05 (Yarrow) informed the asymmetric card composition, compact labelled rail, focused context panel and calendar column. No reference code or artwork was reused.
 
 Portal palette: canvas #f0f3eb, panel #fdfefb, ink #253e30, forest #284e3a, lime #deedb9, sage #e6ecdc, reflection/practice plum #eee9f3. Dark mode uses #15201a canvas and #1d2c23 panels. DM Sans is used throughout the portal; headings 28–35px, primary card titles 15–23px. Original paper-leaf SVG expresses learning and connection.
 
 Use the shared DashboardKit components, role route configuration and genuine Supabase data. Motion is limited to 320ms entrances, the navigation indicator, progress and numbers, short contextual-panel transitions and pointer highlights. Honor reduced motion. No idle loops, fabricated charts or unearned completion claims. Navigation arrows are Lucide SVGs; dropdowns use Radix; scrollbars and focus states follow the portal palette with forced-colors support.
+
+## Full experience refinement
+
+Desktop uses an 80% root type scale and proportional rem dimensions so normal browser zoom has the compact density selected by the user. Responsive thresholds follow that scale. Narrow phone layouts restore a 100% root scale for readable forms and touch controls. Do not use CSS zoom or a transform on the document; retain browser zoom, text scaling and normal layout flow.
+
+Use `PageIntro` for page identity, shared semantic cards/forms/tables, `AuthFrame` for role login, and `PublicUtilityFrame` for account recovery, support, payment and policy pages. Preserve existing form validation, data loaders, role permissions and payment handlers. The public hero uses the original logo and paper-leaf illustration with actual programme information.
+
+The search command palette is a role-aware page finder with keyboard selection and explicit empty results. Greetings use local time, 48 templates, and recent-template history. The sun/moon control uses original CSS lighting/craters/stars inspired by the user-supplied Sergi Zal reference; it changes theme with a brief crossfade and honors reduced motion. Sidebar collapse animates the containing width over 340ms while keeping its text stable.

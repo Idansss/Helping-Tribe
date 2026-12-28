@@ -103,7 +103,7 @@ function RecipientPickerBody({
         ) : (
           grouped.map(([group, people]) => (
             <div key={group} className="border-b border-border/50 last:border-b-0">
-              <p className="sticky top-0 bg-muted/80 px-3 py-2 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground backdrop-blur-sm">
+              <p className="sticky top-0 bg-muted/80 px-3 py-2 text-[0.6875rem] font-semibold uppercase tracking-wide text-muted-foreground backdrop-blur-sm">
                 {group}
               </p>
               <ul>
@@ -150,7 +150,7 @@ export function NewMessageDialog({
   loading,
   error,
 }: NewMessageDialogProps) {
-  const isDesktop = useMediaQuery(768)
+  const isDesktop = useMediaQuery(614.4)
   const [query, setQuery] = useState('')
 
   const handleOpenChange = (next: boolean) => {

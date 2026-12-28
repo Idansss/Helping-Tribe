@@ -1,10 +1,10 @@
 'use client'
 
+import { PublicUtilityFrame } from '@/components/public/PublicUtilityFrame'
 import { useState } from 'react'
 import Link from 'next/link'
 import { Mail } from 'lucide-react'
-import { BlurBlobs } from '@/components/blur-blobs'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardContent, CardHeader } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
@@ -35,12 +35,13 @@ export default function ForgotPasswordPage() {
   }
 
   return (
-    <div className="relative min-h-screen">
-      <BlurBlobs />
-      <div className="mx-auto flex min-h-screen w-full max-w-md items-center justify-center px-4 py-12">
+    <PublicUtilityFrame>
+      <div className="mx-auto w-full max-w-md">
         <Card className="w-full border-slate-200 bg-white/95 shadow-lg backdrop-blur-sm">
           <CardHeader>
-            <CardTitle className="font-display text-2xl">Reset your password</CardTitle>
+            <h1 data-page-title="" className="font-display text-2xl">
+              Reset your password
+            </h1>
           </CardHeader>
           <CardContent className="space-y-4">
             {sent ? (
@@ -48,7 +49,9 @@ export default function ForgotPasswordPage() {
                 <div className="rounded-xl bg-teal-50 border border-teal-200 p-4 text-sm text-teal-800">
                   <p className="font-semibold">Check your email</p>
                   <p className="mt-1 text-teal-700">
-                    A password reset link has been sent to <span className="font-medium">{email}</span>. Click the link in the email to set a new password.
+                    A password reset link has been sent to{' '}
+                    <span className="font-medium">{email}</span>. Click the link
+                    in the email to set a new password.
                   </p>
                 </div>
                 <Button asChild variant="outline" className="w-full">
@@ -58,7 +61,8 @@ export default function ForgotPasswordPage() {
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
                 <p className="text-sm text-muted-foreground">
-                  Enter your email address and we'll send you a link to reset your password.
+                  Enter your email address and we'll send you a link to reset
+                  your password.
                 </p>
                 <div className="space-y-2">
                   <Label htmlFor="email" className="text-sm font-medium">
@@ -77,9 +81,7 @@ export default function ForgotPasswordPage() {
                     />
                   </div>
                 </div>
-                {error && (
-                  <p className="text-sm text-red-600">{error}</p>
-                )}
+                {error && <p className="text-sm text-red-600">{error}</p>}
                 <Button
                   type="submit"
                   disabled={loading}
@@ -88,7 +90,10 @@ export default function ForgotPasswordPage() {
                   {loading ? 'Sending…' : 'Send reset link'}
                 </Button>
                 <div className="text-center text-sm text-muted-foreground">
-                  <Link href="/mentor-login" className="font-medium hover:text-foreground transition-colors">
+                  <Link
+                    href="/mentor-login"
+                    className="font-medium hover:text-foreground transition-colors"
+                  >
                     Back to login
                   </Link>
                 </div>
@@ -97,6 +102,6 @@ export default function ForgotPasswordPage() {
           </CardContent>
         </Card>
       </div>
-    </div>
+    </PublicUtilityFrame>
   )
 }

@@ -200,13 +200,13 @@ export function PortalSidebar({
         <AnimatePresence initial={false}>
           {!collapsed && currentGroup && (
             <motion.div
-              id="portal-context"
-              className="portal-context"
-              initial={{ opacity: 0, x: reduced ? 0 : -8 }}
-              animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: reduced ? 0 : -8 }}
-              transition={{ duration: reduced ? 0 : 0.16 }}
+              className="portal-context-viewport"
+              initial={{ width: 0, opacity: 0 }}
+              animate={{ width: 'auto', opacity: 1 }}
+              exit={{ width: 0, opacity: 0 }}
+              transition={{ width: { duration: reduced ? 0 : 0.34, ease: [0.22, 1, 0.36, 1] }, opacity: { duration: reduced ? 0 : 0.16 } }}
             >
+              <div id="portal-context" className="portal-context">
               <div className="portal-context-brand">
                 <div>
                   <strong>Helping Tribe</strong>
@@ -233,6 +233,7 @@ export function PortalSidebar({
                   A space to learn.
                   <br />A community to grow.
                 </p>
+              </div>
               </div>
             </motion.div>
           )}

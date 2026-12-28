@@ -52,6 +52,8 @@ import {
 } from 'recharts'
 import { useToast } from '@/hooks/use-toast'
 import { Toaster } from '@/components/ui/toaster'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 type LearnerRow = {
   id: string
@@ -448,13 +450,8 @@ export default function MentorReportsPage() {
       <Toaster />
       <div className="space-y-6">
         <div className="flex items-center justify-between gap-3">
-          <div>
-            <h1 className="text-2xl font-bold text-slate-900">Reports</h1>
-            <p className="text-sm text-slate-600 max-w-xl">
-              Mentor view of counseling‑specific metrics for your learners and
-              groups.
-            </p>
-          </div>
+          <PageIntro  eyebrow="Your facilitator workspace" title={<>Reports</>} description={<>Mentor view of counseling‑specific metrics for your learners and
+              groups.</>} />
           <Select 
             value={globalExportFormat} 
             onValueChange={(value) => {
@@ -647,7 +644,7 @@ export default function MentorReportsPage() {
                             <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                             <XAxis type="number" tick={{ fontSize: 11 }} stroke="#64748b" />
                             <YAxis type="category" dataKey="name" tick={{ fontSize: 10 }} width={75} stroke="#64748b" />
-                            <Tooltip contentStyle={{ backgroundColor: '#fff', border: '1px solid #e2e8f0', borderRadius: '6px', fontSize: '12px' }} />
+                            <Tooltip contentStyle={{ backgroundColor: '#fff', border: '1px solid #e2e8f0', borderRadius: '0.375rem', fontSize: '0.75rem' }} />
                             <Bar dataKey="value" fill="#8b5cf6" radius={[0, 4, 4, 0]} name="Completed" />
                           </BarChart>
                         </ResponsiveContainer>
@@ -675,7 +672,7 @@ export default function MentorReportsPage() {
                             ))}
                           </Pie>
                           <Tooltip formatter={(value, name) => [value, name]} />
-                          <Legend verticalAlign="bottom" height={36} iconSize={10} wrapperStyle={{ fontSize: '11px' }} />
+                          <Legend verticalAlign="bottom" height={36} iconSize={10} wrapperStyle={{ fontSize: '0.6875rem' }} />
                         </RechartsPieChart>
                       </ResponsiveContainer>
                     </div>
@@ -701,7 +698,7 @@ export default function MentorReportsPage() {
                               ))}
                             </Pie>
                             <Tooltip formatter={(value, name) => [value, name]} />
-                            <Legend verticalAlign="bottom" height={36} iconSize={10} wrapperStyle={{ fontSize: '11px' }} />
+                            <Legend verticalAlign="bottom" height={36} iconSize={10} wrapperStyle={{ fontSize: '0.6875rem' }} />
                           </RechartsPieChart>
                         </ResponsiveContainer>
                       </div>
@@ -825,7 +822,7 @@ export default function MentorReportsPage() {
                 <p className="text-sm text-slate-500 py-6">Loading…</p>
               ) : matrixFiltered.length === 0 ? (
                 <div className="text-xs text-slate-600 p-8 text-center">
-                  <p className="mb-2">No learners to show. Data comes from quiz attempts, scores, and journal entries in Supabase.</p>
+                  <p className="mb-2">Learner activity will appear here as quizzes, assignments, and journal entries are completed.</p>
                 </div>
               ) : (
                 <div className="overflow-x-auto">

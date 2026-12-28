@@ -42,7 +42,7 @@ export function UnifiedHomepage({ portalHref }: UnifiedHomepageProps) {
       <main id="main-content" className="mx-auto max-w-6xl space-y-10 px-4 py-8 md:py-10">
         <section className="overflow-hidden rounded-2xl border border-teal-100 bg-gradient-to-br from-teal-900 via-teal-800 to-emerald-700 p-6 text-white shadow-[0_16px_40px_rgba(15,118,110,0.2)] md:p-10">
           <p className="text-xs font-semibold tracking-[0.18em] text-emerald-100">{ORGANIZATION_NAME}</p>
-          <h1 className="mt-3 max-w-4xl text-3xl font-bold leading-tight md:text-5xl">
+          <h1 data-page-title="" className="mt-3 max-w-4xl text-3xl font-bold leading-tight md:text-5xl">
             {SCHOOL_NAME}
           </h1>
           <p className="mt-4 max-w-3xl text-sm text-emerald-50 md:text-base">

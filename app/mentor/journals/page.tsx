@@ -7,6 +7,8 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { createClient } from '@/lib/supabase/client'
 import { BookOpen, FileText, Loader2, User, ArrowLeft } from 'lucide-react'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 interface JournalEntry {
   id: string
@@ -94,14 +96,7 @@ export default function MentorJournalsPage() {
           </Link>
         </Button>
       </div>
-      <div>
-        <h1 className="text-3xl font-bold text-primary">
-          Learning journals
-        </h1>
-        <p className="mt-1 text-sm text-muted-foreground">
-          View learner reflections and notes submitted in the Learning Journal.
-        </p>
-      </div>
+      <PageIntro  eyebrow="Your facilitator workspace" title={<>Learning journals</>} description={<>View learner reflections and notes submitted in the Learning Journal.</>} />
 
       <Card className="p-4">
         <div className="mb-3 flex items-center justify-between">

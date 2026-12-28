@@ -71,7 +71,7 @@ export function LearnerDashboard({
       <DashboardReveal>
         <DashboardIntro
           eyebrow="YOUR LEARNING SPACE"
-          title={`Good to see you, ${name.split(' ')[0]}.`}
+          name={name}
           description="Small steps. Meaningful growth. Your next chapter starts here."
           action={
             <Link href="/learner/resources" className="portal-intro-link">

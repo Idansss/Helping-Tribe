@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Progress } from '@/components/ui/progress'
 import { 
+  ArrowRight,
   BookOpen, 
   FileText, 
   Users, 
@@ -129,7 +130,7 @@ export function StudentDashboard() {
     <div className="space-y-4 text-sm">
       {/* Welcome Section */}
       <div>
-        <h1 className="text-2xl font-bold text-[#4c1d95] mb-1">Welcome back, {firstName}.</h1>
+        <h1 data-page-title="" className="text-2xl font-bold text-[#4c1d95] mb-1">Welcome back, {firstName}.</h1>
         <p className="text-gray-600 text-sm">You are on Week 3.</p>
       </div>
 
@@ -142,7 +143,7 @@ export function StudentDashboard() {
         </div>
         <p className="text-xs text-gray-500 mb-3">Module 3: Action Stage and Conflict Resolution</p>
         <Button size="sm" className="bg-[#4c1d95] hover:bg-[#5b21b6] text-xs">
-          Continue Lesson →
+          Continue Lesson <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
         </Button>
       </Card>
 

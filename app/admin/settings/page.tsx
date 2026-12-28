@@ -14,6 +14,8 @@ import {
   createLearnerOnboardingDraft,
   type LearnerOnboardingSettings,
 } from '@/lib/settings/learner-onboarding'
+import { PageIntro } from '@/components/ui/page-intro'
+
 
 const PORTAL_SETTINGS_STORAGE_KEY = 'ht-portal-settings'
 
@@ -255,15 +257,8 @@ export default function AdminSettingsPage() {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg font-semibold text-slate-900">
-            Account &amp; settings
-          </h1>
-          <p className="text-xs text-slate-500">
-            Configure your HELPING TRIBE portal, user types, courses, skills,
-            security and integrations.
-          </p>
-        </div>
+        <PageIntro  eyebrow="Programme operations" title={<>Account &amp; settings</>} description={<>Configure your HELPING TRIBE portal, user types, courses, skills,
+            security and integrations.</>} />
       </div>
 
       <Card className="p-4">
@@ -313,7 +308,7 @@ export default function AdminSettingsPage() {
               <div className="space-y-1">
                 <label
                   htmlFor="portal-name"
-                  className="text-[11px] font-medium text-slate-700"
+                  className="text-[0.6875rem] font-medium text-slate-700"
                 >
                   Portal name
                 </label>
@@ -323,7 +318,7 @@ export default function AdminSettingsPage() {
                   onChange={e => setPortalName(e.target.value)}
                   className="text-xs"
                 />
-                <p className="text-[10px] text-slate-500">
+                <p className="text-[0.625rem] text-slate-500">
                   Shown on the login page and browser tab title.
                 </p>
               </div>
@@ -331,7 +326,7 @@ export default function AdminSettingsPage() {
               <div className="space-y-1">
                 <label
                   htmlFor="portal-domain"
-                  className="text-[11px] font-medium text-slate-700"
+                  className="text-[0.6875rem] font-medium text-slate-700"
                 >
                   Base domain
                 </label>
@@ -341,7 +336,7 @@ export default function AdminSettingsPage() {
                   onChange={e => setPortalDomain(e.target.value)}
                   className="text-xs"
                 />
-                <p className="text-[10px] text-slate-500">
+                <p className="text-[0.625rem] text-slate-500">
                   Used for links in emails and certificates.
                 </p>
               </div>
@@ -349,10 +344,10 @@ export default function AdminSettingsPage() {
               <div className="space-y-1">
                 <div className="flex items-center justify-between gap-3 rounded-md border border-slate-200 bg-slate-50 px-3 py-2">
                   <div>
-                    <p className="text-[11px] font-medium text-slate-800">
+                    <p className="text-[0.6875rem] font-medium text-slate-800">
                       Dashboard announcements
                     </p>
-                    <p className="text-[10px] text-slate-500">
+                    <p className="text-[0.625rem] text-slate-500">
                       Show short messages on the admin and learner dashboards.
                     </p>
                   </div>
@@ -362,7 +357,7 @@ export default function AdminSettingsPage() {
                       onCheckedChange={setDashboardAnnouncements}
                       className="scale-125 data-[state=unchecked]:bg-slate-200 data-[state=checked]:bg-[var(--talent-primary)]"
                     />
-                    <span className="text-[10px] text-slate-600 min-w-[24px] text-right">
+                    <span className="text-[0.625rem] text-slate-600 min-w-[1.5rem] text-right">
                       {dashboardAnnouncements ? 'On' : 'Off'}
                     </span>
                   </div>
@@ -372,10 +367,10 @@ export default function AdminSettingsPage() {
               <div className="space-y-1">
                 <div className="flex items-center justify-between gap-3 rounded-md border border-slate-200 bg-slate-50 px-3 py-2">
                   <div>
-                    <p className="text-[11px] font-medium text-slate-800">
+                    <p className="text-[0.6875rem] font-medium text-slate-800">
                       AI assistance
                     </p>
-                    <p className="text-[10px] text-slate-500">
+                    <p className="text-[0.625rem] text-slate-500">
                       Enable AI‑powered skill suggestions and copy helpers.
                     </p>
                   </div>
@@ -385,7 +380,7 @@ export default function AdminSettingsPage() {
                       onCheckedChange={setAiFeatures}
                       className="scale-125 data-[state=unchecked]:bg-slate-200 data-[state=checked]:bg-[var(--talent-primary)]"
                     />
-                    <span className="text-[10px] text-slate-600 min-w-[24px] text-right">
+                    <span className="text-[0.625rem] text-slate-600 min-w-[1.5rem] text-right">
                       {aiFeatures ? 'On' : 'Off'}
                     </span>
                   </div>
@@ -397,7 +392,7 @@ export default function AdminSettingsPage() {
                   type="button"
                   size="sm"
                   variant="ghost"
-                  className="text-[11px] text-slate-600"
+                  className="text-[0.6875rem] text-slate-600"
                   onClick={handleResetDefaults}
                 >
                   Reset to defaults
@@ -405,12 +400,12 @@ export default function AdminSettingsPage() {
                 <Button
                   type="submit"
                   size="sm"
-                  className="text-[11px] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                  className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
                 >
                   Save portal settings
                 </Button>
                 {saveMessage && (
-                  <span className="text-[10px] text-slate-500">{saveMessage}</span>
+                  <span className="text-[0.625rem] text-slate-500">{saveMessage}</span>
                 )}
               </div>
             </form>
@@ -423,7 +418,7 @@ export default function AdminSettingsPage() {
                 Registration open / close
               </span>
             </div>
-            <p className="text-[10px] text-slate-500">
+            <p className="text-[0.625rem] text-slate-500">
               Set when applicants can submit the application form. Leave a date empty for no limit on that side.
             </p>
             {regLoading ? (
@@ -431,7 +426,7 @@ export default function AdminSettingsPage() {
             ) : (
               <form onSubmit={handleSaveRegistration} className="grid gap-3 md:grid-cols-2 max-w-md">
                 <div className="space-y-1">
-                  <Label htmlFor="reg-opens" className="text-[11px] font-medium text-slate-700">
+                  <Label htmlFor="reg-opens" className="text-[0.6875rem] font-medium text-slate-700">
                     Registration opens (date)
                   </Label>
                   <Input
@@ -441,10 +436,10 @@ export default function AdminSettingsPage() {
                     onChange={(e) => setRegOpensAt(e.target.value)}
                     className="text-xs"
                   />
-                  <p className="text-[10px] text-slate-500">Optional. Before this date, the form is closed.</p>
+                  <p className="text-[0.625rem] text-slate-500">Optional. Before this date, the form is closed.</p>
                 </div>
                 <div className="space-y-1">
-                  <Label htmlFor="reg-closes" className="text-[11px] font-medium text-slate-700">
+                  <Label htmlFor="reg-closes" className="text-[0.6875rem] font-medium text-slate-700">
                     Registration closes (date)
                   </Label>
                   <Input
@@ -454,10 +449,10 @@ export default function AdminSettingsPage() {
                     onChange={(e) => setRegClosesAt(e.target.value)}
                     className="text-xs"
                   />
-                  <p className="text-[10px] text-slate-500">Optional. After this date, the form is closed.</p>
+                  <p className="text-[0.625rem] text-slate-500">Optional. After this date, the form is closed.</p>
                 </div>
                 <div className="md:col-span-2">
-                  <p className="text-[10px] text-slate-600">
+                  <p className="text-[0.625rem] text-slate-600">
                     Current status: {(() => {
                       const today = new Date().toISOString().slice(0, 10)
                       if (regOpensAt && today < regOpensAt) return <span className="text-amber-600">Opens on {regOpensAt}</span>
@@ -471,11 +466,11 @@ export default function AdminSettingsPage() {
                     type="submit"
                     size="sm"
                     disabled={regSaving}
-                    className="text-[11px] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                    className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
                   >
                     {regSaving ? 'Saving…' : 'Save registration window'}
                   </Button>
-                  {regMessage && <span className="text-[10px] text-slate-500">{regMessage}</span>}
+                  {regMessage && <span className="text-[0.625rem] text-slate-500">{regMessage}</span>}
                 </div>
               </form>
             )}
@@ -504,7 +499,7 @@ export default function AdminSettingsPage() {
                 Manual learner access overrides
               </span>
             </div>
-            <p className="text-[10px] text-slate-500 max-w-2xl">
+            <p className="text-[0.625rem] text-slate-500 max-w-2xl">
               Force-unlock specific weeks from the admin portal. When enabled, learners can open that week and its weekly course documents even if they have not completed the previous week yet.
             </p>
             {courseAccessLoading ? (
@@ -522,10 +517,10 @@ export default function AdminSettingsPage() {
                         className="flex items-center justify-between gap-3 rounded-md border border-slate-200 bg-slate-50 px-3 py-3"
                       >
                         <div>
-                          <p className="text-[11px] font-medium text-slate-800">
+                          <p className="text-[0.6875rem] font-medium text-slate-800">
                             Week {weekNumber}
                           </p>
-                          <p className="text-[10px] text-slate-500">
+                          <p className="text-[0.625rem] text-slate-500">
                             {alwaysOpen
                               ? 'Always available to learners.'
                               : enabled
@@ -553,11 +548,11 @@ export default function AdminSettingsPage() {
                     type="submit"
                     size="sm"
                     disabled={courseAccessSaving}
-                    className="text-[11px] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                    className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
                   >
                     {courseAccessSaving ? 'Saving…' : 'Save course access'}
                   </Button>
-                  {courseAccessMessage && <span className="text-[10px] text-slate-500">{courseAccessMessage}</span>}
+                  {courseAccessMessage && <span className="text-[0.625rem] text-slate-500">{courseAccessMessage}</span>}
                 </div>
               </form>
             )}
@@ -569,7 +564,7 @@ export default function AdminSettingsPage() {
                   Learner onboarding videos
                 </span>
               </div>
-              <p className="mt-1 max-w-2xl text-[10px] text-slate-500">
+              <p className="mt-1 max-w-2xl text-[0.625rem] text-slate-500">
                 Configure the two non-teaching onboarding videos learners should see before diving into course work: one welcome/overview video and one portal-usage video. Use a direct MP4 URL or an embeddable YouTube/Vimeo link for in-portal playback.
               </p>
               {learnerOnboardingLoading ? (
@@ -582,10 +577,10 @@ export default function AdminSettingsPage() {
                   <div className="grid gap-4 lg:grid-cols-2">
                     <div className="rounded-md border border-slate-200 bg-slate-50 p-4 space-y-3">
                       <div>
-                        <p className="text-[11px] font-medium text-slate-800">
+                        <p className="text-[0.6875rem] font-medium text-slate-800">
                           Video 1: Welcome to the course
                         </p>
-                        <p className="text-[10px] text-slate-500">
+                        <p className="text-[0.625rem] text-slate-500">
                           Introduce learners to the program and explain what the course is about.
                         </p>
                       </div>
@@ -619,7 +614,7 @@ export default function AdminSettingsPage() {
                               },
                             }))
                           }
-                          className="min-h-[96px]"
+                          className="min-h-[6rem]"
                         />
                       </div>
                       <div className="space-y-1">
@@ -644,10 +639,10 @@ export default function AdminSettingsPage() {
 
                     <div className="rounded-md border border-slate-200 bg-slate-50 p-4 space-y-3">
                       <div>
-                        <p className="text-[11px] font-medium text-slate-800">
+                        <p className="text-[0.6875rem] font-medium text-slate-800">
                           Video 2: How to use the portal
                         </p>
-                        <p className="text-[10px] text-slate-500">
+                        <p className="text-[0.625rem] text-slate-500">
                           Show learners how to navigate the portal and complete activities on the platform.
                         </p>
                       </div>
@@ -681,7 +676,7 @@ export default function AdminSettingsPage() {
                               },
                             }))
                           }
-                          className="min-h-[96px]"
+                          className="min-h-[6rem]"
                         />
                       </div>
                       <div className="space-y-1">
@@ -710,12 +705,12 @@ export default function AdminSettingsPage() {
                       type="submit"
                       size="sm"
                       disabled={learnerOnboardingSaving}
-                      className="text-[11px] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                      className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
                     >
                       {learnerOnboardingSaving ? 'Saving...' : 'Save onboarding videos'}
                     </Button>
                     {learnerOnboardingMessage && (
-                      <span className="text-[10px] text-slate-500">
+                      <span className="text-[0.625rem] text-slate-500">
                         {learnerOnboardingMessage}
                       </span>
                     )}

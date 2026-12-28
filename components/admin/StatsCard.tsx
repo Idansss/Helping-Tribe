@@ -40,7 +40,7 @@ export function StatsCard({
           <div className="text-xs leading-snug text-muted-foreground">{sublabel}</div>
         )}
         {trend && (
-          <div className="text-[11px] font-medium text-success">
+          <div className="text-[0.6875rem] font-medium text-success">
             {trend}
           </div>
         )}

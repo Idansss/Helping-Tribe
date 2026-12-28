@@ -108,7 +108,7 @@ export function FinalExam() {
 
   if (loading) {
     return (
-      <div className="flex items-center justify-center min-h-[400px]">
+      <div className="flex items-center justify-center min-h-[25rem]">
         <p className="text-muted-foreground">Loading...</p>
       </div>
     )
@@ -117,7 +117,7 @@ export function FinalExam() {
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <div>
-        <h1 className="text-4xl font-bold">Final Exam</h1>
+        <h1 data-page-title="" className="text-4xl font-bold">Final Exam</h1>
         <p className="text-muted-foreground mt-2">
           Submit your Case Study Analysis to complete the course
         </p>
