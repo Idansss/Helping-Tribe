@@ -106,6 +106,12 @@ Use the shared DashboardKit components, role route configuration and genuine Sup
 
 Desktop uses an 80% root type scale and proportional rem dimensions so normal browser zoom has the compact density selected by the user. Responsive thresholds follow that scale. Narrow phone layouts restore a 100% root scale for readable forms and touch controls. Do not use CSS zoom or a transform on the document; retain browser zoom, text scaling and normal layout flow.
 
-Use `PageIntro` for page identity, shared semantic cards/forms/tables, `AuthFrame` for role login, and `PublicUtilityFrame` for account recovery, support, payment and policy pages. Preserve existing form validation, data loaders, role permissions and payment handlers. The public hero uses the original logo and paper-leaf illustration with actual programme information.
+Use `PageIntro` for page identity, shared semantic cards/forms/tables, `AuthFrame` for role login, and `PublicUtilityFrame` for account recovery, support, payment and policy pages. Preserve existing form validation, data loaders, role permissions and payment handlers. The public landing page uses the original logo, scenic landscape and layered learning-platform illustration with actual programme information.
 
 The search command palette is a role-aware page finder with keyboard selection and explicit empty results. Greetings use local time, 48 templates, and recent-template history. The sun/moon control uses original CSS lighting/craters/stars inspired by the user-supplied Sergi Zal reference; it changes theme with a brief crossfade and honors reduced motion. Sidebar collapse animates the containing width over 340ms while keeping its text stable.
+
+## Scenic public landing page
+
+The separate landing selection combines 02 Lemon and 06 Chatsheet motion concepts with 03 Scenic Light and 04 Cinematic Dark. `app/landing.css` scopes the landing composition and footer; the portal retains its own system. Original dawn/twilight landscape WebPs express one imagined setting in two themes. DM Sans carries interface/body text and Literata italic gives the editorial headings a warmer voice.
+
+The hero has a finite SVG platform entrance, optional replay and restrained mouse tilt. Four connected learning platforms respond to keyboard-accessible Learn/Practise/Reflect/Connect buttons. Curriculum and FAQ use native disclosures; every week remains available without pinned horizontal scrolling. Reduced motion and low-data mode remove decorative sculpture animation. No idle animation loop or WebGL dependency was added. See `docs/landing-redesign.md` for the reference ledger, asset provenance and browser verification.

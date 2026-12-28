@@ -1,82 +1,93 @@
-import type React from 'react'
-import { BookOpenText, MessagesSquare, NotebookPen, Route } from 'lucide-react'
+'use client'
 
-/*
-  These four are parallel features, not a sequence — the old 01–04 numbering
-  implied an order that does not exist, so it is gone. `span` drives the bento
-  asymmetry instead.
-*/
+import { useState } from 'react'
+import Link from 'next/link'
+import { ArrowRight, BookOpen, Ear, NotebookPen, Users } from 'lucide-react'
+import { LearningJourneyIllustration } from './LearningSculpture'
+
 const experiences = [
   {
-    icon: Route,
-    title: 'Structured modules',
-    description: 'A connected weekly pathway makes the next learning action clear.',
-    span: 'lg:col-span-2',
-    featured: true,
+    icon: BookOpen,
+    title: 'Learn',
+    subtitle: 'Make space for new understanding.',
+    text: 'Follow structured weekly modules, explore the foundations of helping, and build your knowledge one idea at a time.',
+  },
+  {
+    icon: Ear,
+    title: 'Practise',
+    subtitle: 'Turn an idea into a useful skill.',
+    text: 'Explore case studies and practice activities that help you think through real helping conversations with care and clear boundaries.',
   },
   {
     icon: NotebookPen,
-    title: 'Reflective journals',
-    description: 'Private reflection connects new ideas to lived and professional experience.',
-    span: '',
-    featured: false,
+    title: 'Reflect',
+    subtitle: 'Notice what is changing in you.',
+    text: 'Use your private learning journal to connect new ideas with your experience, questions and developing approach to helping.',
   },
   {
-    icon: MessagesSquare,
-    title: 'Peer learning',
-    description: 'Circles and discussions create space for questions, feedback and shared growth.',
-    span: '',
-    featured: false,
+    icon: Users,
+    title: 'Connect',
+    subtitle: 'Grow with a community beside you.',
+    text: 'Share questions and reflections in peer circles and facilitated discussions. Learn from different perspectives and keep the conversation going.',
   },
-  {
-    icon: BookOpenText,
-    title: 'Practice resources',
-    description: 'Case studies, tools and saved resources stay available inside the learning workspace.',
-    span: 'lg:col-span-2',
-    featured: false,
-  },
-] as const
-
-/** Nine steps lighting in sequence — the weekly pathway the tile describes. */
-function PathwayLoop() {
-  return (
-    <div className="pathway-loop mt-8" aria-hidden="true">
-      {Array.from({ length: 9 }, (_, index) => (
-        <span key={index} style={{ '--step': index } as React.CSSProperties} />
-      ))}
-    </div>
-  )
-}
-
+]
 export function TribeExperienceSection() {
+  const [active, setActive] = useState(0)
+  const current = experiences[active]
   return (
-    <section id="experience" className="bg-[#0b1320] text-white">
-      <div className="section-shell">
-        <div className="grid gap-8 lg:grid-cols-[1fr_1fr] lg:items-end">
-          <div data-reveal="heading">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#9de2d8]">The learner experience</p>
-            <h2 className="display-lg mt-4 max-w-3xl">
-              Built for the work between knowing and doing.
+    <section id="experience" className="ht-experience">
+      <div className="ht-section ht-experience-inner">
+        <div className="ht-experience-heading" data-reveal="heading">
+          <div>
+            <p className="ht-kicker">MORE THAN A COURSE</p>
+            <h2>
+              A rhythm for learning.
+              <br />
+              <em>A space for growth.</em>
             </h2>
           </div>
-          <p className="max-w-xl text-base leading-[1.65] text-slate-300 lg:justify-self-end" data-reveal>
-            The platform brings modules, practice, reflection, feedback and community into one calm learning rhythm.
+          <p>
+            Knowledge becomes more meaningful when you can practise it, reflect
+            on it and share the journey.
           </p>
         </div>
-
-        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {experiences.map(({ icon: Icon, title, description, span, featured }) => (
-            <article
+        <div className="ht-journey-art" data-reveal>
+          <LearningJourneyIllustration active={active} />
+        </div>
+        <div
+          className="ht-experience-controls"
+          role="group"
+          aria-label="Explore the learning experience"
+        >
+          {experiences.map(({ icon: Icon, title, subtitle }, index) => (
+            <button
               key={title}
-              data-reveal
-              className={`landing-interactive group flex min-w-0 flex-col rounded-2xl border border-white/12 bg-white/[0.03] p-6 sm:p-7 ${span}`}
+              type="button"
+              aria-pressed={active === index}
+              aria-controls="experience-detail"
+              onClick={() => setActive(index)}
             >
-              <Icon className="size-5 text-[#9de2d8]" aria-hidden="true" />
-              <h3 className="mt-8 text-lg font-bold">{title}</h3>
-              <p className="mt-3 max-w-md text-sm leading-6 text-slate-400">{description}</p>
-              {featured ? <PathwayLoop /> : null}
-            </article>
+              <span className="ht-experience-icon">
+                <Icon size={20} aria-hidden="true" />
+              </span>
+              <span>
+                <strong>{title}</strong>
+                <small>{subtitle}</small>
+              </span>
+              <ArrowRight size={17} aria-hidden="true" />
+            </button>
           ))}
+        </div>
+        <div
+          className="ht-experience-detail"
+          id="experience-detail"
+          aria-live="polite"
+        >
+          <p key={active}>{current.text}</p>
+          <Link href="/apply">
+            Find your place in the tribe
+            <ArrowRight size={16} aria-hidden="true" />
+          </Link>
         </div>
       </div>
     </section>

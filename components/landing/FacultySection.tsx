@@ -1,66 +1,97 @@
 import Image from 'next/image'
-import { MessageSquareText, ShieldCheck, UsersRound } from 'lucide-react'
+import {
+  HeartHandshake,
+  MessageSquareText,
+  ShieldCheck,
+  UsersRound,
+} from 'lucide-react'
 import { FACULTY } from '@/lib/faculty'
 
 const supportPoints = [
-  { icon: ShieldCheck, title: 'Ethical guidance', text: 'Clear expectations around safety, scope and referral.' },
-  { icon: MessageSquareText, title: 'Useful feedback', text: 'Feedback connects learning activity to practical improvement.' },
-  { icon: UsersRound, title: 'Human support', text: 'Peer circles and facilitated spaces reduce isolated learning.' },
-] as const
-
+  {
+    icon: ShieldCheck,
+    title: 'Ethical guidance',
+    text: 'Develop a clearer understanding of safety, scope and when to refer.',
+  },
+  {
+    icon: MessageSquareText,
+    title: 'Useful feedback',
+    text: 'Connect your learning with reflection, questions and practical improvement.',
+  },
+  {
+    icon: UsersRound,
+    title: 'A shared experience',
+    text: 'Find space for conversation, different perspectives and peer learning.',
+  },
+]
 export function FacultySection() {
-  const hasFaculty = FACULTY.length > 0
-
   return (
-    <section id="faculty" className="bg-background">
-      <div className="section-shell grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
-        <div data-reveal="heading">
-          <p className="eyebrow">Facilitation and support</p>
-          <h2 className="display-lg mt-4 text-foreground">
-            Learning supported by people, not just content.
-          </h2>
-          <p className="prose-measure mt-5 text-base text-muted-foreground">
-            The programme experience itself is designed around guided practice, feedback and peer connection.
-          </p>
+    <section id="faculty" className="ht-support ht-section">
+      <div className="ht-support-visual" data-reveal aria-hidden="true">
+        <div className="ht-support-ring" />
+        <div className="ht-support-ring ht-support-ring-outer" />
+        <div className="ht-support-centre">
+          <HeartHandshake size={34} />
+          <span>You belong here.</span>
         </div>
-        <div className="grid gap-4 sm:grid-cols-3 lg:pt-12" data-reveal>
+        <span className="ht-support-orbit ht-support-orbit-one">
+          <UsersRound size={20} />
+          Peers
+        </span>
+        <span className="ht-support-orbit ht-support-orbit-two">
+          <MessageSquareText size={20} />
+          Facilitators
+        </span>
+        <span className="ht-support-orbit ht-support-orbit-three">
+          <ShieldCheck size={20} />
+          Guidance
+        </span>
+      </div>
+      <div className="ht-support-copy" data-reveal="heading">
+        <p className="ht-kicker">A COMMUNITY AROUND YOU</p>
+        <h2>
+          Your learning.
+          <br />
+          <em>Our shared journey.</em>
+        </h2>
+        <p>
+          Space to ask. People to learn with. A programme experience built
+          around guided practice and human connection.
+        </p>
+        <div className="ht-support-points">
           {supportPoints.map(({ icon: Icon, title, text }) => (
-            <article key={title} className="landing-interactive rounded-2xl border border-border bg-card p-5 shadow-sm" data-reveal>
-              <Icon className="size-5 text-primary" aria-hidden="true" />
-              <h3 className="mt-8 text-base font-bold text-card-foreground">{title}</h3>
-              <p className="mt-2 text-sm leading-6 text-muted-foreground">{text}</p>
+            <article key={title}>
+              <Icon size={19} aria-hidden="true" />
+              <div>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </div>
             </article>
           ))}
         </div>
       </div>
-
-      {/*
-        The profile grid appears only once lib/faculty.ts is populated. An empty
-        state that announced missing people would be worse than no section.
-      */}
-      {hasFaculty ? (
-        <div className="mx-auto w-[min(100%,80rem)] px-[var(--page-gutter)] pb-[var(--section-space)]">
-          <ul className="grid gap-x-6 gap-y-10 border-t border-border pt-12 sm:grid-cols-2 lg:grid-cols-3">
-            {FACULTY.map((person) => (
-              <li key={person.name} className="faculty-card" data-reveal>
-                <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-muted">
-                  <Image
-                    src={person.photo}
-                    alt=""
-                    fill
-                    sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 90vw"
-                    className="faculty-portrait object-cover"
-                  />
-                </div>
-                <h3 className="mt-5 font-display text-xl font-medium text-foreground">{person.name}</h3>
-                <p className="mt-1 text-sm font-semibold text-primary">{person.credentials}</p>
-                <p className="mt-1 text-sm text-muted-foreground">{person.role}</p>
-                <p className="mt-3 text-sm leading-6 text-muted-foreground">{person.bio}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null}
+      {FACULTY.length > 0 && (
+        <ul className="ht-faculty-list">
+          {FACULTY.map((person) => (
+            <li key={person.name}>
+              <div>
+                <Image
+                  src={person.photo}
+                  alt=""
+                  fill
+                  sizes="(min-width:819px) 28vw, 90vw"
+                  className="ht-faculty-photo"
+                />
+              </div>
+              <h3>{person.name}</h3>
+              <p>
+                {person.credentials} · {person.role}
+              </p>
+              <p>{person.bio}</p>
+            </li>
+          ))}
+        </ul>
+      )}
     </section>
   )
 }

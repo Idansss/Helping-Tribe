@@ -32,7 +32,7 @@ export function LandingNav() {
 
   return (
     <header
-      className="pointer-events-none fixed inset-x-0 top-3 z-50 px-[var(--page-gutter)]"
+      className="ht-public-header pointer-events-none fixed inset-x-0 top-3 z-50 px-[var(--page-gutter)]"
     >
       <nav
         aria-label="Public navigation"

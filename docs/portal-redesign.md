@@ -65,3 +65,5 @@ The full-site follow-up reviewed learner, mentor and admin route layouts, includ
 Live authenticated data, submission/payment writes, end-to-end messaging and production RLS require a smoke test in the configured deployment before release. No authentication gate, database schema, payment handler or server permission was changed. Production remains unchanged by this draft.
 
 The insertion caret in the supplied screenshot is Edge Caret Browsing, not an editable website heading. Browser policy blocked automated settings access; the user was given the manual F7 step. Text selection and form carets are deliberately preserved.
+
+The public landing page has a dedicated scenic composition and connected SVG learning illustrations. Its separate user-selected reference ledger, original asset provenance and verification are recorded in [landing-redesign.md](landing-redesign.md).
