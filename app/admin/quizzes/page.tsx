@@ -334,7 +334,7 @@ export default function AdminQuizzesPage() {
       </div>
       <div className="flex items-center justify-between gap-4">
         <PageIntro  eyebrow="Programme operations" title={<>Quizzes</>} description={<>Create quizzes and set correct answers. Learners see published quizzes once; answers are locked after submit.</>} />
-        <Button onClick={openCreateQuiz} className="bg-teal-600 hover:bg-teal-700 text-white">
+        <Button onClick={openCreateQuiz} className="bg-primary hover:bg-primary/90 text-primary-foreground">
           <Plus className="h-4 w-4 mr-2" />
           Add quiz
         </Button>
@@ -476,7 +476,7 @@ export default function AdminQuizzesPage() {
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-4 pt-2">
-            <Button onClick={openAddQuestion} size="sm" className="bg-teal-600 hover:bg-teal-700 text-white">
+            <Button onClick={openAddQuestion} size="sm" className="bg-primary hover:bg-primary/90 text-primary-foreground">
               <Plus className="h-4 w-4 mr-2" />
               Add question
             </Button>

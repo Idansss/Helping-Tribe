@@ -308,7 +308,7 @@ export default function AdminProfilePage() {
               type="submit"
               size="sm"
               disabled={saving}
-              className="text-[0.6875rem] bg-teal-600 hover:bg-teal-700 text-white"
+              className="text-[0.6875rem] bg-primary hover:bg-primary/90 text-primary-foreground"
             >
               {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : 'Save profile'}
             </Button>

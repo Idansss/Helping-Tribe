@@ -79,7 +79,7 @@ export default function AdminLearningPathsPage() {
         <PageIntro  eyebrow="Programme operations" title={<>Learning paths</>} description={<>Curate sequenced journeys across the 9‑week curriculum, electives,
             and practicum.</>} />
         <Button
-          className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
+          className="bg-primary hover:bg-primary/90 text-xs text-primary-foreground"
           onClick={openForm}
         >
           Add learning path
@@ -193,7 +193,7 @@ export default function AdminLearningPathsPage() {
               <Button
                 type="submit"
                 size="sm"
-                className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground"
               >
                 Save path
               </Button>

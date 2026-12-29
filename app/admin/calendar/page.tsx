@@ -168,7 +168,7 @@ export default function AdminCalendarPage() {
       </div>
       <div className="flex items-center justify-between gap-4">
         <PageIntro  eyebrow="Programme operations" title={<>Calendar (Training schedule)</>} description={<>Add and edit weekly events. Learners and mentors see this schedule on their Calendar pages.</>} />
-        <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
+        <Button onClick={openCreate} className="bg-primary hover:bg-primary/90 text-primary-foreground">
           <Plus className="h-4 w-4 mr-2" />
           Add event
         </Button>

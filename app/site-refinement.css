@@ -304,3 +304,21 @@ input, textarea, [contenteditable='true'] { caret-color: hsl(var(--primary)); }
 .ht-accordion-content[data-state="open"] { animation-duration: 320ms; animation-timing-function: var(--ease-gentle); }
 .ht-accordion-content[data-state="closed"] { animation-duration: 240ms; }
 @media (prefers-reduced-motion: reduce) { .ht-accordion-content[data-state] { animation-duration: 1ms; } }
+
+/* Chromium's standard scrollbar-color/width override its arrowless pseudo-elements.
+   Keep the standard thin scrollbar in Firefox; use the authored track in WebKit. */
+@supports selector(::-webkit-scrollbar) {
+  html, body, *,
+  .portal-shell *, .portal-mobile-drawer *, .portal-floating *,
+  .portal-scrollbar {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+}
+@media (forced-colors: active) {
+  html, body, *, .portal-shell *, .portal-mobile-drawer *, .portal-floating * {
+    scrollbar-color: auto;
+    scrollbar-width: auto;
+  }
+  *::-webkit-scrollbar-thumb { background: ButtonText; }
+}

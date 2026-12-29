@@ -73,7 +73,7 @@ export default function AdminReportsPage() {
           </div>
           <Button
             size="sm"
-            className="gap-2 text-xs bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+            className="gap-2 text-xs bg-primary hover:bg-primary/90 text-primary-foreground"
             onClick={handleExport}
           >
             <FileDown className="h-3 w-3" />

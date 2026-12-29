@@ -335,7 +335,7 @@ export default function AdminResourcesPage() {
       <div>
         <div className="flex items-center justify-between gap-4 mb-4">
           <PageIntro  eyebrow="Programme operations" title={<>Resource Directory</>} description={<>Add and edit referral contacts (emergency, mental health, hospitals, NGOs). Learners and mentors see them on their Resources page.</>} />
-          <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
+          <Button onClick={openCreate} className="bg-primary hover:bg-primary/90 text-primary-foreground">
             <Plus className="h-4 w-4 mr-2" />
             Add resource
           </Button>
@@ -396,7 +396,7 @@ export default function AdminResourcesPage() {
               Upload one PDF document per week (Weeks 1–9). Learners and mentors can open or download them from their Resources page.
             </p>
           </div>
-          <Button onClick={() => openDocUpload()} className="bg-teal-600 hover:bg-teal-700 text-white">
+          <Button onClick={() => openDocUpload()} className="bg-primary hover:bg-primary/90 text-primary-foreground">
             <Upload className="h-4 w-4 mr-2" />
             Upload document
           </Button>
@@ -597,7 +597,7 @@ export default function AdminResourcesPage() {
             </div>
             <div className="flex justify-end gap-2 pt-2">
               <Button variant="outline" onClick={() => setDocDialogOpen(false)}>Cancel</Button>
-              <Button onClick={saveDoc} disabled={docSaving} className="bg-teal-600 hover:bg-teal-700 text-white">
+              <Button onClick={saveDoc} disabled={docSaving} className="bg-primary hover:bg-primary/90 text-primary-foreground">
                 {docSaving ? <Loader2 className="h-4 w-4 animate-spin mr-2" /> : <Upload className="h-4 w-4 mr-2" />}
                 {docSaving ? 'Saving…' : 'Save'}
               </Button>
