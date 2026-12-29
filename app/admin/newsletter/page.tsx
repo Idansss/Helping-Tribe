@@ -181,7 +181,7 @@ export default function AdminNewsletterPage() {
         {!showForm && (
           <Button
             onClick={() => setShowForm(true)}
-            className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground"
           >
             <Plus className="h-4 w-4 mr-2" />
             Create Newsletter Issue
@@ -258,7 +258,7 @@ export default function AdminNewsletterPage() {
               <Button
                 type="submit"
                 disabled={saving}
-                className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white text-xs"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground text-xs"
               >
                 {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : editingId ? 'Save Changes' : 'Create Issue'}
               </Button>
@@ -378,7 +378,7 @@ export default function AdminNewsletterPage() {
           </DialogHeader>
           <div className="flex justify-end gap-2 pt-2">
             <Button variant="outline" onClick={() => setSendingId(null)}>Cancel</Button>
-            <Button className="bg-teal-600 hover:bg-teal-700 text-white" onClick={confirmSendIssue}>Send Now</Button>
+            <Button className="bg-primary hover:bg-primary/90 text-primary-foreground" onClick={confirmSendIssue}>Send Now</Button>
           </div>
         </DialogContent>
       </Dialog>

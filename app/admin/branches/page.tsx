@@ -127,7 +127,7 @@ export default function AdminBranchesPage() {
         <PageIntro  eyebrow="Programme operations" title={<>Branches</>} description={<>Create independent sub-portals for different states, campuses or
             partner organizations.</>} />
         <Button
-          className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
+          className="bg-primary hover:bg-primary/90 text-xs text-primary-foreground"
           onClick={() => setShowForm(true)}
         >
           Add branch
@@ -197,7 +197,7 @@ export default function AdminBranchesPage() {
                           <Button
                             type="button"
                             size="sm"
-                            className="h-7 px-3 text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                            className="h-7 px-3 text-[0.6875rem] bg-primary hover:bg-primary/90 text-primary-foreground"
                             onClick={handleSaveEdit}
                           >
                             Save
@@ -275,7 +275,7 @@ export default function AdminBranchesPage() {
               <Button
                 type="submit"
                 size="sm"
-                className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground"
               >
                 Save branch
               </Button>

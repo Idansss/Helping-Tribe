@@ -447,7 +447,7 @@ export default function AdminCoursesPage() {
             <Button
               type="submit"
               disabled={adding}
-              className="w-full flex items-center justify-center gap-2 bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+              className="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-primary-foreground"
             >
               {adding ? (
                 <>
@@ -582,7 +582,7 @@ export default function AdminCoursesPage() {
               type="button"
               onClick={handleSaveModuleContent}
               disabled={editLoading || editSaving}
-              className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+              className="bg-primary hover:bg-primary/90 text-primary-foreground"
             >
               {editSaving ? (
                 <>

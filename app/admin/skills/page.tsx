@@ -88,7 +88,7 @@ export default function AdminSkillsPage() {
         <PageIntro  eyebrow="Programme operations" title={<>Skills</>} description={<>Manage the counseling skill library, self-assessments and AI-driven
             skill generation.</>} />
         <Button
-          className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
+          className="bg-primary hover:bg-primary/90 text-xs text-primary-foreground"
           onClick={() => setShowAddForm(true)}
         >
           Add skill
@@ -234,7 +234,7 @@ export default function AdminSkillsPage() {
               <Button
                 type="submit"
                 size="sm"
-                className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white text-xs"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground text-xs"
               >
                 Save skill
               </Button>

@@ -161,8 +161,8 @@ export default function AdminCourseStorePage() {
                       variant="outline"
                       className={
                         isAdded
-                          ? 'h-7 w-7 rounded-full bg-[var(--talent-primary)] text-white border-[var(--talent-primary)] cursor-default'
-                          : 'h-7 w-7 rounded-full border-[var(--talent-primary)] text-[var(--talent-primary)] hover:bg-[var(--talent-primary)] hover:text-white'
+                          ? 'h-7 w-7 rounded-full bg-primary text-primary-foreground border-primary cursor-default'
+                          : 'h-7 w-7 rounded-full border-primary text-primary hover:bg-primary hover:text-primary-foreground'
                       }
                       aria-label={
                         isAdded

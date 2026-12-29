@@ -198,7 +198,7 @@ export default function AdminUsersPage() {
                 onClick={() => setFilterRole(r === 'All' ? 'All' : r)}
                 className={`px-2 py-1 rounded-full border text-[0.6875rem] ${
                   filterRole === r
-                    ? 'bg-teal-600 text-white border-teal-600'
+                    ? 'bg-primary text-primary-foreground border-primary'
                     : 'border-slate-200 text-slate-600 hover:bg-slate-100'
                 }`}
               >

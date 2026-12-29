@@ -133,7 +133,7 @@ export default function AdminAutomationsPage() {
         <PageIntro  eyebrow="Programme operations" title={<>Automations</>} description={<>Set up rule-based workflows for enrollments, reminders, and ethics
             escalation.</>} />
         <Button
-          className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-xs text-white"
+          className="bg-primary hover:bg-primary/90 text-xs text-primary-foreground"
           onClick={() => setShowForm(true)}
         >
           Add automation
@@ -213,7 +213,7 @@ export default function AdminAutomationsPage() {
                           <Button
                             type="button"
                             size="sm"
-                            className="h-7 px-3 text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                            className="h-7 px-3 text-[0.6875rem] bg-primary hover:bg-primary/90 text-primary-foreground"
                             onClick={handleSaveEdit}
                           >
                             Save
@@ -305,7 +305,7 @@ export default function AdminAutomationsPage() {
               <Button
                 type="submit"
                 size="sm"
-                className="bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground"
               >
                 Save automation
               </Button>

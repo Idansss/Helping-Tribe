@@ -400,7 +400,7 @@ export default function AdminSettingsPage() {
                 <Button
                   type="submit"
                   size="sm"
-                  className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                  className="text-[0.6875rem] bg-primary hover:bg-primary/90 text-primary-foreground"
                 >
                   Save portal settings
                 </Button>
@@ -466,7 +466,7 @@ export default function AdminSettingsPage() {
                     type="submit"
                     size="sm"
                     disabled={regSaving}
-                    className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                    className="text-[0.6875rem] bg-primary hover:bg-primary/90 text-primary-foreground"
                   >
                     {regSaving ? 'Saving…' : 'Save registration window'}
                   </Button>
@@ -548,7 +548,7 @@ export default function AdminSettingsPage() {
                     type="submit"
                     size="sm"
                     disabled={courseAccessSaving}
-                    className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                    className="text-[0.6875rem] bg-primary hover:bg-primary/90 text-primary-foreground"
                   >
                     {courseAccessSaving ? 'Saving…' : 'Save course access'}
                   </Button>
@@ -705,7 +705,7 @@ export default function AdminSettingsPage() {
                       type="submit"
                       size="sm"
                       disabled={learnerOnboardingSaving}
-                      className="text-[0.6875rem] bg-[var(--talent-primary)] hover:bg-[var(--talent-primary-dark)] text-white"
+                      className="text-[0.6875rem] bg-primary hover:bg-primary/90 text-primary-foreground"
                     >
                       {learnerOnboardingSaving ? 'Saving...' : 'Save onboarding videos'}
                     </Button>

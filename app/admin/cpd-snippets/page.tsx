@@ -166,7 +166,7 @@ export default function AdminCpdSnippetsPage() {
       <div className="flex items-center justify-between gap-4">
         <PageIntro  eyebrow="Programme operations" title={<><GraduationCap className="h-6 w-6 text-teal-600" />
             CPD Snippets</>} description={<>Short learning cards for Continuing Professional Development. Visible to mentors and learners.</>} />
-        <Button onClick={openCreate} className="bg-teal-600 hover:bg-teal-700 text-white">
+        <Button onClick={openCreate} className="bg-primary hover:bg-primary/90 text-primary-foreground">
           <Plus className="h-4 w-4 mr-2" />
           Add snippet
         </Button>
@@ -295,7 +295,7 @@ export default function AdminCpdSnippetsPage() {
             </div>
             <div className="flex justify-end gap-2 pt-2">
               <Button variant="outline" onClick={() => setDialogOpen(false)}>Cancel</Button>
-              <Button onClick={save} disabled={saving} className="bg-teal-600 hover:bg-teal-700 text-white">
+              <Button onClick={save} disabled={saving} className="bg-primary hover:bg-primary/90 text-primary-foreground">
                 {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : 'Save'}
               </Button>
             </div>
