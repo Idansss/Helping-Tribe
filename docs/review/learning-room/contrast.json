@@ -1,0 +1,2970 @@
+{
+  "light": [
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "The Helping TribeSchool of Counselling & Positive Psychology"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "12px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "School of Counselling & Positive Psychology"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "About"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Curriculum"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Experience"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "FAQ"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Learner login"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "72px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Learn to help.With care."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "66.24px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "With care."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "20px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "A nine-week journey in counselling and positive psychology. For people who want "
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Start your journey"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Explore the programme"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Nine weeks"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Online learning"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Guided practice"
+    },
+    {
+      "background": [
+        227,
+        232,
+        216
+      ],
+      "color": "rgb(67, 83, 62)",
+      "font": "26px",
+      "pass": true,
+      "ratio": 6.6,
+      "text": "A conversation worth making space for"
+    },
+    {
+      "background": [
+        227,
+        232,
+        216
+      ],
+      "color": "rgb(67, 83, 62)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 6.6,
+      "text": "Replace this space with a real photograph of learners and a facilitator practisi"
+    },
+    {
+      "background": [
+        227,
+        232,
+        216
+      ],
+      "color": "rgb(67, 83, 62)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 6.6,
+      "text": "Photo placeholder: consented school photograph required"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "44px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "A school for the peoplewho care for people"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "You already know what it means to care. This is a place to turn that intention i"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "The Helping Tribe brings counselling and positive psychology into a guided learn"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "For community workers, educators, caregivers, health workers, ministry leaders a"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "See what you’ll learn"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "44px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "People to learn with.Space to ask."
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Guided practice, useful feedback and different perspectives are part of the lear"
+    },
+    {
+      "background": [
+        227,
+        232,
+        216
+      ],
+      "color": "rgb(67, 83, 62)",
+      "font": "26px",
+      "pass": true,
+      "ratio": 6.6,
+      "text": "A real learning moment"
+    },
+    {
+      "background": [
+        227,
+        232,
+        216
+      ],
+      "color": "rgb(67, 83, 62)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 6.6,
+      "text": "A facilitator and learners in a school-approved practice session."
+    },
+    {
+      "background": [
+        227,
+        232,
+        216
+      ],
+      "color": "rgb(67, 83, 62)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 6.6,
+      "text": "Photo placeholder: consented school photograph required"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Meet your facilitators"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Facilitator profile placeholder"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Approved name, role, qualifications and biography needed from the school."
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Learn alongside your peers"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Share questions and reflections in peer circles and facilitated discussions. Lea"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "44px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Nine weeks.A connected path."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "From the foundations of helping to reflection, practice and integration."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(101, 116, 98)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 4.88,
+      "text": "The HELP Foundations programme"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "01"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Helping Profession, Ethics & Cultural Competence"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Foundations of the helping profession, professional ethics, and cultural compete"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "02"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Exploration & Insight Stages, Trauma-Informed Practice"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Exploration and insight skills, trauma-informed practice, and active listening."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "03"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Action Stage & Conflict Resolution"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Supporting movement from awareness to action, coping strategies, and conflict re"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "04"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Self-Care & Supervision"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Burnout prevention, reflective supervision, and sustainable personal practice."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "05"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Gender & Cultural Sensitivity"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Culturally responsive support across identities, communities, disability, and li"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "06"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Crisis Intervention & Trauma Support"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Crisis frameworks, trauma support principles, grounding, reassurance, and referr"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "07"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Group Counselling & Peer Support"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Group facilitation, peer support models, and collaborative practice."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "08"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Practicum: Case Analysis"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Case analysis, structured feedback, and reflective practice."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "09"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Final Projects & Graduation"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "An integrated capstone, structured feedback, and programme completion."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "44px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Learning that makesroom for practice"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Knowledge becomes more meaningful when you can practise it, reflect on it and sh"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Learn"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Follow structured weekly modules and explore the foundations of helping."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Practise"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Think through helping conversations with care and clear boundaries."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Reflect"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Connect new ideas with your experience in your private learning journal."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Connect"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Share questions and reflections in peer circles and facilitated discussions."
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "From a conversationto a reflection"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Use your private learning journal to connect new ideas with your experience, que"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Illustrative prompt, not a learner’s journal"
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Close reflection note"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "After listening"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "36px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "What did I hear?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Where did I make assumptions?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "What needs more care?"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "52px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Your next step"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Bring your curiosity, your care and your willingness to learn."
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Start your application"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Resume an application"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "22px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Apply securely"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Complete the application online and save your progress if you need to return."
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "22px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Receive a decision"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "The admissions team reviews your submission and contacts you through the verifie"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "22px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Pay and onboard"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Approved applicants complete payment before receiving secure learner access."
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Cohort dates, availability and payment information are shown in the application "
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "44px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Questions beforeyou begin?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Contact the school"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Who is the programme for?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "It is designed for people who want structured foundational helping skills, inclu"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "How long is the learning journey?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "The current programme structure spans 9 guided weeks, with modules, practice act"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "How does the application work?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "You submit the secure application, receive an admissions decision, complete paym"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Can I save an application and return later?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Yes. The application flow supports secure saving and resuming. Use the same emai"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "How do learners sign in?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Learners use their matric number and password. Facilitators and administrators h"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "What do I need to study online?"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "A modern browser on a phone or computer and a dependable internet connection are"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "32px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Helping beginswith people."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "The school"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "About"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Curriculum"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Experience"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "FAQ"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Your portal"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Start an application"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Resume an application"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Learner login"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Facilitator login"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Administrator login"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Contact"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "helpingtribe@blakmoh.com"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "+234 703 0052 021"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Contact support"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "© 2026 The Helping Tribe. All rights reserved."
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Privacy"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Terms"
+    },
+    {
+      "background": [
+        255,
+        253,
+        247
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 11.23,
+      "text": "Support"
+    }
+  ],
+  "dark": [
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "The Helping TribeSchool of Counselling & Positive Psychology"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "12px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "School of Counselling & Positive Psychology"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "52px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Learn to help.With care."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "47.84px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "With care."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "A nine-week journey in counselling and positive psychology. For people who want "
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Start your journey"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Explore the programme"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Nine weeks"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Online learning"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Guided practice"
+    },
+    {
+      "background": [
+        42,
+        64,
+        48
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 9.64,
+      "text": "A conversation worth making space for"
+    },
+    {
+      "background": [
+        42,
+        64,
+        48
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.64,
+      "text": "Replace this space with a real photograph of learners and a facilitator practisi"
+    },
+    {
+      "background": [
+        42,
+        64,
+        48
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 9.64,
+      "text": "Photo placeholder: consented school photograph required"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "34px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "A school for the peoplewho care for people"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "22px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "You already know what it means to care. This is a place to turn that intention i"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "The Helping Tribe brings counselling and positive psychology into a guided learn"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "For community workers, educators, caregivers, health workers, ministry leaders a"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "See what you’ll learn"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "34px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "People to learn with.Space to ask."
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Guided practice, useful feedback and different perspectives are part of the lear"
+    },
+    {
+      "background": [
+        42,
+        64,
+        48
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 9.64,
+      "text": "A real learning moment"
+    },
+    {
+      "background": [
+        42,
+        64,
+        48
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.64,
+      "text": "A facilitator and learners in a school-approved practice session."
+    },
+    {
+      "background": [
+        42,
+        64,
+        48
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 9.64,
+      "text": "Photo placeholder: consented school photograph required"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Meet your facilitators"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Facilitator profile placeholder"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Approved name, role, qualifications and biography needed from the school."
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Learn alongside your peers"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Share questions and reflections in peer circles and facilitated discussions. Lea"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "34px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Nine weeks.A connected path."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "From the foundations of helping to reflection, practice and integration."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(179, 192, 168)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 8.22,
+      "text": "The HELP Foundations programme"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "01"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Helping Profession, Ethics & Cultural Competence"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Foundations of the helping profession, professional ethics, and cultural compete"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "02"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Exploration & Insight Stages, Trauma-Informed Practice"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Exploration and insight skills, trauma-informed practice, and active listening."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "03"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Action Stage & Conflict Resolution"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Supporting movement from awareness to action, coping strategies, and conflict re"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "04"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Self-Care & Supervision"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Burnout prevention, reflective supervision, and sustainable personal practice."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "05"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Gender & Cultural Sensitivity"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Culturally responsive support across identities, communities, disability, and li"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "06"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Crisis Intervention & Trauma Support"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Crisis frameworks, trauma support principles, grounding, reassurance, and referr"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "07"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Group Counselling & Peer Support"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Group facilitation, peer support models, and collaborative practice."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "08"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Practicum: Case Analysis"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Case analysis, structured feedback, and reflective practice."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "09"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Final Projects & Graduation"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "An integrated capstone, structured feedback, and programme completion."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "34px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Learning that makesroom for practice"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Knowledge becomes more meaningful when you can practise it, reflect on it and sh"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "20px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Learn"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Follow structured weekly modules and explore the foundations of helping."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "20px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Practise"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Think through helping conversations with care and clear boundaries."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "20px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Reflect"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Connect new ideas with your experience in your private learning journal."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "20px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Connect"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Share questions and reflections in peer circles and facilitated discussions."
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "24px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "From a conversationto a reflection"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Use your private learning journal to connect new ideas with your experience, que"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Illustrative prompt, not a learner’s journal"
+    },
+    {
+      "background": [
+        35,
+        56,
+        42
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 10.81,
+      "text": "Close reflection note"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "After listening"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "36px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "What did I hear?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Where did I make assumptions?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "What needs more care?"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "40px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Your next step"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "18px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Bring your curiosity, your care and your willingness to learn."
+    },
+    {
+      "background": [
+        236,
+        240,
+        220
+      ],
+      "color": "rgb(38, 63, 49)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 9.83,
+      "text": "Start your application"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Resume an application"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "22px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Apply securely"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Complete the application online and save your progress if you need to return."
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "22px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Receive a decision"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "The admissions team reviews your submission and contacts you through the verifie"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "22px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Pay and onboard"
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Approved applicants complete payment before receiving secure learner access."
+    },
+    {
+      "background": [
+        46,
+        81,
+        59
+      ],
+      "color": "rgb(255, 253, 247)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 8.76,
+      "text": "Cohort dates, availability and payment information are shown in the application "
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "34px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Questions beforeyou begin?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Contact the school"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Who is the programme for?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "It is designed for people who want structured foundational helping skills, inclu"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "How long is the learning journey?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "The current programme structure spans 9 guided weeks, with modules, practice act"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "How does the application work?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "You submit the secure application, receive an admissions decision, complete paym"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Can I save an application and return later?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Yes. The application flow supports secure saving and resuming. Use the same emai"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "How do learners sign in?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Learners use their matric number and password. Facilitators and administrators h"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "17px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "What do I need to study online?"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "A modern browser on a phone or computer and a dependable internet connection are"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "34px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Helping beginswith people."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "The school"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "About"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Curriculum"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Experience"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "FAQ"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Your portal"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Start an application"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Resume an application"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Learner login"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Facilitator login"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Administrator login"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "16px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Contact"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "helpingtribe@blakmoh.com"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "+234 703 0052 021"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "15px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Contact support"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "© 2026 The Helping Tribe. All rights reserved."
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Privacy"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Terms"
+    },
+    {
+      "background": [
+        21,
+        39,
+        30
+      ],
+      "color": "rgb(236, 240, 220)",
+      "font": "14px",
+      "pass": true,
+      "ratio": 13.47,
+      "text": "Support"
+    }
+  ]
+}
