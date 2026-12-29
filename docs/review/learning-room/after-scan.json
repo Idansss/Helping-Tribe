@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "filesScanned": 4,
+  "unreadable": [],
+  "skipped": [],
+  "findings": [
+    {
+      "rule": "accent-word",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "components\\landing\\learning-room\\LearningRoomLanding.tsx",
+      "line": 129,
+      "snippet": "<em>With care.</em>",
+      "message": "One word or phrase in a heading set apart by color, italics, or a highlight: the generated headline.",
+      "fix": "Set the whole heading one way. If a phrase matters, give it its own line or its own size, or say it in the sentence under the heading."
+    }
+  ]
+}

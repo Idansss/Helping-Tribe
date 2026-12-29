@@ -1,0 +1,86 @@
+[
+  {
+    "brokenImages": 0,
+    "hiddenSections": 0,
+    "overflow": false,
+    "steps": [
+      {
+        "text": "01",
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "02",
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "03",
+        "whiteSpace": "nowrap"
+      }
+    ],
+    "theme": "light",
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "hiddenSections": 0,
+    "overflow": false,
+    "steps": [
+      {
+        "text": "01",
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "02",
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "03",
+        "whiteSpace": "nowrap"
+      }
+    ],
+    "theme": "light",
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "hiddenSections": 0,
+    "overflow": false,
+    "steps": [
+      {
+        "text": "01",
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "02",
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "03",
+        "whiteSpace": "nowrap"
+      }
+    ],
+    "theme": "light",
+    "width": 1440
+  },
+  {
+    "brokenImages": 0,
+    "hiddenSections": 0,
+    "overflow": false,
+    "theme": "dark",
+    "width": 390
+  },
+  {
+    "brokenImages": 0,
+    "hiddenSections": 0,
+    "overflow": false,
+    "theme": "dark",
+    "width": 768
+  },
+  {
+    "brokenImages": 0,
+    "hiddenSections": 0,
+    "overflow": false,
+    "theme": "dark",
+    "width": 1440
+  }
+]
