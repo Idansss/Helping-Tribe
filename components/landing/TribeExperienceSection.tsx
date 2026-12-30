@@ -39,7 +39,6 @@ export function TribeExperienceSection() {
       <div className="ht-section ht-experience-inner">
         <div className="ht-experience-heading" data-reveal="heading">
           <div>
-            <p className="ht-kicker">MORE THAN A COURSE</p>
             <h2>
               A rhythm for learning.
               <br />

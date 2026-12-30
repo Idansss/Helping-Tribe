@@ -10,7 +10,6 @@ export function FAQSection() {
     <section id="faq" className="ht-faq ht-section">
       <JsonLd data={faqJsonLd()} />
       <div data-reveal="heading">
-        <p className="ht-kicker">A LITTLE CLARITY</p>
         <h2>
           Good questions.
           <br />

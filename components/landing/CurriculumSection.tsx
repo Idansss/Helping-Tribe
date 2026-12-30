@@ -7,7 +7,6 @@ export function CurriculumSection() {
   return (
     <section id="curriculum" className="ht-curriculum ht-section">
       <div className="ht-curriculum-overview" data-reveal="heading">
-        <p className="ht-kicker">THE HELP FOUNDATIONS PROGRAMME</p>
         <h2>
           A little further.
           <br />
@@ -24,7 +23,6 @@ export function CurriculumSection() {
           <span>
             <Sprout size={36} />
           </span>
-          <small>ROOM TO LEARN. ROOM TO GROW.</small>
         </div>
         <ul>
           <li>

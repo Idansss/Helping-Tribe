@@ -69,7 +69,6 @@ export function EnrollmentSection() {
       <div className="ht-section">
         <div className="ht-enrollment-panel" data-reveal="scale">
           <div className="ht-enrollment-copy">
-            <p className="ht-kicker">YOUR NEXT CHAPTER</p>
             <h2>
               It starts with
               <br />
