@@ -1,4 +1,4 @@
-import { Ear, Globe2, HeartHandshake, ShieldCheck } from 'lucide-react'
+import { Ear, Globe2, ShieldCheck } from 'lucide-react'
 
 const principles = [
   {
@@ -21,7 +21,6 @@ export function WhySection() {
   return (
     <section id="about" className="ht-about ht-section">
       <div className="ht-section-heading" data-reveal="heading">
-        <p className="ht-kicker">A SCHOOL FOR HUMAN CONNECTION</p>
         <h2>
           Care grows
           <br />
@@ -50,10 +49,6 @@ export function WhySection() {
             </article>
           ))}
         </div>
-        <span className="ht-about-note">
-          <HeartHandshake size={16} aria-hidden="true" />
-          Learning with care, for the people around you.
-        </span>
       </div>
     </section>
   )

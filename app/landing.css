@@ -97,14 +97,6 @@
 .ht-landing .landing-nav [data-scrolled='true'] {
   box-shadow: none;
 }
-.ht-kicker {
-  font-size: 0.65rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  line-height: 1.6;
-  text-transform: uppercase;
-  color: var(--ht-muted);
-}
 .ht-section {
   width: min(84rem, calc(100% - 6rem));
   margin-inline: auto;
@@ -243,32 +235,12 @@
   align-items: center;
   text-align: center;
 }
-.ht-hero-kicker {
-  display: inline-flex;
-  gap: 0.6rem;
-  align-items: center;
-  color: #4c604b;
-  font-size: 0.62rem;
-}
-.dark .ht-hero-kicker {
-  color: #c3cfb8;
-}
-.ht-hero-kicker > span {
-  width: 0.4rem;
-  height: 0.4rem;
-  border-radius: 50%;
-  background: #66854f;
-  box-shadow: 0 0 0 0.25rem #a4b28a22;
-}
-.dark .ht-hero-kicker > span {
-  background: #d0e4a3;
-}
 .ht-hero h1 {
   font-size: clamp(3.8rem, 5.9vw, 6.9rem);
   line-height: 1.1;
   letter-spacing: -0.065em;
   font-weight: 500;
-  margin-top: 1.4rem;
+  margin-top: 0;
   color: var(--ht-ink);
   text-wrap: balance;
   font-family: var(--font-body), 'DM Sans', sans-serif;
@@ -563,10 +535,10 @@
   border-bottom: 1px solid var(--ht-line);
 }
 .ht-section-heading h2 {
-  margin-top: 1.5rem;
+  margin-top: 0;
 }
 .ht-about-content {
-  padding-top: 2.5rem;
+  padding-top: 0;
 }
 .ht-about .ht-lead {
   font-size: 1.45rem;
@@ -607,14 +579,6 @@
   margin-top: 0.35rem;
   max-width: 35rem;
 }
-.ht-about-note {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-size: 0.7rem;
-  color: var(--ht-muted);
-  margin-top: 2.5rem;
-}
 /* Connected platforms respond to the selected learning mode. */
 .ht-experience {
   background: var(--ht-soft);
@@ -627,7 +591,7 @@
   align-items: end;
 }
 .ht-experience-heading h2 {
-  margin-top: 1.5rem;
+  margin-top: 0;
 }
 .ht-experience-heading > p {
   font-size: 0.9rem;
@@ -789,9 +753,9 @@
   top: 9rem;
 }
 .ht-curriculum h2 {
-  margin-top: 1.5rem;
+  margin-top: 0;
 }
-.ht-curriculum-overview > p:not(.ht-kicker) {
+.ht-curriculum-overview > p {
   font-size: 0.9rem;
   line-height: 1.9;
   max-width: 31rem;
@@ -838,13 +802,6 @@
   color: var(--ht-green);
   transform: rotate(-10deg);
   box-shadow: 0.5rem 0.7rem 0 var(--ht-line);
-}
-.ht-curriculum-emblem > small {
-  position: absolute;
-  bottom: 1.5rem;
-  letter-spacing: 0.13em;
-  font-size: 0.55rem;
-  color: var(--ht-muted);
 }
 .ht-contour {
   position: absolute;
@@ -1008,9 +965,9 @@
   rotate: -4deg;
 }
 .ht-support-copy > h2 {
-  margin-top: 1.5rem;
+  margin-top: 0;
 }
-.ht-support-copy > p:not(.ht-kicker) {
+.ht-support-copy > p {
   font-size: 0.9rem;
   line-height: 1.9;
   max-width: 35rem;
@@ -1098,14 +1055,11 @@
     0 0 0 5rem #d9e5bd09,
     0 0 0 10rem #d9e5bd06;
 }
-.ht-enrollment .ht-kicker {
-  color: #c7d7b6;
-}
 .ht-enrollment h2 {
-  margin-top: 1.5rem;
+  margin-top: 0;
   color: #f2f3df;
 }
-.ht-enrollment-copy > p:not(.ht-kicker) {
+.ht-enrollment-copy > p {
   font-size: 0.95rem;
   color: #d0dcc3;
   line-height: 1.9;
@@ -1196,9 +1150,9 @@
   gap: 7rem;
 }
 .ht-faq h2 {
-  margin-top: 1.5rem;
+  margin-top: 0;
 }
-.ht-faq > div > p:not(.ht-kicker) {
+.ht-faq > div > p {
   font-size: 0.85rem;
   color: var(--ht-muted);
   line-height: 1.9;
@@ -1465,7 +1419,6 @@
     grid-template-columns: 1.2fr 0.8fr;
     column-gap: 2rem;
   }
-  .ht-curriculum-overview > .ht-kicker,
   .ht-curriculum-overview > h2,
   .ht-curriculum-overview > p,
   .ht-curriculum-overview > ul,
@@ -1474,7 +1427,7 @@
   }
   .ht-curriculum-emblem {
     grid-column: 2;
-    grid-row: 1/6;
+    grid-row: 1/5;
     height: 100%;
     min-height: 20rem;
     margin: 0;
@@ -1517,7 +1470,7 @@
     grid-template-columns: 1fr;
     gap: 3rem;
   }
-  .ht-enrollment-copy > p:not(.ht-kicker) {
+  .ht-enrollment-copy > p {
     max-width: 45rem;
   }
   .ht-admission-steps {
@@ -1576,10 +1529,6 @@
     font-size: 2.6rem;
     line-height: 1.17;
   }
-  .ht-kicker {
-    font-size: 0.58rem;
-    letter-spacing: 0.12em;
-  }
   .ht-hero {
     min-height: 0;
     padding: 8.75rem 1.25rem 2.5rem;
@@ -1606,16 +1555,11 @@
       var(--ht-paper) 100%
     );
   }
-  .ht-hero-kicker {
-    font-size: 0.5rem;
-    letter-spacing: 0.1em;
-    gap: 0.45rem;
-  }
   .ht-hero h1 {
     font-size: 2.9rem;
     line-height: 1.15;
     letter-spacing: -0.065em;
-    margin-top: 1.5rem;
+    margin-top: 0;
     max-width: 24rem;
   }
   .ht-hero h1 em {
@@ -1739,10 +1683,6 @@
   .ht-principles p {
     font-size: 0.8rem;
   }
-  .ht-about-note {
-    font-size: 0.65rem;
-    line-height: 1.8;
-  }
   .ht-experience-heading {
     gap: 1.5rem;
   }
@@ -1805,7 +1745,7 @@
   .ht-curriculum-overview {
     display: block;
   }
-  .ht-curriculum-overview > p:not(.ht-kicker) {
+  .ht-curriculum-overview > p {
     font-size: 0.85rem;
   }
   .ht-curriculum-emblem {
@@ -1813,9 +1753,6 @@
     min-height: 0;
     width: 100%;
     margin-top: 1.75rem;
-  }
-  .ht-curriculum-emblem > small {
-    font-size: 0.5rem;
   }
   .ht-module-summary {
     min-height: 5.75rem;
@@ -1875,7 +1812,7 @@
   .ht-support-points h3 {
     margin-top: 0;
   }
-  .ht-support-copy > p:not(.ht-kicker) {
+  .ht-support-copy > p {
     font-size: 0.85rem;
   }
   .ht-enrollment > .ht-section {
@@ -1887,7 +1824,7 @@
     gap: 2.5rem;
     border-radius: 1.4rem;
   }
-  .ht-enrollment-copy > p:not(.ht-kicker) {
+  .ht-enrollment-copy > p {
     font-size: 0.85rem;
   }
   .ht-enrollment .ht-actions {

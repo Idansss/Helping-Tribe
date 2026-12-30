@@ -48,7 +48,6 @@ export function FacultySection() {
         </span>
       </div>
       <div className="ht-support-copy" data-reveal="heading">
-        <p className="ht-kicker">A COMMUNITY AROUND YOU</p>
         <h2>
           Your learning.
           <br />

@@ -9,9 +9,6 @@ export function HeroSection() {
       <div className="ht-hero-landscape" aria-hidden="true" />
       <div className="ht-hero-wash" aria-hidden="true" />
       <div className="ht-hero-content">
-        <p className="ht-kicker ht-hero-kicker">
-          <span /> THE HELPING TRIBE · HELP FOUNDATIONS
-        </p>
         <h1 id="hero-heading">
           The heart to help.
           <br />
